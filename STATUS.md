@@ -4,25 +4,42 @@
 
 ## État en une phrase
 
-La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. La stationary phase-space antichrony est `REFUTED`; la ligne préférée reste **deux reconstructions `E_±[z]` sur un seul phase space, avec un `Z2` dans le fiber des readouts**. La second-order completion sous le Diff diagonal passe sans nouveau DOF. Nouveau résultat important : **le premier vrai test de refoliation normal-normal HDA passe dans un benchmark TT autour de Minkowski** lorsque le frame est défini relationnellement par des clocks gravitationnels construits à partir des variables ADM elles-mêmes. Le mismatch de structure functions est réparé exactement par le terme d'état-dépendance du lapse/shift pullback. Aucun nouveau champ-clock n'est nécessaire.
+La piste préférée est désormais : **ONE gravitational phase space + TWO physical metric readouts + geometric two-fold cover/deck + fiber reconstruction/twist**. La stationary phase-space antichrony reste `REFUTED`; le deck agit sur la base/readout bundle, pas comme une symmetry `z->Rz`. Le premier HDA refoliation benchmark passe cinématiquement quand le pull-over est compris comme changement de normal/frame. La frontière centrale reste la construction d'UNE scalar constraint parentale first-class.
 
 ## Architecture retenue
 
 \[
-S_{BJ}=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
+S_{BJ}=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-],
 \]
 
-Décomposition exacte :
+avec
 
 \[
-C[z]=\frac12(g_+[z]+g_-[z]),
-\qquad
-R[z]=\frac12(g_+[z]-g_-[z]),
-\qquad
-\boxed{g_\pm=C\pm R.}
+\boxed{g_+=\mathscr E_+[z],\qquad g_-=\mathscr E_-[z]}
 \]
 
-Avec `Π_±=sqrt(|g_±|)T_±` :
+et un seul état gravitationnel `z`.
+
+Globalement, utiliser un double cover
+
+\[
+\pi:\widetilde M\to M,
+\qquad \tau^2=1,
+\]
+
+avec un exchange dans le fiber des readouts. Le deck seul n'est pas suffisant : `g_-=tau^*g_+` ne donnerait que deux géométries isométriques. La structure minimale est donc
+
+\[
+\boxed{\text{deck on base} + \text{nontrivial fiber readout/twist}.}
+\]
+
+## Common / relative
+
+\[
+C=\frac12(g_++g_-),\qquad R=\frac12(g_+-g_-),\qquad g_\pm=C\pm R.
+\]
+
+Avec `Pi_±=sqrt(|g_±|)T_±` :
 
 \[
 \boxed{
@@ -32,251 +49,214 @@ Avec `Π_±=sqrt(|g_±|)T_±` :
 }
 \]
 
-La somme des sources couple au common reconstruction, la différence au relative reconstruction.
+Le signe Janus est un caractère des directions physiques odd du readout, pas un `-I` sur les gauge directions.
 
-## Diff diagonal : correction fondamentale du slogan linéaire
+## Diff parent unique
 
-Sous un unique Diff parent :
+Un signe interne `xi -> -xi` n'est pas un automorphisme de l'algèbre des champs de vecteurs et est `REFUTED` comme réalisation one-sheet de l'opposite Diff charge.
 
-\[
-g_\pm[f^*z]=f^*g_\pm[z].
-\]
-
-Au vacuum `C[0]=gbar`, `R[0]=0`, pour une direction de gauge `R_0(ξ)` :
+Le bon transport est le pushforward du deck :
 
 \[
-\boxed{
-DC_0[R_0(\xi)]=\mathcal L_\xi\bar g,
-\qquad
-DR_0[R_0(\xi)]=0.
-}
-\]
-
-Donc les deux métriques ont le même tangent sur les directions de jauge. Le signe moins Janus ne peut concerner que des directions physiques sélectionnées.
-
-Si `P_-` projette sur les directions physiques odd et annule les gauge directions :
-
-\[
-\boxed{J_1=I-2P_-},
-\]
-
-\[
-Dg_{+,0}=L,
-\qquad
-Dg_{-,0}=L\circ J_1.
-\]
-
-## Seed linéaire SVT/JSG actuel
-
-Dans une décomposition SVT Minkowski :
-
-- **gauge block** : `+1` (`PROVED_HERE`) ;
-- **scalar/Newtonian gravitoelectric** : `-1` pour le benchmark faible (`PROVED_HERE` dans le toy Newtonian ; extension Bardeen relativiste `CONJECTURE`) ;
-- **stationary vector/angular momentum** : `+1` imposé par Kerr `(M,J)->(-M,J)` (`PROVED_HERE` pour le benchmark stationnaire ; extension vector générale `CONJECTURE`) ;
-- **radiative TT** : `-1` comme choix de completion (`CONJECTURE`, pas `SOURCE_JANUS`) ;
-- **asymptotic four-momentum `P^mu`** : `-1` (`SOURCE_JANUS`) ;
-- **Lorentz charges `J^{mu nu}`** : `+1` (`SOURCE_JANUS`).
-
-## Second-order tensorial completion — PASS kinematique
-
-Avec
-
-\[
-C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
-\qquad
-R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots,
-\]
-
-la covariance impose
-
-\[
-\boxed{r_1'=r_1,}
-\qquad
-\boxed{r_2'=r_2+2\mathcal L_{\xi_1}r_1.}
-\]
-
-Choisir une gauge slice et un dressing `X[z]` donne
-
-\[
-\boxed{C=e^{\mathcal L_X}\widehat C,\qquad R=e^{\mathcal L_X}\widehat R,}
+\boxed{\delta_\xi\psi_-=\mathcal L_{\tau_*\xi}\psi_-}
 \]
 
 avec
 
 \[
-\boxed{
-c_2=\widehat c_2+2\mathcal L_{X_1}\widehat c_1+(\mathcal L_{X_2}+\mathcal L_{X_1}^2)\bar g,
-}
+\tau_*[\xi,\eta]=[\tau_*\xi,\tau_*\eta].
 \]
+
+Donc les deux secteurs portent une seule Diff parentale, transportée entre feuilles.
+
+## Pull-over géométrique lapse/shift
+
+Pour chaque branche,
 
 \[
-\boxed{r_2=\widehat r_2+2\mathcal L_{X_1}\widehat r_1.}
+\rho_{\sigma,z}(N,N^i)=Nn_\sigma+N^ie_i^{(\sigma)}.
 \]
 
-Aucune nouvelle paire canonique n'est introduite.
-
-## Noyau common 2PM conservé
-
-Sur la gauge slice :
-
-\[
-\widehat c_2
-=\widehat c_{2,\mathrm{constraint}}
-+\widehat c_{2,TT}^{\mathrm{forced}}
-+\widehat c_{2,\mathrm{soft/charge}}.
-\]
-
-- scalar/longitudinal : contraintes ADM/York ;
-- TT nonzero : normal-form pseudodifférentiel d'ordre zéro ;
-- `K=0` : charges ADM/Bondi, memory, données de bord.
-
-## No-go conservé — pas de projecteur radiatif covariant metric-only
-
-Pour un graviton massless `k^2=0`, il n'existe pas de projecteur Lorentz-covariant régulier construit seulement avec `eta` et `k` qui annule toutes les gauge directions et conserve les hélicités physiques. Le spatial TT projector reste valide sur phase space ADM réduit mais dépend d'une foliation/frame relationnel.
-
-## Nouveau PASS — clocks gravitationnels relationnels
-
-Autour de Minkowski, pour les modes spatiaux non nuls, définir
+Le pull-over naturel est
 
 \[
 \boxed{
-\tau_Y=-\frac12\Delta^{-1}\pi,
+\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}.
 }
 \]
 
-et
+Cela donne automatiquement le morphisme d'algebroïde état-dépendant
 
 \[
 \boxed{
-X_i=\Delta^{-1}\left(\partial^j h_{ij}-\frac12\partial_i h\right).
+\Phi_-([u,v]_+)
+=[\Phi_-u,\Phi_-v]_-
++(R_u\Phi_-)v-(R_v\Phi_-)u.
 }
 \]
 
-Dans les conventions ADM adoptées :
+Le York-clock benchmark est maintenant interprété comme une expression ADM locale de ce changement de normal/frame, pas comme un nouveau champ ou une nouvelle force.
+
+## Physical readout vs gauge embedding
+
+Séparer strictement
 
 \[
-\boxed{\delta_N\tau_Y=N,}
+\boxed{
+g_\sigma=F_{X_\sigma[z]}^*\widehat g_\sigma,
 \qquad
-\boxed{\delta_vX_i=v_i.}
-\]
-
-Donc `(tau_Y,X_i)` sont des coordonnées de jauge gravitationnelles construites avec le **même phase space**, pas de nouveaux champs.
-
-## Premier test normal-normal HDA — PASS
-
-Sur une slice TT/time-symmetric :
-
-\[
-q^+_{ij}=\delta_{ij}+\epsilon h_{ij},
-\qquad
-q^-_{ij}=\delta_{ij}-\epsilon h_{ij}.
-\]
-
-Pour
-
-\[
-\beta_j=N\partial_jM-M\partial_jN,
-\]
-
-le parent exige
-
-\[
-v_+^i=(\delta^{ij}-\epsilon h^{ij})\beta_j,
-\]
-
-alors que le bracket intrinsèque frozen de la branche minus donne
-
-\[
-v_{-,intr}^i=(\delta^{ij}+\epsilon h^{ij})\beta_j.
-\]
-
-Le mismatch est
-
-\[
--2\epsilon h^{ij}\beta_j.
-\]
-
-Le relational clock induit un shift state-dependent
-
-\[
-\boxed{b_N^i=2\epsilon N h^{ij}\partial_j\tau_Y+O(3).}
-\]
-
-Même si `b_N=0` sur la gauge slice `tau_Y=0`, sa variation donne
-
-\[
-\boxed{
-(\delta_N b_M-\delta_M b_N)^i
-=-2\epsilon h^{ij}\beta_j,
+\psi_\sigma=F_{X_\sigma[z]}^*\widehat\psi_\sigma.
 }
 \]
 
-qui répare **exactement** le mismatch :
+Le `F_X` est pure gauge/frame embedding. Pour une matière généralement covariante, la variation simultanée metric + matter sous `F_X` est Noether-triviale modulo bord. Les termes obtenus en variant seulement le metric embedding et en gelant artificiellement la matière ne doivent pas être interprétés comme interactions physiques.
+
+## 1PM folded source
+
+Sur le reduced physical tangent, si
 
 \[
-(q_-)^{ij}\beta_j+(\delta_N b_M-\delta_M b_N)^i
-=(q_+)^{ij}\beta_j.
+J_1=I-2P_-,
 \]
 
-Donc le morphisme d'algebroïde HDA passe au premier ordre non trivial TT pour deux déformations normales.
-
-Statut : `PROVED_HERE — FIRST REFOLIATION / NORMAL-NORMAL HDA PASS`.
-
-## Conséquence conceptuelle
-
-Le précédent no-go `configuration-only + shared normal` reste valide. La correction minimale requise est désormais identifiée :
+alors après repliage de la feuille minus :
 
 \[
 \boxed{
-\text{le pullback de refoliation doit dépendre du momentum/extrinsic curvature, ou équivalent.}
+\mathcal J_z^{(1)}
+=\frac12L^\dagger\left(\Pi_++J_1^\dagger\tau^*\Pi_-\right).
 }
 \]
 
-Le York-clock construit à partir de `pi` fournit exactement cette dépendance sans ajouter de DOF.
-
-## Matière à ce benchmark
-
-La branche matière minus utilise le lapse/shift pullback état-dépendant ; la plus branche utilise le parent descriptor. Au niveau de la structure function HDA testée ici, aucune relation entre les deux matières indépendantes n'est imposée.
-
-Full matter-backreacting scalar closure reste `OPEN`.
-
-## Fiber Z2
+Sur un bloc `J1=-1`, on obtient
 
 \[
-\mathbb G[z]=\mathrm{diag}(g_+[z],g_-[z]),
-\qquad
-\tau=\begin{pmatrix}0&I\\I&0\end{pmatrix}.
+\Pi_+-\tau^*\Pi_-.
 \]
 
-`tau` échange les outputs sans imposer de dynamical symmetry sur `z`.
+Le Newtonien donne donc
 
-## No-go conservés
+\[
+\boxed{\Delta\Phi=4\pi G(\rho_+-\rho_-)}
+\]
 
-1. deux EH/GR indépendants ;
-2. metric-only local naturel ;
-3. Holst algébrique minimal ;
-4. shared-normal configuration-only nonconforme ;
-5. auxiliaire algébrique unique ;
-6. mean-connection midpoint ;
-7. multiplicateur local common hyperbolique ;
-8. common finite-jet local ;
-9. stationary dressed phase-space antichrony : `Z5 != 0` hard ;
-10. full linear antipode sur les gauge directions ;
-11. projecteur radiatif metric-only Lorentz-covariant régulier on-shell.
+et, avec `Phi_-=-Phi_+`, like-like attraction / unlike repulsion.
 
-## Frontière centrale révisée
+## JSG / deck grading
 
-Le premier obstacle de refoliation TT est franchi. Le prochain test vraiment discriminant est maintenant :
+Le corpus JSG donne `P^mu` odd et `J^{mu nu}` even (`SOURCE_JANUS`). Pour le deck asymptotique
 
-1. **scalar/Newtonian + TT combiné** avec les mêmes clocks relationnels ;
-2. extension away from `pi=0` ;
-3. normal-spatial bracket et normal-normal bracket complet ;
-4. insertion du `c2,r2` second-order complet ;
-5. matières indépendantes avec backreaction ;
-6. zero modes `Delta^{-1}` remplacés par charges ADM/Bondi/boundary data ;
-7. traduction Cartan/Holst/Lorentz-covariant du clock/frame relationnel.
+\[
+\tau_{PT}:x^\mu\mapsto-x^\mu,
+\]
+
+on a
+
+\[
+\boxed{\tau_*P_\mu=-P_\mu,\qquad \tau_*J_{\mu\nu}=+J_{\mu\nu}.}
+\]
+
+Donc le deck reproduit exactement cette graduation des générateurs (`PROVED_HERE`). Cela corrige l'ancien raccourci consistant à attribuer un unique signe `+` à tout le bloc vectoriel local.
+
+## Kerr
+
+\[
+M=P^0,\qquad J=Ma.
+\]
+
+La règle de charge donne
+
+\[
+\boxed{M\to-M,\qquad J\to J,\qquad a\to-a,}
+\]
+
+soit le benchmark exact
+
+\[
+\boxed{(M,a)\to(-M,-a).}
+\]
+
+Attention : ne pas traiter `(M,J)` comme variables analytiques indépendantes près de `M=0` pour classer naïvement les monômes 2PM.
+
+## 2PM / DOF
+
+Sur une gauge slice :
+
+\[
+\widehat C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
+\qquad
+\widehat R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots.
+\]
+
+Le common 2PM contient toujours scalar/longitudinal constraint response + forced TT pseudodifferential response + soft/charge completion. Tous les coefficients sont des fonctionnels du même `z`; le deck/fiber bundle n'ajoute aucune variation indépendante `delta z_-`.
+
+Donc le packaging two-sheet conserve un seul graviton (`PROVED_HERE` kinematically), mais la single scalar constraint reste à construire.
+
+## Momentum-dependent physical readout
+
+Si le **physical** readout dépend de `K`, une formulation time-local impose par Legendre :
+
+\[
+P^{ij}=\pi_G^{ij}+\mathcal A_+^{ij}+\mathcal A_-^{ij}.
+\]
+
+La symplectic form en variables géométriques contient alors
+
+\[
+\Omega_{mix}=\delta\int(\mathcal A_++\mathcal A_-)\,\delta q.
+\]
+
+Ainsi `bare ADM bracket + strictly additive H` est `REFUTED` pour ce cas. Après Darboux/canonicalisation, des cross terms gravitationnels sont forcés. Ils ne constituent pas un second spin-2.
+
+## Time-nonlocal readout
+
+Un readout réellement retarded inséré dans une ordinary single-history action produit l'adjoint advanced dans la variation. Donc
+
+\[
+\boxed{\text{retarded readout + ordinary action + purely retarded backreaction}}
+\]
+
+est `REFUTED` sous les hypothèses standard. Cela renforce la préférence pour une nonlocalité spatiale/elliptique + boundary data.
+
+## Hard scattering
+
+Le hard five-graviton no-go reste intact : une stationary dressed antichrony `z->Rz` est `REFUTED` par `Z5 != 0`. Mais le deck/fiber agit sur la base/readout bundle et n'impose aucune parité au Hamiltonien parent. Il est donc compatible avec les amplitudes impaires GR.
+
+## QFT
+
+Le possible loophole soft-graviton via orientation/deck est seulement `CONJECTURE`. Il faut encore construire une scattering theory two-sheet orientée et vérifier vacuum, énergie, unitarité et soft theorem.
+
+## No-go principaux conservés
+
+- deux EH/GR indépendants ;
+- metric-only local naturel ;
+- topology/double-cover seul ;
+- mean-connection midpoint ;
+- common finite-jet local ;
+- stationary dressed phase-space antichrony ;
+- full linear antipode sur gauge directions ;
+- projecteur radiatif metric-only Lorentz-covariant on-shell ;
+- internal opposite Diff charge `xi -> -xi` ;
+- pure deck `g_-=tau^*g_+` comme completion locale complète ;
+- retarded spacetime-nonlocal readout dans une ordinary causal variational action ;
+- bare ADM symplectic form pour un physical readout réellement `K`-dependent.
+
+## Frontière centrale
+
+Construire maintenant un **parent Cartan/Holst sur quotient/cover** avec :
+
+1. une seule paire cinétique tetrad/connection ;
+2. deck action sur la base ;
+3. deux coframe/metric readouts reconstruits du même canonical state ;
+4. matière transportée avec son frame/deck ;
+5. une seule scalar constraint ;
+6. vérification explicite du scalar-scalar bracket au premier ordre non linéaire ;
+7. aucun second homogeneous TT pair.
+
+Falsificateur principal : un résidu du bracket scalar-scalar qui n'est ni Diff/Gauss ni combinaison des contraintes restantes.
 
 Détails :
 - `research/derivations/2026-08-26_second_order_equivariant_reconstruction.md`
 - `research/derivations/2026-08-26_covariant_linear_projector_no_go.md`
 - `research/derivations/2026-08-26_refoliation_york_clock_hda_pass.md`
+- `research/derivations/2026-08-26_deck_fiber_one_phase_space_checkpoint.md`
