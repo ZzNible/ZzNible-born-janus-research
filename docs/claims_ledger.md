@@ -6,7 +6,7 @@ Chaque entrée a exactement un statut.
 |---|---|---|
 | BJ-C001 | PROVED_HERE | Compatibilité Born bloc-diagonale `H η_s^{-1} H=η_s` implique `g_-=s^T g_+^{-1}s`. |
 | BJ-C002 | PROVED_HERE | Avec `A=g_+^{-1}s`, `g_-=A^Tg_+A` et `J=sqrt(|g_-|/|g_+|)=|det A|`. |
-| BJ-C003 | PROVED_HERE | À soldering fixe, `δg_-=-A^T(δg_+)A`. |
+| BJ-C003 | PROVED_HERE | À soldering fixe, `δg_-=-A^Tδg_+A`. |
 | BJ-C004 | PROVED_HERE | Pour soldering dynamique, `δg_-=-A^Tδg_+A+(δs)^TA+A^Tδs`. |
 | BJ-C005 | PROVED_HERE | Le transport Bianchi correct entre deux connexions contient les termes de différence de connexion et le facteur `J`; un transport scalaire universel naïf est insuffisant. |
 | BJ-C006 | PROVED_HERE | Si `g_±[z]` sont Diff-équivariantes, le source chain-rule est automatiquement compatible avec l'identité de Noether/Bianchi parentale sur shell matière. |
@@ -75,6 +75,8 @@ Chaque entrée a exactement un statut.
 | BJ-C069 | PROVED_HERE | Le degré cinq effectif est `R0`-odd ; une reversing symmetry stationnaire exige l'annulation de sa partie résonante `Z5`. |
 | BJ-C070 | PROVED_HERE | Des résonances réelles cinq-ondes massless non collinéaires existent ; un exemple explicite `2→3` satisfait `k_a^2=0` et `Σk_a=0`. |
 | BJ-C071 | KNOWN_THEOREM | Les amplitudes tree Einstein à cinq gravitons sont génériquement non nulles. |
-| BJ-C072 | CONJECTURE | La partie résonante quintique `Z5` du normal form GR est non nulle sur des kinematics réelles hard `2→3`; si confirmé, elle obstrue la time-independent dressed antichrony au 4PM. |
-| BJ-C073 | PROVED_HERE | Conditionnellement à l'asymptotic/scattering equivalence du dressing pseudodifférentiel `G3/G4`, une amplitude cinq-gravitons non nulle force `Z5≠0`. |
-| BJ-C074 | PROVED_HERE | Un éventuel no-go `Z5≠0` ne réfuterait pas l'architecture plus générale à deux reconstructions sur un seul phase space ; il réfuterait seulement la conjugaison stationnaire obtenue par canonical dressing de `R0`. |
+| BJ-C072 | PROVED_HERE | Sur le secteur radiatif hard (support fréquentiel compact, hors soft/K=0), le dressing pseudodifférentiel cubique d'ordre zéro est asymptotiquement identité sur les trajectoires libres, par dispersion `t^{-1}` et estimées bilinéaires de type Coifman–Meyer ; le hard scattering est donc inchangé. |
+| BJ-C073 | PROVED_HERE | Après élimination de `H3`, l'amplitude tree hard cinq-gravitons sur la surface d'énergie est portée par la partie résonante quintique `Z5`; une amplitude non nulle implique donc `Z5≠0` dans le normal form hard. |
+| BJ-C074 | PROVED_HERE | Pour une cinématique réelle explicite `2→3` et l'hélicité MHV `--+++`, une évaluation KLT donne une amplitude cinq-gravitons non nulle (normalisation globale supprimée : `M5=-108`). |
+| BJ-C075 | REFUTED | Il existe une exacte involution anti-symplectique **stationnaire**, régulière/asymptotiquement triviale sur le hard sector, obtenue par canonical dressing de `R0(q,p)=(-q,p)` et compatible avec toute la dynamique radiative Einstein. Elle passe aux 2PM/3PM mais échoue au quintique/4PM parce que `Z5≠0`. |
+| BJ-C076 | PROVED_HERE | Le no-go hard `Z5≠0` ne réfute pas l'architecture générale à deux reconstructions `E_±[z]` sur un seul phase space ; il impose seulement d'abandonner la relation `E_-=E_+∘R` pour une symétrie parentale stationnaire de ce type. |
