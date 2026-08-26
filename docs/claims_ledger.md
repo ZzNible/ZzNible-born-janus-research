@@ -31,7 +31,7 @@ Chaque entrée a exactement un statut.
 | BJ-C025 | PROVED_HERE | Le Hamiltonien réduit contient `H_-[J(z)]` et sa variation produit exactement le terme chain-rule `DJ^† dH_-`. |
 | BJ-C026 | PROVED_HERE | Sous équivariance, Gauss/Lorentz diagonal préserve le graphe de conjugaison. |
 | BJ-C027 | PROVED_HERE | Sous équivariance, les Diff spatiales diagonales préservent le graphe et leur algèbre survit après réduction. |
-| BJ-C028 | PROVED_HERE | Comptage conditionnel Ashtekar–Barbero : après conjugaison second-class + Gauss + Diff spatiales, une unique contrainte scalaire first-class fermerait à 2 DOF. |
+| BJ-C028 | PROVED_HERE | Comptage conditionnel Ashtekar–Barbero : après conjugaison second-class + Gauss + Diff spatiales, une unique scalar constraint first-class fermerait à 2 DOF. |
 | BJ-C029 | CONJECTURE | Il existe une formulation Cartan/Holst Diff/Lorentz équivariante réalisant les deux reconstructions sans second spin-2. |
 | BJ-C030 | CONJECTURE | L'unique scalar constraint parent ferme sous Dirac bracket avec la HDA diagonale correcte. |
 | BJ-C031 | PROVED_HERE | Benchmark Kerr : `(M,a)→(-M,-a)` implique `(M,J)→(-M,J)` et respecte la graduation JSG sur masse/spin. |
@@ -75,24 +75,45 @@ Chaque entrée a exactement un statut.
 | BJ-C069 | PROVED_HERE | Le degré cinq effectif est `R0`-odd ; une reversing symmetry stationnaire exige l'annulation de sa partie résonante `Z5`. |
 | BJ-C070 | PROVED_HERE | Des résonances réelles cinq-ondes massless non collinéaires existent ; un exemple explicite `2→3` satisfait `k_a^2=0` et `Σk_a=0`. |
 | BJ-C071 | KNOWN_THEOREM | Les amplitudes tree Einstein à cinq gravitons sont génériquement non nulles. |
-| BJ-C072 | PROVED_HERE | Sur le secteur radiatif hard (support fréquentiel compact, hors soft/K=0), le dressing pseudodifférentiel cubique d'ordre zéro est asymptotiquement identité sur les trajectoires libres, par dispersion `t^{-1}` et estimées bilinéaires de type Coifman–Meyer ; le hard scattering est donc inchangé. |
-| BJ-C073 | PROVED_HERE | Après élimination de `H3`, l'amplitude tree hard cinq-gravitons sur la surface d'énergie est portée par la partie résonante quintique `Z5`; une amplitude non nulle implique donc `Z5≠0` dans le normal form hard. |
-| BJ-C074 | PROVED_HERE | Pour une cinématique réelle explicite `2→3` et l'hélicité MHV `--+++`, une évaluation KLT donne une amplitude cinq-gravitons non nulle (normalisation globale supprimée : `M5=-108`). |
-| BJ-C075 | REFUTED | Il existe une exacte involution anti-symplectique **stationnaire**, régulière/asymptotiquement triviale sur le hard sector, obtenue par canonical dressing de `R0(q,p)=(-q,p)` et compatible avec toute la dynamique radiative Einstein. Elle passe aux 2PM/3PM mais échoue au quintique/4PM parce que `Z5≠0`. |
-| BJ-C076 | PROVED_HERE | Le no-go hard `Z5≠0` ne réfute pas l'architecture générale à deux reconstructions `E_±[z]` sur un seul phase space ; il impose seulement d'abandonner la relation `E_-=E_+∘R` pour une symétrie parentale stationnaire de ce type. |
-| BJ-C077 | PROVED_HERE | Pour deux readouts `g_±=C±R`, la diagonal-Diff covariance impose `r1'=r1` et `r2'=r2+2 L_{xi1} r1`; le second-order relative tensor n'est donc pas gauge-invariant même si `r1` l'est. |
-| BJ-C078 | PROVED_HERE | Une gauge-slice reconstruction `(hat c2, hat r2)` admet un lift tensoriel unique localement en espace des champs par `C=e^{L_X} hat C`, `R=e^{L_X} hat R`, sans nouvelle paire canonique puisque `X[z]` est fixé par la gauge condition. |
-| BJ-C079 | PROVED_HERE | Dans le secteur pure-odd minimal, choisir `hat r2_TT=0` reste compatible avec un full `r2=2 L_{X1} r1` hors de la gauge slice ; le choix réduit `hat r2_TT=0` lui-même reste une hypothèse de completion. |
-| BJ-C080 | PROVED_HERE | Le chain-rule exact en variables common/relative est `J_z=1/2 (DC)^†(Pi_++Pi_-)+1/2(DR)^†(Pi_+-Pi_-)`; le slogan `T_+-T_-` ne s'applique qu'aux directions physiques odd, pas à toutes les composantes/gauge directions. |
-| BJ-C081 | PROVED_HERE | Il n'existe pas de projecteur Lorentz-covariant régulier sur le cône nul, construit seulement avec `eta` et `k`, qui annule toutes les directions de jauge d'un graviton massless tout en agissant comme identité sur les hélicités physiques. |
-| BJ-C082 | REFUTED | Le grading radiatif `P_-` peut être réalisé comme un projecteur metric-only, translation-invariant, Lorentz-covariant et régulier on-shell sans structure de référence/bord. |
-| BJ-C083 | KNOWN_THEOREM | Pour un champ massless, une projection explicite sur les hélicités physiques nécessite une structure de référence/gauge (vecteur/spinor de référence, foliation, frame asymptotique, etc.); il n'existe pas de splitting Lorentz-canonique de la classe de jauge avec `k` seul. |
-| BJ-C084 | PROVED_HERE | Le spatial TT projector utilisé par le projet est un objet de phase space réduit dépendant d'une foliation; il ne constitue pas une reconstruction spacetime-Lorentz-covariante. |
-| BJ-C085 | PROVED_HERE | Construire un relative metric radiatif à partir du Weyl/Riemann linéarisé exige une inversion différentielle et des données de gauge/bord; le linearized Einstein tensor seul ne peut reconstruire une onde vacuum puisqu'il s'annule on-shell. |
-| BJ-C086 | CONJECTURE | La voie covariante la plus robuste après ce no-go est probablement boundary/scattering/deck ou une structure relationnelle fournissant le frame de référence sans second spin-2. |
-| BJ-C087 | PROVED_HERE | Pour les modes spatiaux non nuls autour de Minkowski, `tau_Y=-1/2 Delta^{-1} pi` et `X_i=Delta^{-1}(partial^j h_ij-1/2 partial_i h)` satisfont `delta_N tau_Y=N` et `delta_v X_i=v_i`; ils fournissent des coordonnées de jauge gravitationnelles sans nouveau champ. |
-| BJ-C088 | PROVED_HERE | Sur le benchmark TT/time-symmetric `q_+=delta+epsilon h`, `q_-=delta-epsilon h`, le mismatch normal-normal HDA frozen vaut `-2 epsilon h^{ij}(N partial_j M-M partial_j N)`. |
-| BJ-C089 | PROVED_HERE | Le shift relationnel `b_N^i=2 epsilon N h^{ij} partial_j tau_Y` a un terme d'état-dépendance antisymétrisé qui vaut exactement le mismatch HDA et rétablit le descriptor parent. |
-| BJ-C090 | PROVED_HERE | Le morphisme d'algebroïde HDA passe au premier ordre non trivial pour deux déformations normales dans le secteur TT autour de Minkowski quand le York-clock momentum-dependent est inclus. |
-| BJ-C091 | PROVED_HERE | Le PASS de refoliation n'invalide pas le no-go configuration-only : il montre que la dépendance au momentum/extrinsic curvature (ou équivalent history/boundary data) est la correction minimale nécessaire. |
-| BJ-C092 | PROVED_HERE | Le repair de refoliation TT par `(tau_Y,X_i)` ajoute zéro nouvelle paire canonique, car ces clocks sont des fonctionnels des variables ADM existantes. |
+| BJ-C072 | PROVED_HERE | Sur le secteur radiatif hard, le dressing pseudodifférentiel cubique d'ordre zéro est asymptotiquement identité sur les trajectoires libres ; le hard scattering est donc inchangé. |
+| BJ-C073 | PROVED_HERE | Après élimination de `H3`, une amplitude tree hard cinq-gravitons non nulle implique `Z5≠0` dans le normal form hard. |
+| BJ-C074 | PROVED_HERE | Pour une cinématique réelle explicite `2→3` et l'hélicité MHV `--+++`, une évaluation KLT donne une amplitude cinq-gravitons non nulle (`M5=-108` à normalisation globale supprimée). |
+| BJ-C075 | REFUTED | Il existe une exacte involution anti-symplectique stationnaire, asymptotiquement triviale sur le hard sector, obtenue par canonical dressing de `R0(q,p)=(-q,p)` et compatible avec toute la dynamique radiative Einstein. |
+| BJ-C076 | PROVED_HERE | Le no-go hard `Z5≠0` ne réfute pas l'architecture générale à deux reconstructions `E_±[z]` sur un seul phase space. |
+| BJ-C077 | PROVED_HERE | Pour deux readouts `g_±=C±R`, la diagonal-Diff covariance impose `r1'=r1` et `r2'=r2+2 L_{xi1} r1`. |
+| BJ-C078 | PROVED_HERE | Une gauge-slice reconstruction `(hat c2,hat r2)` admet un lift tensoriel local par `C=e^{L_X}hat C`, `R=e^{L_X}hat R`, sans nouvelle paire canonique. |
+| BJ-C079 | PROVED_HERE | Dans le secteur pure-odd minimal, `hat r2_TT=0` reste compatible avec un full `r2=2L_{X1}r1`; le choix réduit lui-même reste une hypothèse de completion. |
+| BJ-C080 | PROVED_HERE | Le chain-rule exact common/relative est `J_z=1/2(DC)^†(Pi_++Pi_-)+1/2(DR)^†(Pi_+-Pi_-)`. |
+| BJ-C081 | PROVED_HERE | Il n'existe pas de projecteur Lorentz-covariant régulier sur le cône nul, construit seulement avec `eta` et `k`, qui annule toutes les directions de jauge tout en gardant les hélicités physiques. |
+| BJ-C082 | REFUTED | Le grading radiatif `P_-` peut être un projecteur metric-only, translation-invariant, Lorentz-covariant et régulier on-shell sans structure supplémentaire. |
+| BJ-C083 | KNOWN_THEOREM | Pour un champ massless, une projection explicite sur les hélicités physiques nécessite une structure de référence/gauge. |
+| BJ-C084 | PROVED_HERE | Le spatial TT projector est un objet de phase space réduit dépendant d'une foliation et non un readout spacetime-Lorentz-covariant. |
+| BJ-C085 | PROVED_HERE | Reconstruire un relative metric radiatif depuis Weyl/Riemann linéarisé exige inversion différentielle et données de gauge/bord. |
+| BJ-C086 | CONJECTURE | Une voie covariante robuste exige probablement boundary/scattering/deck ou une structure relationnelle. |
+| BJ-C087 | PROVED_HERE | Pour les modes spatiaux non nuls, `tau_Y=-1/2 Delta^{-1}pi` et `X_i=Delta^{-1}(partial^j h_ij-1/2 partial_i h)` donnent des coordonnées de jauge gravitationnelles sans nouveau champ. |
+| BJ-C088 | PROVED_HERE | Sur le benchmark TT/time-symmetric `q_+=delta+epsilon h`, `q_-=delta-epsilon h`, le mismatch normal-normal HDA frozen vaut `-2 epsilon h^{ij}(N partial_jM-M partial_jN)`. |
+| BJ-C089 | PROVED_HERE | Le shift relationnel York a un terme d'état-dépendance antisymétrisé qui vaut exactement le mismatch HDA. |
+| BJ-C090 | PROVED_HERE | Le morphisme HDA passe au premier ordre non trivial pour deux déformations normales TT quand le frame momentum-dependent est inclus. |
+| BJ-C091 | PROVED_HERE | Ce PASS ne réfute pas le no-go configuration-only ; il montre que la dépendance extrinsic-curvature/history/boundary est la correction minimale. |
+| BJ-C092 | PROVED_HERE | Le repair de refoliation via les clocks ADM ajoute zéro nouvelle paire canonique. |
+| BJ-C093 | PROVED_HERE | Un pur signe interne `δ_ξψ_-=-L_ξψ_-` ne définit pas une représentation de Diff : `ξ->-ξ` n'est pas un automorphisme de l'algèbre des champs de vecteurs. |
+| BJ-C094 | PROVED_HERE | Pour un deck diffeomorphism `τ`, `τ_*[ξ,η]=[τ_*ξ,τ_*η]`; la matière minus peut donc porter la même Diff parentale transportée par `τ_*`. |
+| BJ-C095 | PROVED_HERE | Le pull-over lapse/shift géométrique est `Φ_{-,z}=ρ_{-,z}^{-1}∘τ_*∘ρ_{+,z}`; il transporte la même déformation spacetime vers la branche minus. |
+| BJ-C096 | PROVED_HERE | Le pull-over géométrique satisfait le morphisme HDA avec les termes d'état-dépendance issus du changement de normales/tangentes. |
+| BJ-C097 | PROVED_HERE | Si `g_σ=F_X^*hat g_σ` et `ψ_σ=F_X^*hat ψ_σ`, la variation pure du frame `X` est Noether-triviale modulo bord ; elle ne doit pas être comptée comme interaction physique. |
+| BJ-C098 | REFUTED | Un pur deck `g_-=τ^*g_+` sans fiber twist/reconstruction suffit à produire deux géométries locales Janus distinctes ; il ne donne que des métriques isométriques. |
+| BJ-C099 | PROVED_HERE | Un double-cover associé à un fiber exchange peut empaqueter deux readouts dépendant d'un seul `z` sans introduire de seconde variation gravitationnelle indépendante. |
+| BJ-C100 | PROVED_HERE | Après repliage, la source linéaire physique vaut `1/2 L^†(Pi_+ + J_1^† τ^*Pi_-)`; sur un bloc odd elle devient la différence des sources. |
+| BJ-C101 | PROVED_HERE | Pour `τ_PT:x^μ->-x^μ`, les générateurs satisfont `τ_*P_μ=-P_μ` et `τ_*J_{μν}=+J_{μν}`. |
+| BJ-C102 | PROVED_HERE | Le deck asymptotique PT reproduit exactement la graduation JSG `P^μ` odd / `J^{μν}` even au niveau des générateurs. |
+| BJ-C103 | PROVED_HERE | Le caractère even de la charge `J^{μν}` n'implique pas un signe `+` uniforme pour tout le bloc vectoriel local ; bulk grading et charge grading ne doivent pas être confondus. |
+| BJ-C104 | PROVED_HERE | Le benchmark Kerr compatible JSG/deck est `(M,a)->(-M,-a)`, équivalent à `(M,J)->(-M,J)`. |
+| BJ-C105 | PROVED_HERE | En parametrisation analytique Kerr `(M,a)`, un monôme `M^m a^n` a le caractère `(-1)^{m+n}` sous le deck benchmark ; une parité naïve en monômes indépendants `(M,J)` près de `M=0` est illégitime. |
+| BJ-C106 | PROVED_HERE | Le packaging deck+fiber n'impose aucune symétrie stationnaire `z->Rz` au parent et n'est donc pas contraint par le hard `Z5!=0` selection-rule no-go. |
+| BJ-C107 | PROVED_HERE | Pour un readout spacetime retarded inséré dans une ordinary single-history action, l'adjoint variationnel est advanced sous les pairings standard. |
+| BJ-C108 | REFUTED | `retarded readout + ordinary single-history action + purely retarded parent backreaction` peuvent coexister génériquement sans formalisme causal supplémentaire. |
+| BJ-C109 | PROVED_HERE | Si un physical readout time-local dépend de `K`, le momentum canonique reçoit `A_+ + A_-` et la symplectic form géométrique contient un `Omega_mix`; le bare ADM bracket n'est alors pas le bracket canonique complet. |
+| BJ-C110 | REFUTED | `bare ADM symplectic form + genuinely K-dependent physical readouts + strictly additive Hamiltonian` est une représentation canonique complète générique. |
+| BJ-C111 | KNOWN_THEOREM | Une petite déformation symplectique fermée et non dégénérée peut localement être Darboux/Moser-canonicalisée sans changer le nombre de DOF. |
+| BJ-C112 | PROVED_HERE | En variables canoniques `P`, la substitution `pi_G=P-A_+-A_-` force des cross-terms gravitationnels ; ils n'impliquent pas un second spin-2. |
+| BJ-C113 | CONJECTURE | Une scattering theory orientée two-sheet pourrait reformuler le signe apparent Janus sans violer l'universalité soft-graviton, mais vacuum, unitarité et orientation des états asymptotiques restent à démontrer. |
