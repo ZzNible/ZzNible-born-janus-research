@@ -6,7 +6,7 @@ Chaque entrée a exactement un statut.
 |---|---|---|
 | BJ-C001 | PROVED_HERE | Compatibilité Born bloc-diagonale `H η_s^{-1} H=η_s` implique `g_-=s^T g_+^{-1}s`. |
 | BJ-C002 | PROVED_HERE | Avec `A=g_+^{-1}s`, `g_-=A^Tg_+A` et `J=sqrt(|g_-|/|g_+|)=|det A|`. |
-| BJ-C003 | PROVED_HERE | À soldering fixe, `δg_-=-A^Tδg_+A`. |
+| BJ-C003 | PROVED_HERE | À soldering fixe, `δg_-=-A^T(δg_+)A`. |
 | BJ-C004 | PROVED_HERE | Pour soldering dynamique, `δg_-=-A^Tδg_+A+(δs)^TA+A^Tδs`. |
 | BJ-C005 | PROVED_HERE | Le transport Bianchi correct entre deux connexions contient les termes de différence de connexion et le facteur `J`; un transport scalaire universel naïf est insuffisant. |
 | BJ-C006 | PROVED_HERE | Si `g_±[z]` sont Diff-équivariantes, le source chain-rule est automatiquement compatible avec l'identité de Noether/Bianchi parentale sur shell matière. |
@@ -81,7 +81,7 @@ Chaque entrée a exactement un statut.
 | BJ-C075 | REFUTED | Il existe une exacte involution anti-symplectique **stationnaire**, régulière/asymptotiquement triviale sur le hard sector, obtenue par canonical dressing de `R0(q,p)=(-q,p)` et compatible avec toute la dynamique radiative Einstein. Elle passe aux 2PM/3PM mais échoue au quintique/4PM parce que `Z5≠0`. |
 | BJ-C076 | PROVED_HERE | Le no-go hard `Z5≠0` ne réfute pas l'architecture générale à deux reconstructions `E_±[z]` sur un seul phase space ; il impose seulement d'abandonner la relation `E_-=E_+∘R` pour une symétrie parentale stationnaire de ce type. |
 | BJ-C077 | PROVED_HERE | Pour deux readouts `g_±=C±R`, la diagonal-Diff covariance impose `r1'=r1` et `r2'=r2+2 L_{xi1} r1`; le second-order relative tensor n'est donc pas gauge-invariant même si `r1` l'est. |
-| BJ-C078 | PROVED_HERE | Une gauge-slice reconstruction `(chat c2, hat r2)` admet un lift tensoriel unique localement en espace des champs par `C=e^{L_X} chat C`, `R=e^{L_X} chat R`, sans nouvelle paire canonique puisque `X[z]` est fixé par la gauge condition. |
+| BJ-C078 | PROVED_HERE | Une gauge-slice reconstruction `(hat c2, hat r2)` admet un lift tensoriel unique localement en espace des champs par `C=e^{L_X} hat C`, `R=e^{L_X} hat R`, sans nouvelle paire canonique puisque `X[z]` est fixé par la gauge condition. |
 | BJ-C079 | PROVED_HERE | Dans le secteur pure-odd minimal, choisir `hat r2_TT=0` reste compatible avec un full `r2=2 L_{X1} r1` hors de la gauge slice ; le choix réduit `hat r2_TT=0` lui-même reste une hypothèse de completion. |
 | BJ-C080 | PROVED_HERE | Le chain-rule exact en variables common/relative est `J_z=1/2 (DC)^†(Pi_++Pi_-)+1/2(DR)^†(Pi_+-Pi_-)`; le slogan `T_+-T_-` ne s'applique qu'aux directions physiques odd, pas à toutes les composantes/gauge directions. |
 | BJ-C081 | PROVED_HERE | Il n'existe pas de projecteur Lorentz-covariant régulier sur le cône nul, construit seulement avec `eta` et `k`, qui annule toutes les directions de jauge d'un graviton massless tout en agissant comme identité sur les hélicités physiques. |
@@ -90,3 +90,9 @@ Chaque entrée a exactement un statut.
 | BJ-C084 | PROVED_HERE | Le spatial TT projector utilisé par le projet est un objet de phase space réduit dépendant d'une foliation; il ne constitue pas une reconstruction spacetime-Lorentz-covariante. |
 | BJ-C085 | PROVED_HERE | Construire un relative metric radiatif à partir du Weyl/Riemann linéarisé exige une inversion différentielle et des données de gauge/bord; le linearized Einstein tensor seul ne peut reconstruire une onde vacuum puisqu'il s'annule on-shell. |
 | BJ-C086 | CONJECTURE | La voie covariante la plus robuste après ce no-go est probablement boundary/scattering/deck ou une structure relationnelle fournissant le frame de référence sans second spin-2. |
+| BJ-C087 | PROVED_HERE | Pour les modes spatiaux non nuls autour de Minkowski, `tau_Y=-1/2 Delta^{-1} pi` et `X_i=Delta^{-1}(partial^j h_ij-1/2 partial_i h)` satisfont `delta_N tau_Y=N` et `delta_v X_i=v_i`; ils fournissent des coordonnées de jauge gravitationnelles sans nouveau champ. |
+| BJ-C088 | PROVED_HERE | Sur le benchmark TT/time-symmetric `q_+=delta+epsilon h`, `q_-=delta-epsilon h`, le mismatch normal-normal HDA frozen vaut `-2 epsilon h^{ij}(N partial_j M-M partial_j N)`. |
+| BJ-C089 | PROVED_HERE | Le shift relationnel `b_N^i=2 epsilon N h^{ij} partial_j tau_Y` a un terme d'état-dépendance antisymétrisé qui vaut exactement le mismatch HDA et rétablit le descriptor parent. |
+| BJ-C090 | PROVED_HERE | Le morphisme d'algebroïde HDA passe au premier ordre non trivial pour deux déformations normales dans le secteur TT autour de Minkowski quand le York-clock momentum-dependent est inclus. |
+| BJ-C091 | PROVED_HERE | Le PASS de refoliation n'invalide pas le no-go configuration-only : il montre que la dépendance au momentum/extrinsic curvature (ou équivalent history/boundary data) est la correction minimale nécessaire. |
+| BJ-C092 | PROVED_HERE | Le repair de refoliation TT par `(tau_Y,X_i)` ajoute zéro nouvelle paire canonique, car ces clocks sont des fonctionnels des variables ADM existantes. |
