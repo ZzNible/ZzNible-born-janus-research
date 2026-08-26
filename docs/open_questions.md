@@ -4,7 +4,7 @@
 
 ### OQ-001 — Unique scalar constraint parent
 
-Construire explicitement une contrainte `H_BJ[N]` en premier ordre Cartan/Holst telle que :
+Construire explicitement une contrainte `H_BJ[N]` en premier ordre Cartan/Holst telle que
 
 \[
 \{H_{BJ}[N],H_{BJ}[M]\}_D
@@ -13,169 +13,157 @@ Construire explicitement une contrainte `H_BJ[N]` en premier ordre Cartan/Holst 
 
 avec une seule structure function parentale et seulement 2 DOF gravitationnels.
 
-**Falsificateur :** apparition d'un terme non-combinaison des contraintes restantes ou d'une contrainte secondaire imposant une relation entre `ψ_+` et `ψ_-`.
+**Falsificateur :** résidu non combinaison des contraintes restantes ou contrainte secondaire imposant une relation entre `psi_+` et `psi_-`.
 
-### OQ-002 — Reconstruction sans second graviton
+### OQ-002 — Parent cover/fiber minimal
 
-La stationary phase-space antichrony est maintenant réfutée dans le hard sector. Construire directement deux reconstructions
-
-\[
-\mathscr E_+,\mathscr E_-:\mathcal P_{parent}\to\mathrm{Met}
-\]
-
-sur un seul phase space, sans `E_-=E_+∘R` pour une symétrie stationnaire.
-
-Voies encore ouvertes :
-
-- reconstruction pseudodifférentielle/nonlocale sur tranche après réduction ;
-- reconstruction elliptique ;
-- reconstruction de bord/scattering ;
-- structure globale/two-sheet ;
-- secteur topologique/dégénéré sans DOF local.
-
-### OQ-020 — Linear grading operator complet
-
-Construire le projector/character operator
+Construire un parent sur un two-fold cover
 
 \[
-J_1=I-2P_-
+\pi:\widetilde M\to M,
+\qquad \tau^2=1,
 \]
 
-sur la décomposition linéaire complète `gauge ⊕ JSG-odd ⊕ JSG-even`.
+avec un unique gravitational phase space `z` et un readout bundle
 
-Il doit couvrir :
+\[
+\mathbb G[z]=(g_+[z],g_-[z])
+\]
 
-1. TT radiatif ;
-2. scalar/Newtonian/Bardeen ;
-3. vector/stationary angular momentum ;
-4. charges ADM/Bondi ;
-5. gauge directions.
+portant un nontrivial fiber exchange/twist. Le pur deck `g_-=tau^*g_+` est insuffisant.
 
-Contraintes :
+### OQ-003 — Cartan/Holst sans second kinetic pair
 
-- `P_-` annule les gauge directions ;
-- Newtonian potential / mass charge odd ;
-- angular momentum JSG-even ;
-- radiative benchmark cohérent avec la convention choisie.
+Trouver une réalisation Lorentz-covariante avec une seule paire cinétique tetrad/connection, mais deux coframe/metric readouts reconstruits du même état. Vérifier Gauss/Lorentz diagonal et scalar constraint.
 
-### OQ-021 — Full nonlinear gauge completion de `R[z]`
+### OQ-004 — Fiber reconstruction nontriviale
+
+Déterminer la structure minimale qui complète le deck : soldering/Born/associated bundle/complex structure/boundary reconstruction, sans retomber sur un auxiliaire algébrique éliminable `g_-=c g_+`.
+
+### OQ-005 — Pull-over géométrique exact
+
+Développer explicitement
+
+\[
+\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}
+\]
+
+au 1PM puis 2PM dans les variables Cartan/ADM et comparer aux anciennes expressions York/CMC.
+
+## P1 — Readouts physiques
+
+### OQ-006 — Grading bulk vs charges
+
+Remplacer l'ancien signe SVT par une construction cohérente distinguant :
+
+- physical bulk radiative/constrained blocks ;
+- asymptotic charge grading ;
+- action du deck sur la base.
+
+Le JSG fixe `P^mu` odd et `J^{mu nu}` even, mais cela ne fixe pas un signe uniforme pour tout le vector bulk.
+
+### OQ-007 — Full nonlinear `C,R`
 
 Avec
 
 \[
+C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
+\qquad
 R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots,
 \]
 
-la covariance impose
-
-\[
-r_1'=r_1,
-\qquad
-r_2'=r_2+2\mathcal L_{\xi_1}r_1.
-\]
-
-Construire `r2` complet (TT + scalar + longitudinal + gauge completion) et le common `c2` correspondant, sans nouvelle donnée homogène.
-
-### OQ-022 — Fiber Z2 vs global two-sheet geometry
-
-Le sheet exchange agit maintenant sur le fiber des reconstructions, pas nécessairement sur le parent phase space. Déterminer si ce fiber `Z2` provient naturellement :
-
-- d'un associated bundle / double cover ;
-- d'une structure Born/soldering globale ;
-- d'une donnée asymptotique/deck ;
-- ou seulement d'un bookkeeping des deux readouts.
-
-## P1 — Structure des contraintes
-
-### OQ-003 — Lorentz complet sans time gauge
-
-Refaire la compatibilité du one-phase-space/two-reconstruction parent avec une formulation Holst Lorentz-covariante complète.
-
-### OQ-004 — Dirac matrix non linéaire
-
-Si une représentation auxiliaire doublée est utilisée, calculer la matrice de Dirac complète lorsque les contraintes de non-indépendance dépendent de l'état et vérifier sa non-dégénérescence dans les directions physiques.
-
-### OQ-005 — Structure function du HDA
-
-Identifier quelle métrique/reconstruction détermine
-
-\[
-\beta^i=q^{ij}(N\partial_jM-M\partial_jN)
-\]
-
-dans le parent et comment les lapse/shift sont pullback vers les deux branches.
-
-### OQ-015 — Algebroid morphism lapse/shift
-
-Construire explicitement
-
-\[
-\Phi_{\pm,z}:(N,N^i)\mapsto(N_\pm,N_\pm^i)
-\]
-
-et vérifier
-
-\[
-\Phi([u,v]_P)=[\Phi u,\Phi v]_\pm+(R_u\Phi)v-(R_v\Phi)u
-\]
-
-au premier ordre non trivial.
-
-## P2 — Matière et énergie
-
-### OQ-006 — Matière générique
-
-Étendre le toy KG à Dirac, Yang–Mills, fluides et interactions internes ; vérifier Noether/Bianchi et indépendance des matières.
-
-### OQ-007 — Hamiltonien propre/orienté
-
-Définir les générateurs d'énergie des deux secteurs avec leurs futurs propres et vérifier les bornes classiques avec interaction gravitationnelle.
-
-## P3 — Non-linéaire/radiatif
+construire `c2,r2` complets dans le physical readout hatted, sans confondre gauge embedding et physical kernel.
 
 ### OQ-008 — Common TT forcé
 
-Raccorder coefficient par coefficient l'ADM 2PM forcé, le noyau normal-form, le midpoint exponentiel et les nouveaux jets indépendants `B_±,C_±,...`.
+Raccorder le noyau normal-form pseudodifférentiel, l'ADM 2PM forcé, le midpoint exponentiel et le cover/fiber packaging, sans nouvelle solution homogène TT.
 
-### OQ-017 — Noyau normal-form/pseudodifférentiel `F2`
+### OQ-009 — Kerr second ordre
 
-Le TT radiatif nonzero-momentum est compris comme benchmark pseudodifférentiel d'ordre zéro. Reste à l'insérer dans la full tensorial reconstruction et à analyser soft/IR.
+Tester directement l'expansion Kerr sous
 
-### OQ-018 — Secteur `K=0` / memory / charges
+\[
+(M,a)\to(-M,-a)
+\]
 
-Traiter séparément le produit mode-conjugué `K=0` : contraintes Hamiltonienne/momentum, charges ADM/Bondi, memory et midpoint/common DC.
+et éviter les classifications naïves en monômes indépendants `(M,J)` près de `M=0`.
 
-### OQ-009 — Bondi/BMS second ordre
+## P2 — Matière / symplectic structure
 
-Fixer les frames BMS avant de comparer memory, charges et relative/common reconstruction.
+### OQ-010 — Matière générique
 
-### OQ-010 — Kerr second ordre
+Étendre le co-dressing metric + matter à Dirac, Yang-Mills, fluides, etc. Vérifier explicitement les identités de Noether et l'indépendance cinématique des deux secteurs.
 
-Vérifier la graduation `(M,J)` et les flux au second ordre avec conditions aux bords propres.
+### OQ-011 — Physical `K`-dependence
 
-## P4 — QFT
+Si les hatted physical readouts dépendent réellement de `K`, calculer
 
-### OQ-011 — Soft graviton
+\[
+\mathcal A_\sigma^{ij}=\frac{\delta L_{m,\sigma}}{\delta\dot q_{ij}},
+\]
 
-Reprendre l'universalité du graviton massless avec le **fiber grading** plutôt qu'une stationary parent symmetry. Déterminer si le loophole orienté/superselection reste réel.
+la symplectic correction `Omega_mix`, puis la canonicalisation Darboux et les cross-terms gravitationnels forcés.
 
-### OQ-012 — GNS/superselection
+### OQ-012 — Hamiltonien propre/orienté
 
-Déterminer si les secteurs matière antichrones doivent être des représentations disjointes ; vérifier vacuum stability et unitarité.
+Définir les générateurs d'énergie des deux secteurs avec leurs futurs propres, le parent orientation/deck et vérifier les bornes classiques.
 
-### OQ-013 — Mesure Dirac
+## P3 — Boundary / zero modes
 
-Si une réduction second-class auxiliaire est utilisée, calculer `sqrt(det Δ)` au non linéaire.
+### OQ-013 — ADM/Bondi/JSG matching
+
+Fixer comment les zero modes de `Delta^{-1}`, les charges ADM/Bondi, memory et le deck asymptotique sont raccordés au bulk readout.
+
+### OQ-014 — Bondi/BMS second ordre
+
+Fixer les frames BMS des deux feuilles avant de comparer charges, flux et memory.
+
+### OQ-015 — Global two-sheet geometry
+
+Déterminer si le fiber `Z2` vient naturellement d'un associated bundle global, d'un soldering, ou d'une donnée asymptotique/deck. Vérifier les points fixes, orientation et causal structure.
+
+## P4 — Causalité / QFT
+
+### OQ-016 — Eviter le retarded-action no-go
+
+Si une reconstruction spacetime nonlocale est nécessaire, choisir entre : nonlocalité seulement spatiale, time-symmetric kernel, in-in/Schwinger-Keldysh, ou readout défini au niveau des solutions plutôt qu'inséré naïvement dans l'action.
+
+### OQ-017 — Soft graviton oriented loophole
+
+Construire une vraie scattering theory two-sheet orientée et tester l'universalité soft-graviton avec le deck, sans invoquer un internal negative gravitational charge.
+
+### OQ-018 — GNS / vacuum / unitarité
+
+Définir les représentations, le vacuum et la stabilité énergétique avant toute affirmation QFT.
 
 ## P5 — Relation au corpus Janus
 
-### OQ-014 — Deux équations publiées vs une équation parentale
+### OQ-019 — Pull-over publié vs deck/frame map
 
-Montrer si la seconde équation métrique Janus publiée peut être une projection/reconstruction/conséquence d'un parent unique. Sinon, documenter explicitement que notre construction est une nouvelle complétion possible.
+Comparer précisément les pull-over maps publiés par Petit/Souriau/collaborateurs avec
+
+\[
+\Phi_- = \rho_-^{-1}\tau_*\rho_+.
+\]
+
+Ne pas appeler cette identification `SOURCE_JANUS` tant qu'elle n'est pas vérifiée dans les équations publiées.
+
+### OQ-020 — Deux équations publiées vs une parentale
+
+Montrer si les deux équations métriques Janus publiées peuvent être projections/reconstructions d'un parent unique. Sinon documenter explicitement que la présente construction est une nouvelle completion candidate.
 
 ## Questions résolues négativement / historique
 
-- Common hyperbolique local par multiplicateur ordinaire : `REFUTED`.
-- Midpoint mean-connection : `REFUTED`.
-- Graphe common finite-jet local : `REFUTED`.
-- Stationary dressed antichrony sur le parent phase space : `REFUTED` dans le hard sector à 4PM/quintique.
+- deux EH/GR indépendants : `REFUTED` ;
+- metric-only local naturel : `REFUTED` ;
+- topology/double-cover seul : `REFUTED` ;
+- common hyperbolique local par multiplicateur : `REFUTED` ;
+- mean-connection midpoint : `REFUTED` ;
+- common finite-jet local : `REFUTED` ;
+- stationary dressed antichrony sur le parent phase space : `REFUTED` ;
+- full linear antipode sur gauge directions : `REFUTED` ;
+- metric-only Lorentz-covariant radiative projector on-shell : `REFUTED` ;
+- internal opposite Diff charge `xi->-xi` : `REFUTED` ;
+- pure deck `g_-=tau^*g_+` comme completion complète : `REFUTED` ;
+- retarded readout + ordinary action + purely retarded backreaction : `REFUTED` ;
+- bare ADM symplectic form pour physical K-dependent readout : `REFUTED`.
