@@ -1,0 +1,46 @@
+# Claims ledger
+
+Chaque entrée a exactement un statut.
+
+| ID | Statut | Claim |
+|---|---|---|
+| BJ-C001 | PROVED_HERE | Compatibilité Born bloc-diagonale `H η_s^{-1} H=η_s` implique `g_-=s^T g_+^{-1}s`. |
+| BJ-C002 | PROVED_HERE | Avec `A=g_+^{-1}s`, `g_-=A^Tg_+A` et `J=sqrt(|g_-|/|g_+|)=|det A|`. |
+| BJ-C003 | PROVED_HERE | À soldering fixe, `δg_-=-A^T(δg_+)A`. |
+| BJ-C004 | PROVED_HERE | Pour soldering dynamique, `δg_-=-A^Tδg_+A+(δs)^TA+A^Tδs`. |
+| BJ-C005 | PROVED_HERE | Le transport Bianchi correct entre deux connexions contient les termes de différence de connexion et le facteur `J`; un transport scalaire universel naïf est insuffisant. |
+| BJ-C006 | PROVED_HERE | Si `g_±[z]` sont Diff-équivariantes, le source chain-rule est automatiquement compatible avec l'identité de Noether/Bianchi parentale sur shell matière. |
+| BJ-C007 | PROVED_HERE | Aucun map local Diff-naturel algébrique construit avec `g` seul ne peut avoir tangent `DF=-I` au vide ; il faut structure supplémentaire, nonlocalité/bord ou phase-space map. |
+| BJ-C008 | PROVED_HERE | Localement, quand le logarithme relatif existe, `g_±=g0 exp(±X)` et `g_-=g0 g_+^{-1} g0`. |
+| BJ-C009 | PROVED_HERE | En ADM à 2PM, les contraintes ne fixent pas le TT common ; l'évolution peut forcer un TT common sans ajouter de donnée TT homogène indépendante. |
+| BJ-C010 | REFUTED | « Tout common est constraint-only et sans TT ». |
+| BJ-C011 | PROVED_HERE | Le critère DOF correct est l'absence de nouvelle paire TT homogène indépendante, pas l'absence de composantes TT. |
+| BJ-C012 | REFUTED | Une conjugaison instantanée locale `g_-(t)=F[g_+(t)]` métrique-only est génériquement suffisante. Le 2PM dépend aussi des moments/données de phase. |
+| BJ-C013 | REFUTED | Un antipode fixe `z→-z` peut être une symétrie exacte d'un Hamiltonien GR non linéaire avec vertex cubique non nul. |
+| BJ-C014 | PROVED_HERE | Si `Θ_t=Φ_t Θ_0 Φ_{-t}`, l'antipode transporté reste une involution (symplectique si `Θ_0` l'est) et sa première correction est pilotée par le vertex cubique. |
+| BJ-C015 | SOURCE_JANUS | Le corpus Janus 2007 affirme des métriques conjuguées/non indépendantes et écrit des équations à sources opposées. |
+| BJ-C016 | SOURCE_JANUS | Le JSG 2024 distingue les composantes orthochrones/antichrones et donne une action coadjointe où PT inverse `P^μ` tandis que le moment lorentzien suit une graduation différente. |
+| BJ-C017 | SOURCE_JANUS | Le programme topologique 2008 utilise un revêtement à deux feuillets/projectif avec flèches de temps antiparallèles dans les régions adjacentes. |
+| BJ-C018 | SOURCE_JANUS | Les formulations Janus 2021/2023 utilisent deux métriques, deux géodésiques sectorielles et des sources croisées/pull-over dans les versions développées. |
+| BJ-C019 | PROVED_HERE | Deux EH/GR indépendants avec signe cinétique opposé donnent une signature TT indéfinie si les deux spin-2 sont indépendants. |
+| BJ-C020 | REFUTED | Une simple somme/différence de deux actions EH antipodales peut fournir simultanément PF sain et vertex cubique GR. |
+| BJ-C021 | PROVED_HERE | Un seul Fierz–Pauli/GR parent couplé à deux KG via `g_±=η±h+…` donne au linéaire `T_+-T_-` sans KG de mauvais signe. |
+| BJ-C022 | PROVED_HERE | Dans le toy model réduit, `ΔΦ=4πG(ρ_+-ρ_-)` avec `ρ_±>0` produit attraction like-like et répulsion unlike via les géodésiques opposées. |
+| BJ-C023 | PROVED_HERE | Dans un système auxiliaire doublé avec forme orientée et conjugaison anti-symplectique, les contraintes `z_-−J(z_+)=0` sont second-class et réduisent exactement une copie gravitationnelle. |
+| BJ-C024 | PROVED_HERE | Les contraintes de conjugaison purement gravitationnelles ne modifient pas les brackets canoniques internes des deux matières ; aucune identification `ψ_+=ψ_-` n'est induite. |
+| BJ-C025 | PROVED_HERE | Le Hamiltonien réduit contient `H_-[J(z)]` et sa variation produit exactement le terme chain-rule `DJ^† dH_-`. |
+| BJ-C026 | PROVED_HERE | Sous équivariance, Gauss/Lorentz diagonal préserve le graphe de conjugaison. |
+| BJ-C027 | PROVED_HERE | Sous équivariance, les Diff spatiales diagonales préservent le graphe et leur algèbre survit après réduction. |
+| BJ-C028 | PROVED_HERE | Comptage conditionnel Ashtekar–Barbero auxiliaire : après conjugaison second-class + Gauss + Diff spatiales, il reste 6 dimensions de phase ; une unique contrainte scalaire first-class fermerait à 4 = 2 DOF. |
+| BJ-C029 | CONJECTURE | Il existe une formulation Cartan/Holst locale et Diff/Lorentz équivariante réalisant les deux reconstructions sans second spin-2. |
+| BJ-C030 | CONJECTURE | L'unique scalar constraint parent ferme sous Dirac bracket avec la HDA diagonale correcte. |
+| BJ-C031 | PROVED_HERE | Benchmark Kerr : `(M,a)→(-M,-a)` implique `(M,J)→(-M,J)` et respecte la graduation JSG sur masse/spin. |
+| BJ-C032 | PROVED_HERE | Pour Kerr principal, `Ψ2(-M,-a;R)=-conj(Ψ2(M,a;R))` lorsqu'on replie les deux asymptotiques sur un même rayon positif. |
+| BJ-C033 | PROVED_HERE | Le changement de feuille Kerr antichrone considéré envoie le tetrad de Kinnersley sur son opposé local `R=-I4` dans le représentant choisi. |
+| BJ-C034 | PROVED_HERE | L'équation séparée de Teukolsky est covariante sous le map local `(M,a,r,ω,m,s)→(-M,-a,-r,-ω,m,s)` dans les conventions utilisées. |
+| BJ-C035 | REFUTED | La covariance locale Teukolsky implique une équivalence automatique des problèmes QNM des deux branches. |
+| BJ-C036 | PROVED_HERE | La contrainte radiale Bondi pour `β` est quadratique dans le courant relatif et produit un common even sans nouveau mode radiatif. |
+| BJ-C037 | PROVED_HERE | L'inversion du metric angular Bondi est affine aux ordres suivants : les données Coulombiennes et les corrections de connexion empêchent une parité globale naïve de chaque variable. |
+| BJ-C038 | CONJECTURE | Dynamic soldering et corrections affines de connexion dans la récursion Bondi sont deux expressions du même mécanisme géométrique. |
+| BJ-C039 | REFUTED | Le double cover topologique seul réduit le nombre de DOF gravitationnels. |
+| BJ-C040 | REFUTED | L'action fondamentale naïve `∫sqrt(|s|) Tr(Q^2)` fournit à elle seule une complétion GR/Janus saine. |

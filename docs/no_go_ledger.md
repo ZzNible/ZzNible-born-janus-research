@@ -1,0 +1,85 @@
+# No-go ledger
+
+## NG-001 — Deux EH indépendants de signes opposés
+
+**Statut : REFUTED**
+
+Deux spin-2 réels indépendants avec cinétiques `(+,-)` ont une signature interne indéfinie ; une redéfinition réelle inversible ne change pas l'inertie. Ne pas interpréter le signe antichrone comme une deuxième cinétique gravitationnelle indépendante.
+
+## NG-002 — Somme/différence de deux EH antipodaux
+
+**Statut : REFUTED**
+
+Si `g_-(z)=g_+(-z)`, la somme annule les termes impairs (dont le cubic GR) tandis que la différence annule les termes pairs (dont le PF quadratique). Une seule action gravitationnelle parentale est requise.
+
+## NG-003 — Conjugaison naturelle métrique-only locale
+
+**Statut : REFUTED**
+
+Une application Diff-naturelle pointwise bâtie uniquement avec `g` est essentiellement `cg`; fixant le fond elle a tangent `+I`, jamais `-I`. Les corrections locales de courbure de dérivées finies ne résolvent pas l'IR.
+
+## NG-004 — Fixed soldering universel
+
+**Statut : REFUTED**
+
+`δs=0` reproduit le signe au 1PM mais casse génériquement le 2PM/Bianchi si `s` est pris comme background arbitraire. `s` doit être composite, contraint ou dynamiquement reconstruit, sans nouvelle paire canonique.
+
+## NG-005 — Tout common est non-TT
+
+**Statut : REFUTED**
+
+L'ADM 2PM laisse une liberté TT et l'évolution force génériquement une réponse TT quadratique. L'absence de second graviton signifie absence de données homogènes TT indépendantes, non absence de TT.
+
+## NG-006 — Antipode fixe `z→-z` comme symétrie exacte
+
+**Statut : REFUTED**
+
+Une symétrie symplectique fixe `-I` d'un Hamiltonien GR imposerait `H(-z)=H(z)` et tuerait tous les termes impairs, notamment le vertex cubique.
+
+## NG-007 — Deux HDA indépendantes + pull-over spatial local
+
+**Statut : REFUTED**
+
+Les brackets `H-H` utilisent les métriques spatiales respectives comme structure functions. Pour `γ_+≠γ_-`, une identification locale générique échoue ; un contre-exemple TT montre la non-intégrabilité du pull-over spatial. Utiliser une seule jauge parentale.
+
+## NG-008 — Deux Einstein–matière ordinaires puis contrainte de conjugaison
+
+**Statut : REFUTED**
+
+Au linéaire, `h_-=-h_+` combiné à `G[h_+]=T_+`, `G[h_-]=T_-` impose `T_-=-T_+`. Les deux matières ne resteraient pas indépendantes. Le cross-source doit venir du parent/chain rule.
+
+## NG-009 — Double cover = automatiquement un seul graviton
+
+**Statut : REFUTED**
+
+Une involution/deck map fournit une structure géométrique Z2, mais des données de champ aux deux points peuvent rester indépendantes. Il faut une relation de phase space/contrainte/reconstruction.
+
+## NG-010 — 5D GR réel sain donne Janus automatiquement
+
+**Statut : REFUTED**
+
+Le zero-mode sain d'un parent 5D réel standard donne un common massless graviton ; un cinquième temps pour inverser des signes produit des problèmes de ghost. La structure Janus exige plus qu'une dimension réelle supplémentaire.
+
+## NG-011 — Para-complex Palatini/Plebanski minimal
+
+**Statut : REFUTED**
+
+La décomposition naïve se sépare en deux secteurs GR, donc quatre DOF spin-2. Elle ne réalise pas l'unique phase space recherché.
+
+## NG-012 — `Ω^2` ou `Tr(Q^2)` comme dynamique complète
+
+**Statut : REFUTED**
+
+Ces objets sont utiles comme langage cinématique/reconstruction, mais ne reproduisent pas à eux seuls toutes les composantes de la dynamique GR ni le vertex cubique correct.
+
+## NG-013 — QNM partner automatique par covariance Teukolsky
+
+**Statut : REFUTED**
+
+Le map local des PDE ne préserve pas les conditions globales : la branche `(-M,-a)` repliée n'a pas le même future horizon. Pas de spectre QNM simplement `ω→-ω` sans analyse globale.
+
+## NG-014 — Interpréter tout `PT` coadjoint comme simple pullback métrique spacetime
+
+**Statut : REFUTED**
+
+Le `PT` spacetime ordinaire de Schwarzschild conserve le paramètre `M` lorsqu'il échange future/past null infinity ; le signe de charge coadjointe demande un lift/twist gravitationnel supplémentaire.
