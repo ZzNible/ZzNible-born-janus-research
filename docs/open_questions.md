@@ -15,14 +15,43 @@ avec une seule structure function parentale et seulement 2 DOF gravitationnels.
 
 **Falsificateur :** apparition d'un terme non-combinaison des contraintes restantes ou d'une contrainte secondaire imposant une relation entre `ψ_+` et `ψ_-`.
 
-### OQ-002 — Reconstructions premier ordre
+### OQ-002 — Reconstruction différentielle sans second graviton
 
-Trouver `g_±[e,ω]` locales/équivariantes qui :
+Le no-go algébrique élimine désormais `g_-[e,ω,s]` si `s` est purement algébrique et éliminable de façon unique. Construire une reconstruction Diff/Lorentz covariante où le common/soldering est fixé par une contrainte différentielle, topologique ou de bord **sans donnée homogène indépendante**.
 
-- donnent la bonne limite `Dg_-=-Dg_+` dans les directions JSG-odd ;
-- conservent les directions JSG-even ;
-- n'introduisent aucune nouvelle paire canonique ;
-- reproduisent le soldering/midpoint connu au 2PM.
+Conditions minimales :
+
+- `Dg_-=-Dg_+` dans les directions JSG-odd au vide ;
+- directions JSG-even préservées ;
+- aucun second kinetic EH/Holst ;
+- le common 2PM forcé, y compris TT, doit être reconstruit ;
+- aucune nouvelle paire canonique homogène.
+
+### OQ-015 — Algebroid morphism des lapse/shift
+
+Construire explicitement le map état-dépendant
+
+\[
+\Phi_{\pm,z}:(N,N^i)\mapsto(N_\pm,N_\pm^i)
+\]
+
+et vérifier :
+
+\[
+\Phi([u,v]_P)=[\Phi u,\Phi v]_\pm+(R_u\Phi)v-(R_v\Phi)u.
+\]
+
+Le test doit être fait au moins jusqu'au premier ordre non trivial autour de Minkowski.
+
+### OQ-016 — Even Einstein equation comme contrainte de reconstruction
+
+En variables `g_±=s e^{±X}`, tester si
+
+\[
+E_{even}[s,X]=\tfrac12(G[g_+]+G[g_-])=0
+\]
+
+peut être utilisée comme équation de reconstruction du common sans sa propre paire de Cauchy homogène. Déterminer si une formulation locale avec multiplicateurs introduit inévitablement des modes adjoints supplémentaires.
 
 ## P1 — Structure des contraintes
 
