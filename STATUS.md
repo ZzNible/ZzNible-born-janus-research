@@ -4,7 +4,7 @@
 
 ## État en une phrase
 
-La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` passe la cinématique, le 1PM, la réduction Dirac, les deux matières KG indépendantes, Gauss/Lorentz diagonal et Diff spatiales sous équivariance. La première passe sur la contrainte scalaire a maintenant isolé un **nouveau no-go restreint** et la forme correcte du prochain calcul : une reconstruction Cartan/Holst purement algébrique `g_-[e,ω]` sans structure supplémentaire est impossible, et une reconstruction `configuration-only + même normale` force la métrique effective à être conforme à la métrique parentale. La cible devient donc un parent premier ordre avec **lapse/shift pullback dépendant de l'état + réaction des contraintes de conjugaison**, probablement via variables auxiliaires de soldering/coframe sans second terme cinétique gravitationnel.
+La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` passe la cinématique, le 1PM, la réduction Dirac, les deux matières KG indépendantes, Gauss/Lorentz diagonal et Diff spatiales sous équivariance. Les passes HDA/scalar constraint ont maintenant éliminé les reconstructions les plus simples : `metric-only`, `Holst algebraic`, `configuration-only + shared normal`, auxiliaire algébrique unique, et midpoint par moyenne des connexions. La cible se resserre vers une **reconstruction différentielle/topologique/nonlocale sans paire homogène indépendante**, avec pullback lapse/shift état-dépendant réalisant un morphisme de l'algebroïde des déformations d'hypersurface.
 
 ## Architecture retenue
 
@@ -29,116 +29,86 @@ d'où le source linéaire `T_+ - T_-`.
 ## Résultats durs actuellement conservés
 
 - inverse-soldering : `g_- = s^T g_+^{-1} s` ;
-- `A=g_+^{-1}s`, donc `g_-=A^T g_+ A` ;
-- fixed-s chain rule : `δg_-=-A^T(δg_+)A` ;
-- `J=sqrt(|g_-|/|g_+|)=|det A|` ;
+- fixed-s chain rule : `δg_-=-A^Tδg_+A` ;
 - reconstruction Diff-équivariante ⇒ conservation parentale des cross-sources sur shell matière ;
 - aucun `F[g]` local Diff-naturel basé sur la seule métrique ne peut avoir `DF=-I` au vide ;
-- `g_±=g_0 exp(±X)` est la langue exponentielle locale du soldering/midpoint ;
+- `g_±=g0 exp(±X)` est la langue exponentielle locale du soldering/midpoint ;
 - le common 2PM contient génériquement des pièces contraintes/forcées, y compris TT, sans deuxième graviton si aucune donnée homogène TT indépendante n'est introduite ;
-- un antipode fixe `z→-z` ne peut être une symétrie exacte d'une dynamique GR avec vertex cubique non nul ;
-- le JSG impose une graduation non triviale : `P^μ` odd sous PT, `J^{μν}` even ;
-- Kerr benchmark : `(M,J)→(-M,J)` donc `(M,a)→(-M,-a)` ;
-- deux actions EH/GR indépendantes sont abandonnées : deux spin-2 ou destruction du vertex cubique après réduction ;
-- toy model : une gravité + deux KG indépendants donne `T_+-T_-` au linéaire avec Hamiltoniens matière propres positifs ;
-- contraintes de conjugaison anti-symplectiques du système auxiliaire doublé sont second-class et éliminent exactement la seconde copie gravitationnelle ;
-- les brackets matière sont inchangés par cette réduction ;
+- un antipode fixe `z→-z` est incompatible avec le vertex cubique GR ;
+- JSG : `P^μ` odd sous PT, `J^{μν}` even ;
+- Kerr : `(M,J)→(-M,J)` ;
+- une gravité + deux KG indépendants donne `T_+-T_-` au linéaire ;
+- contraintes de conjugaison anti-symplectiques auxiliaires sont second-class et éliminent exactement la seconde copie gravitationnelle ;
 - Gauss/Lorentz diagonal + Diff spatiales sont compatibles sous équivariance ;
-- comptage Ashtekar–Barbero auxiliaire : `36 - 18(second-class) - 2×(3 Gauss + 3 Diff) = 6`; une unique contrainte scalaire first-class donnerait `4`, soit 2 DOF gravitationnels.
+- comptage conditionnel Ashtekar–Barbero : une unique contrainte scalaire first-class donnerait 2 DOF gravitationnels.
 
-## Nouveaux résultats de la passe HDA/scalar constraint
+## Résultats HDA / scalar constraint
 
-### 1. No-go Cartan/Holst algébrique minimal
+### No-go 1 — Holst algébrique minimal
 
-Si `g_-[e,ω]` est locale, algébrique, sans dérivées et sans tenseur interne supplémentaire, l'inhomogénéité de la transformation de `ω` sous Lorentz local force l'indépendance vis-à-vis de `ω`. Avec seulement `e`, `η_{IJ}` et `ε_{IJKL}`, une métrique symétrique Lorentz-invariante est seulement `c e^Tηe`; après normalisation du vide, elle coïncide avec la métrique parentale. Le `R=-I_4` discret change l'orientation/frame mais pas la métrique.
+Une reconstruction `g_-[e,ω]` locale, algébrique, sans dérivées ni structure interne supplémentaire ne peut dépendre de `ω` à cause de sa transformation Lorentz inhomogène ; elle se réduit à la métrique de `e` à un facteur près.
 
-### 2. Lemma HDA shared-normal/configuration-only
+### No-go 2 — shared normal / configuration-only
 
-Pour une matière minimale sur une métrique induite `qbar_ij(q)` avec lapse sectoriel `Nbar=α(q)N`, mais sans tilt du normal et sans dépendance en momenta/dérivées, la fermeture sur **un unique** générateur Diff exige :
-
-\[
-\boxed{\alpha^2\bar q^{ij}=q^{ij}},
-\]
-
-soit
+Pour matière minimale sur `qbar(q)` avec `Nbar=αN`, sans tilt ni dépendance en moments, la fermeture d'une unique HDA exige :
 
 \[
-\boxed{\bar q_{ij}=\alpha^2 q_{ij}}.
+α^2\bar q^{ij}=q^{ij},
 \]
 
-Donc cette sous-classe n'autorise que des métriques conformes. Elle ne peut pas porter une lentille Janus distincte pour les photons.
+soit une métrique conforme au parent. Insuffisant pour la lentille Janus.
 
-### 3. Momentum dependence ultralocale insuffisante dans le secteur homogène
+### No-go 3 — auxiliaire algébrique unique
 
-Une dépendance `qbar(q,p)` produit des cross-brackets gravité-matière et une équation de réparation HDA. Mais, en gelant les coefficients gravitationnels et en prenant un scalaire avec `π` et `∂φ` constants, le terme de réparation se ferme et la condition conforme réapparaît. Une simple dépendance ultralocale aux moments ne suffit donc pas à sauver une métrique non conforme dans ce sous-secteur.
+Un auxiliaire `s` sans dérivées, résolu de façon unique comme `s=S(g)`, redonne un map naturel `g_-=cg` après élimination. Il ne peut pas produire `Dg_-=-Dg_+`.
 
-### 4. Le scalar constraint doit contenir un lapse/shift pullback
+### No-go 4 — mean-connection midpoint
 
-La déformation parentale normale n'est généralement pas normale aux deux métriques physiques. Écrire
+La condition `Γ[s]=(Γ[g_+]+Γ[g_-])/2` n'identifie pas le common 2PM : le `s2` s'annule et il reste une contrainte quadratique non satisfaite par un simple TT générique.
+
+### Structure positive — algebroid morphism
+
+Le map état-dépendant des paramètres de déformation :
 
 \[
-n^\mu=\alpha_\pm n_\pm^\mu+b_\pm^i e_i^\mu
+\Phi_{\pm,z}:(N,N^i)\mapsto(N_\pm,N_\pm^i)
 \]
 
-implique pour shift parent nul :
+doit satisfaire :
 
 \[
-\boxed{
-C_\pm[N]
-=H_{\perp,\pm}[\alpha_\pm N]
-+D_\pm[b_\pm^iN].
-}
+\Phi([u,v]_P)=[\Phi u,\Phi v]_\pm+(R_u\Phi)v-(R_v\Phi)u.
 \]
 
-Les `α_±, b_±^i` sont dépendants de l'état. Leurs brackets avec les variables gravitationnelles et les termes de réaction Dirac sont donc une partie essentielle du problème de fermeture.
-
-## Refus actuels
-
-Ne pas revenir sans raison forte à :
-
-- deux EH indépendants avec signe opposé ;
-- deux groupes `Diff_+ × Diff_-` ;
-- un pull-over spatial local générique identifiant deux HDA ;
-- `g_-(x)=F[g_+(x)]` métrique-only instantané générique ;
-- l'idée que tout common est scalaire/longitudinal ;
-- l'identification automatique « double cover = réduction de DOF » ;
-- l'action naïve `∫Tr(Q^2)` comme dynamique fondamentale complète ;
-- **nouveau :** une reconstruction Cartan/Holst locale algébrique `g_-[e,ω]` sans structure supplémentaire ;
-- **nouveau :** une reconstruction non conforme `configuration-only + shared normal` espérant fermer une unique HDA.
+Les termes supplémentaires sont exactement ceux qu'un test `frozen-coefficient` omet. Si un parent local manifestement Diff-covariant existe, cette compatibilité HDA est structurale plutôt qu'un tuning indépendant.
 
 ## Frontière centrale révisée
 
-Le parent scalaire doit être cherché sous la forme géométriquement correcte :
+Le vrai problème n'est plus de deviner des termes de réaction dans `{H,H}`. Il est de construire une reconstruction Diff/Lorentz-covariante **sans second Cauchy pair**.
+
+Le candidat de travail devient une reconstruction différentielle du common en variables :
 
 \[
-\boxed{
-H_{BJ}[N]
-=H_G[N]
-+\sum_{\sigma=\pm}
-\Big(H_{\perp,\sigma}[\alpha_\sigma N]
-+D_\sigma[b_\sigma^iN]\Big)
-+H_{reaction}[N],
-}
+g_±=s e^{±X},
 \]
 
-où `H_reaction` vient de la préservation/réduction des contraintes de conjugaison/soldering.
-
-La question est :
+avec :
 
 \[
-\{H_{BJ}[N],H_{BJ}[M]\}_D
-\stackrel{?}{=}
-D_{diag}[q_{parent}^{ij}(N\partial_jM-M\partial_jN)]
-+G_{diag}[\cdots].
+E_{odd}=\tfrac12(G[g_+]-G[g_-]),
+\qquad
+E_{even}=\tfrac12(G[g_+]+G[g_-]).
 \]
+
+Au faible champ, `E_odd^(1)` porte le graviton relatif tandis que `E_even^(2)` a exactement la forme `G^(1)[s2]+G^(2)[h,h]` du common forcé déjà vu en ADM/Bondi.
 
 ## Prochaine passe
 
-1. Introduire un **coframe/soldering auxiliaire sans kinetic EH** plutôt que tenter `g_-[e,ω]` algébrique.
-2. Imposer les relations de conjugaison par contraintes second-class compatibles avec Gauss/Lorentz diagonal.
-3. Calculer `α_±` et `b_±^i` à partir des deux reconstructions au 1PM.
-4. Construire le scalar generator total, y compris les multiplicateurs/réactions nécessaires à la conservation des contraintes second-class.
-5. Calculer le principal symbol de `{H,H}_D` au 1PM puis les premiers termes 2PM.
-6. Falsificateur : un coefficient indépendant de `D_+−D_-` ou une contrainte normale matière supplémentaire après réduction.
+1. Tester si `E_even=0` peut servir de **contrainte de reconstruction différentielle** sans introduire de paire homogène indépendante.
+2. Faire le comptage canonique d'une telle implémentation avec multiplicateur : rechercher les modes adjoints/ghosts cachés.
+3. Si toute implémentation locale Markovienne réintroduit une paire canonique, enregistrer un no-go et basculer explicitement vers reconstruction nonlocale/de bord ou secteur topologique.
+4. Conserver comme falsificateur final : toute nouvelle paire homogène spin-2, ou toute contrainte imposant une relation entre les deux matières.
 
-Détails : `research/derivations/2026-08-26_scalar_constraint_hda_pass1.md`.
+Détails :
+- `research/derivations/2026-08-26_scalar_constraint_hda_pass1.md`
+- `research/derivations/2026-08-26_scalar_constraint_hda_pass2.md`
