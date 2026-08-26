@@ -4,7 +4,7 @@
 
 ## État en une phrase
 
-La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante, mais une sous-architecture majeure vient d'être fermée : **l'antichronie stationnaire obtenue comme involution anti-symplectique habillée sur le phase space parent est REFUTED dans le secteur radiatif hard de GR**. Le 2PM/cubic et le 3PM/quartique passaient, mais le quintique/4PM contient un terme résonant non nul relié à la diffusion réelle `2→3` à cinq gravitons. La ligne préférée revient donc à deux reconstructions équivariantes `E_±[z]` sur un seul phase space, sans exiger qu'elles soient reliées par une symétrie dynamique stationnaire.
+La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. La sous-architecture où les deux métriques sont reliées par une involution anti-symplectique **stationnaire** du phase space parent est `REFUTED` par le hard 5-graviton / quintique. La ligne préférée est désormais : **deux reconstructions Diff/Lorentz-équivariantes `E_±[z]` sur un seul phase space, avec un `Z2` agissant dans le fiber des reconstructions et non nécessairement sur `z`**. La covariance Diff impose déjà que les deux métriques aient le même tangent sur les directions de jauge ; seuls des observables physiques/JSG-odd peuvent changer de signe.
 
 ## Architecture retenue
 
@@ -12,175 +12,220 @@ La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` re
 S_{BJ}=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
 \]
 
-Un seul `z` gravitationnel fondamental ; deux métriques reconstruites ; deux matières indépendantes. Le courant matière parent est
+Un seul `z` gravitationnel fondamental ; deux métriques reconstruites ; deux matières indépendantes.
+
+Décomposition exacte :
 
 \[
-(Dg_+)^\dagger T_+ +(Dg_-)^\dagger T_-.
-\]
-
-Dans les directions JSG-odd au vide :
-
-\[
-Dg_-|_0=-Dg_+|_0,
-\]
-
-d'où le `T_+-T_-` linéaire.
-
-## Résultats durs conservés
-
-- inverse-soldering `g_-=s^Tg_+^{-1}s` et chain rule fixed-s `δg_-=-A^Tδg_+A` ;
-- Diff-équivariance des reconstructions ⇒ Noether/Bianchi parent sur shell matière ;
-- aucun map local naturel metric-only ne donne `DF=-I` au vide ;
-- `g_±=g0 exp(±X)` reste le langage local du midpoint/soldering ;
-- le common 2PM contient génériquement des pièces contraintes/forcées, y compris TT ; il n'est sain que sans donnée homogène TT indépendante ;
-- antipode fixe `z→-z` incompatible avec le vertex cubique GR ;
-- JSG : `P^μ` odd sous PT, `J^{μν}` even ; Kerr benchmark `(M,J)→(-M,J)` ;
-- une gravité + deux KG indépendants donne `T_+-T_-` au linéaire ;
-- contraintes auxiliaires de conjugaison anti-symplectiques second-class ⇒ une seule copie gravitationnelle ;
-- Gauss/Lorentz diagonal + Diff spatiales compatibles sous équivariance ;
-- une unique contrainte scalaire first-class fermerait le comptage à 2 DOF gravitationnels.
-
-## No-go de reconstruction établis
-
-1. `metric-only` local naturel ;
-2. Holst algébrique minimal `g_-[e,ω]` ;
-3. `configuration-only + shared normal` non conforme : HDA ⇒ `α² qbar^{ij}=q^{ij}` ;
-4. auxiliaire algébrique unique `s=S(g)` ;
-5. midpoint `Γ[s]=(Γ_++Γ_-)/2` ;
-6. multiplicateur local d'une équation common hyperbolique : mode adjoint + direction cinétique indéfinie ;
-7. first-order `λ(ḱ-F)` : nouvelle paire canonique ;
-8. graphe bilinéaire **finite-jet local** du common TT à 2PM : exclu par le vertex complexe non nul à trois gravitons ;
-9. **nouveau : antichronie stationnaire par canonical dressing** : exclue dans le secteur radiatif hard par un terme résonant quintique `Z5≠0`, équivalent à une diffusion réelle cinq-gravitons non nulle.
-
-## Ce qui avait passé avant le nouveau no-go
-
-### 2PM radiatif
-
-Le vrai cross-source TT quadratique s'annule sur les résonances réelles non nulles de trois ondes. Le noyau formel
-
-\[
-F_2^{TT}=\frac{2A^{TT}}{D}
-\]
-
-est pseudodifférentiel d'ordre zéro et régulier sur les résonances collinéaires non nulles.
-
-Le momentum common est fixé par invariance du graphe ; l'anti-symplecticité permet d'écrire `F2=X_G3` avec
-
-\[
-\{H_2,G_3\}=-H_3^{rad}.
-\]
-
-Cela fournissait une involution habillée formelle
-
-\[
-R_{dress}=T^{-1}R_0T,
+C[z]=\frac12(g_+[z]+g_-[z]),
 \qquad
-R_0(q,p)=(-q,p),
+R[z]=\frac12(g_+[z]-g_-[z]),
 \]
-
-jusqu'au cubic/2PM dans le secteur radiatif non nul.
-
-### 3PM/quartique
-
-Dans un chart canonique time-reversal symmetric,
 
 \[
-H_n\circ R_0=(-1)^nH_n.
+\boxed{g_\pm=C\pm R.}
 \]
 
-Le quartique effectif est automatiquement `R0`-even. Les résonances quatre-ondes sont donc compatibles avec la reversing symmetry et ne constituent pas un no-go.
-
-## Nouveau résultat — quintique / hard scattering
-
-Le degré cinq effectif est `R0`-odd. Sa partie résonante `Z5` ne peut être éliminée par une transformation de normal form. Une reversing symmetry stationnaire demanderait donc
+Avec `Π_±=sqrt(|g_±|)T_±`, la chain rule s'écrit exactement :
 
 \[
-Z_5=0.
+\boxed{
+\mathcal J_z
+=\frac12(DC)^\dagger(\Pi_++\Pi_-)
++\frac12(DR)^\dagger(\Pi_+-\Pi_-).
+}
 \]
 
-Or :
+La différence de sources couple donc au **relative reconstruction**, la somme au **common reconstruction**.
 
-1. des résonances massless réelles non collinéaires `2→3` existent ;
-2. le dressing pseudodifférentiel cubique est asymptotiquement identité sur des wave packets hard à support fréquentiel compact, grâce à la dispersion `t^{-1}` et au caractère bilinéaire d'ordre zéro ;
-3. le hard scattering est donc inchangé par la transformation canonique ;
-4. après suppression de `H3`, l'amplitude tree cinq-gravitons sur la surface de résonance est portée par le coefficient quintique résonant `Z5` ;
-5. une vérification KLT explicite sur une cinématique réelle `2→3` donne une amplitude MHV non nulle (normalisation supprimée : `M5=-108`).
+## Nouveau résultat central — Diff diagonal interdit le full antipode au linéaire
+
+Sous un unique Diff parent :
+
+\[
+g_\pm[f^*z]=f^*g_\pm[z].
+\]
+
+Au vacuum `C[0]=gbar`, `R[0]=0`, pour une direction de jauge `R_0(ξ)` :
+
+\[
+\boxed{
+DC_0[R_0(\xi)]=\mathcal L_\xi\bar g,
+\qquad
+DR_0[R_0(\xi)]=0.
+}
+\]
 
 Donc
 
 \[
-\boxed{Z_5\neq0}
+Dg_{+,0}[R_0(\xi)]
+=Dg_{-,0}[R_0(\xi)]
+=\mathcal L_\xi\bar g.
 \]
 
-sur le secteur hard considéré.
+Le slogan `Dg_-=-Dg_+` est donc faux sur les directions de jauge. Le signe moins ne peut concerner que des directions physiques sélectionnées.
 
-### Conclusion précise
+Si `P_-` projette sur les directions physiques JSG-odd et annule les directions de jauge :
 
 \[
-\boxed{
-\text{Pas d'exacte involution anti-symplectique stationnaire habillée de }R_0
-\text{ compatible avec toute la dynamique radiative Einstein hard.}
-}
+\boxed{J_1=I-2P_-},
 \]
-
-Le mécanisme passe au 2PM et 3PM, puis échoue au 4PM/quintique.
-
-## Ce que ce no-go NE réfute PAS
-
-Il ne réfute pas l'architecture plus générale :
 
 \[
-\boxed{
-g_+=\mathscr E_+[z],\qquad g_-=\mathscr E_-[z],}
+Dg_{+,0}=L,
+\qquad
+Dg_{-,0}=L\circ(I-2P_-),
 \]
-
-avec un seul phase space mais **deux reconstructions qui ne sont pas les images l'une de l'autre par une symétrie dynamique stationnaire**.
-
-Restent ouvertes :
-
-- deux maps de reconstruction équivariants indépendamment définis ;
-- conjugaison transportée dépendant du temps/slice ;
-- reconstruction de bord/scattering/deck ;
-- soft/memory dressing non factorisant ;
-- parent global two-sheet dont le changement de feuille n'est pas une symétrie interne de la S-matrix Einstein à une feuille.
-
-## Hypothèse minimale à abandonner
-
-La conclusion actuelle est nette :
 
 \[
-\boxed{
-\text{abandonner « exact stationary phase-space antichrony » avant d'abandonner « one phase space ».}
-}
+DC_0=L(I-P_-),
+\qquad
+DR_0=LP_-.
 \]
 
-Le reste de la ligne Janus one-gravity/two-metrics demeure mathématiquement ouvert.
+C'est désormais la forme linéaire canonique de la graduation recherchée.
 
-## Frontière centrale révisée
+## Gauge law du relative sector
 
-Le prochain objectif n'est plus d'habiller `R0` à des ordres supérieurs. Il faut construire directement deux reconstructions Diff/Lorentz-équivariantes :
+Pour
 
 \[
-\mathscr E_+,\mathscr E_-:\mathcal P_{parent}\to\mathrm{Met},
+C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
+\qquad
+R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots,
 \]
 
-avec :
+la covariance tensorielle donne :
 
-- `D E_- = - D E_+` dans les directions JSG-odd au vide ;
-- JSG-even préservé ;
-- common 2PM/3PM reconstruit sans nouvelle donnée homogène ;
-- une seule HDA/scalar constraint parentale ;
-- hard five-graviton dynamics reproduite sans sélection odd-particle artificielle ;
-- secteurs soft/charge/Bondi traités comme données de bord et non comme preuve d'une symétrie interne stationnaire.
+\[
+r_1'=r_1,
+\qquad
+r_2'=r_2+2\mathcal L_{\xi_1}r_1.
+\]
 
-## Prochaine passe
+Donc le premier relative perturbation est gauge-invariant sous le Diff diagonal. Le TT kernel 2PM déjà calculé n'est qu'une projection du full tensorial completion ; des pièces scalar/longitudinal sont nécessaires au nonlinear.
 
-1. Reformuler l'architecture sans `E_- = E_+∘R_dress`.
-2. Construire le Taylor général de deux reconstructions `E_±[z]` jusqu'au cubic/quartic avec la graduation JSG mais sans symmetry requirement.
-3. Calculer les conditions imposées par Diff-equivariance, single HDA et chain-rule matter.
-4. Vérifier que la liberté supplémentaire est suffisante pour reproduire le hard 5-point Einstein amplitude sans second spin-2.
-5. Chercher le nombre minimal de kernels indépendants nécessaires ; si cette liberté équivaut implicitement à une deuxième paire canonique, enregistrer le nouveau no-go.
+## Nonlocalité linéaire désormais comprise
+
+Dans le secteur radiatif Minkowski, le benchmark explicite est
+
+\[
+P^{TT}_{ij,kl}
+=\frac12(\theta_{ik}\theta_{jl}+\theta_{il}\theta_{jk}-\theta_{ij}\theta_{kl}),
+\qquad
+\theta_{ij}=\delta_{ij}-\frac{k_i k_j}{|k|^2},
+\]
+
+\[
+\boxed{h^-_{ij}=h^+_{ij}-2(P^{TT}h^+)_{ij}.}
+\]
+
+Il laisse les directions de gauge identiques et retourne les vrais TT. Le `1/|k|^2` montre que la nonlocalité/réduction relationnelle est déjà forcée au linéaire si le relative metric doit être gauge-invariant et se comporter comme `-h_phys` en IR.
+
+Le full projector `P_-` doit encore inclure :
+
+- le scalar/Newtonian Janus odd ;
+- le radiative sector choisi odd ;
+- les directions de charge `P^mu` odd ;
+- les directions JSG-even comme `J^{mu nu}` avec caractère `+1` ;
+- zéro action sur les gauge directions.
+
+## Fiber `Z2` — remplacement de la stationary phase-space symmetry
+
+Assembler :
+
+\[
+\mathbb G[z]=\mathrm{diag}(g_+[z],g_-[z]).
+\]
+
+Le sheet exchange
+
+\[
+\tau=\begin{pmatrix}0&I\\I&0\end{pmatrix}
+\]
+
+agit seulement sur le fiber :
+
+\[
+\tau\mathbb G[z]\tau^{-1}=\mathrm{diag}(g_-[z],g_+[z]).
+\]
+
+Il n'est **pas** requis qu'il existe un état `z'` avec `z'=Rz`. Donc aucun condition `H(Rz)=H(z)` et aucune sélection artificielle des amplitudes impaires n'est imposée.
+
+C'est maintenant le sens préféré de « conjugate but not independent » : deux readouts/reconstructions d'un même état, échangeables comme labels/fiber, sans seconde dynamique gravitationnelle.
+
+## Exponential/Born language conservé
+
+Localement, quand le logarithme existe :
+
+\[
+\boxed{g_\pm=g_0[z]e^{\pm X[z]}.}
+\]
+
+Le fiber exchange est simplement `X -> -X` **au niveau des sorties**, `z` restant inchangé. Le hard 5-point no-go ne s'applique donc pas à cette identité de fiber.
+
+Dans un reduced odd sector où `DX` est inversible, on peut utiliser `X` comme configuration coordinate et garder `g0=g0[X,P_X]` comme reconstruction, pas comme second graviton.
+
+Au 2PM TT :
+
+\[
+g_0=\bar g+S_2[X,P_X]+O(3),
+\]
+
+\[
+\boxed{g_\pm=\bar g\pm\bar gX+S_2+\tfrac12\bar gX^2+O(3).}
+\]
+
+À cubic et au-delà, `g0` n'est plus obligé d'être even en `X`; des `S3,S5,...` sont permis. Cela évite le no-go de parité hard 5-point.
+
+## No-go conservés
+
+1. deux EH/GR indépendants ;
+2. `metric-only` local naturel ;
+3. Holst algébrique minimal `g_-[e,ω]` ;
+4. `configuration-only + shared normal` non conforme ;
+5. auxiliaire algébrique unique `s=S(g)` ;
+6. mean-connection midpoint ;
+7. multiplicateur local d'une équation common hyperbolique ;
+8. graphe common finite-jet local ;
+9. stationary dressed phase-space antichrony : hard quintic `Z5!=0` ;
+10. **full linear antipode appliqué aux gauge directions** : incompatible avec un unique Diff parent.
+
+## Ce qui reste acquis
+
+- inverse-soldering `g_-=s^Tg_+^{-1}s` ;
+- chain rule fixed-s `δg_-=-A^Tδg_+A` hors variation de `s` ;
+- Bianchi/Noether automatique si les reconstructions sont Diff-équivariantes ;
+- one-gravity + two independent KG donne le `T_+-T_-` dans le secteur relative odd ;
+- contraintes de conjugaison auxiliaires peuvent être second-class et supprimer la deuxième copie ;
+- Gauss/Lorentz diagonal + Diff spatiales compatibles sous équivariance ;
+- common 2PM peut contenir TT forcé sans second graviton ;
+- Kerr benchmark `(M,J)->(-M,J)` ; JSG `P^mu` odd, `J^{mu nu}` even ;
+- hard stationary antichrony est refuted, mais **two-reconstruction one-phase-space** reste ouvert.
+
+## Frontière centrale
+
+Le prochain problème concret est de construire le **linear grading operator complet** `P_-` sur les observables Dirac + gauge, puis sa completion nonlinear :
+
+1. radiatif TT ;
+2. scalar/Newtonian/Bardeen ;
+3. vector/stationary angular momentum ;
+4. charges asymptotiques ;
+5. gauge directions.
+
+Benchmarks obligatoires :
+
+\[
+\Phi_-=-\Phi_+,
+\qquad
+(M,J)\mapsto(-M,J),
+\]
+
+plus le benchmark radiatif retenu.
+
+Ensuite : construire `c2,r2` complets satisfaisant les gauge laws, insérer `g_±=C±R` dans **une seule** scalar constraint/HDA, et tester la fermeture.
 
 Détails :
-- `research/derivations/2026-08-26_quartic_parity_pass_and_quintic_resonance_test.md`
 - `research/derivations/2026-08-26_hard_scattering_no_go_stationary_antichrony.md`
+- `research/derivations/2026-08-26_two_reconstruction_fiber_z2.md`
