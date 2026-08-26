@@ -1,6 +1,6 @@
 # Derivation log
 
-Ce fichier consigne les équations structurantes. Pour les détails historiques, voir le checkpoint de migration.
+Ce fichier consigne les équations structurantes. Pour les détails historiques, voir les fichiers de `research/derivations/`.
 
 ## D-001 — Inverse soldering
 
@@ -12,7 +12,7 @@ Sur `E=L_+⊕L_-`, avec pairing `s` :
 \mathcal H=\mathrm{diag}(g_+,g_-).
 \]
 
-La compatibilité `H η_s^{-1} H=η_s` donne :
+La compatibilité `H η_s^{-1} H=η_s` donne
 
 \[
 g_-=s^Tg_+^{-1}s.
@@ -42,7 +42,7 @@ Le terme `δs` est requis génériquement au-delà du 1PM si `s` est une reconst
 
 ## D-003 — Bianchi transport
 
-Pour `C^λ_{μν}=Γ^λ_{μν}[g_-]-Γ^λ_{μν}[g_+]` et un mixte `X^μ_ν` :
+Pour `C^λ_{μν}=Γ^λ_{μν}[g_-]-Γ^λ_{μν}[g_+]` :
 
 \[
 \bar\nabla_\mu X^\mu{}_\nu
@@ -56,11 +56,7 @@ Avec `C^μ_{μλ}=∂_λ ln J` :
 =J[\bar\nabla_\mu X^\mu{}_\nu+C^\lambda{}_{\mu\nu}X^\mu{}_\lambda].
 \]
 
-Le signe du dernier terme dépend de la définition choisie pour `C`; conserver la convention ci-dessus.
-
 ## D-004 — Exponential midpoint
-
-Quand le logarithme relatif existe :
 
 \[
 g_+=g_0e^X,\qquad g_-=g_0e^{-X}.
@@ -73,10 +69,10 @@ X=\epsilon H+O(\epsilon^3),\qquad g_0=\bar g+\epsilon^2S_2+\cdots,
 \]
 
 \[
-g_\pm=\bar g\pm\epsilon\bar gH+\epsilon^2(S_2+\tfrac12\bar gH^2)+\cdots.
+g_\pm=\bar g\pm\epsilon\bar gH+\epsilon^2(S_2+\tfrac12\bar gH^2)+\cdots,
 \]
 
-Si le common coefficient est `k2` :
+et si le common coefficient est `k2` :
 
 \[
 S_2=k_2-\tfrac12\bar gH^2.
@@ -96,33 +92,27 @@ Le source matière parent est la somme des adjoints de ces Jacobiennes appliqué
 
 ## D-006 — ADM 2PM
 
-Dans une section TT :
-
 \[
 \gamma_{ij}=\delta_{ij}+\epsilon q^{TT}_{ij}+\epsilon^2c_{ij},
 \qquad
 K_{ij}=\epsilon p^{TT}_{ij}+\epsilon^2\ell_{ij}.
 \]
 
-Les contraintes fixent les pièces scalar/longitudinal, mais pas `c^{TT},ℓ^{TT}`. L'évolution produit un source TT quadratique. Le choix à un seul graviton consiste à ne pas ajouter de solution homogène TT indépendante au common sector.
+Les contraintes fixent les pièces scalar/longitudinal, mais l'évolution force aussi une réponse TT quadratique. Le choix à un seul graviton interdit seulement une solution homogène TT indépendante.
 
 ## D-007 — Fixed antipode obstruction
 
-Soit `H=H2+H3+…` sur un Darboux phase space et `I(z)=-z`. Si `I` commute avec le flow, alors `H(-z)=H(z)+const`; autour du vide tous les termes impairs disparaissent. Comme GR a `H3≠0`, le fixed antipode exact est incompatible.
+Si `H=H2+H3+…` et `I(z)=-z` commute avec le flow, alors `H(-z)=H(z)+const`; les termes impairs disparaissent. Comme GR a `H3≠0`, le fixed antipode exact est incompatible.
 
 Transport possible :
 
 \[
-\Theta_t=\Phi_t\Theta_0\Phi_{-t},
-\]
-
-\[
-\dot\Theta_t=X_H\circ\Theta_t-D\Theta_t X_H.
+\Theta_t=\Phi_t\Theta_0\Phi_{-t}.
 \]
 
 ## D-008 — Kerr graduation
 
-Kerr : `J=Ma`. La règle JSG `(M,J)→(-M,J)` implique :
+`J=Ma` et la règle JSG `(M,J)→(-M,J)` implique
 
 \[
 (M,a)\to(-M,-a).
@@ -132,41 +122,31 @@ Dans le tetrad principal :
 
 \[
 \Psi_2=-\frac{M}{(r-ia\cos\theta)^3},
+\qquad
+\Psi_2^-=-\overline{\Psi_2^+}
 \]
 
-et au même rayon positif :
-
-\[
-\Psi_2^-=-\overline{\Psi_2^+}.
-\]
-
-Le changement de feuille local utilisé dans le benchmark réalise le signe discret `R=-I4` sur le tetrad de Kinnersley dans le représentant antichrone choisi.
+lorsque les deux asymptotiques sont repliés sur un même rayon positif.
 
 ## D-009 — Bondi backreaction
 
-Pour le metric angular unimodulaire `H`, poser `Q_r=H^{-1}∂_rH`. La contrainte radiale s'écrit :
+Pour `Q_r=H^{-1}∂_rH` :
 
 \[
 ∂_r\beta=\frac r{16}\mathrm{Tr}(Q_r^2).
 \]
 
-Sous `H→H^{-1}`, `Q_r→-HQ_rH^{-1}`, donc :
+Sous `H→H^{-1}`, le carré de trace est invariant, donc avec la même condition asymptotique :
 
 \[
-\beta[H^{-1}]=\beta[H]
+\beta[H^{-1}]=\beta[H].
 \]
-
-avec même condition asymptotique. C'est un exemple exact de common quadratique contraint.
 
 ## D-010 — Toy matière chain-rule
 
-Parent :
-
 \[
-S=S_G[z]+S_m^+[g_+[z],\phi_+]+S_m^-[g_-[z],\phi_-].
+S=S_G[z]+S_m^+[g_+[z],\phi_+]+S_m^-[g_-[z],\phi_-],
 \]
-
-Variation :
 
 \[
 \delta S_m\sim (Dg_+)^\dagger T_++(Dg_-)^\dagger T_-.
@@ -180,40 +160,22 @@ Autour de Minkowski `g_±=η±κh+…` :
 
 ## D-011 — Réduction Dirac
 
-Deux phase spaces auxiliaires avec :
-
 \[
 \Omega_D=\tfrac12(\Omega_+-\Omega_-),
-\]
-
-et anti-symplecticité :
-
-\[
+\qquad
 \mathcal J^*\Omega_-=-\Omega_+.
 \]
 
-Contraintes :
-
-\[
-C^A=y^A-\mathcal J^A(x).
-\]
-
-La matrice de Dirac :
+Pour `C^A=y^A-\mathcal J^A(x)` :
 
 \[
 \Delta=2[D\mathcal J\Pi_+D\mathcal J^T-\Pi_-]=-4\Pi_-.
 \]
 
-Elle est inversible sur le phase space physique. Le Hamiltonien réduit :
+Le Hamiltonien réduit est
 
 \[
 H_{red}=H_G[x]+H_+[x,\psi_+]+H_-[\mathcal J(x),\psi_-].
-\]
-
-Puis :
-
-\[
-dH_{red}=dH_G+dH_+ +D\mathcal J^*dH_-.
 \]
 
 ## D-012 — Jauge diagonale
@@ -224,18 +186,158 @@ dH_{red}=dH_G+dH_+ +D\mathcal J^*dH_-.
 D\mathcal J_z R_\xi^+(z)=R_{\alpha(\xi)}^-(\mathcal Jz).
 \]
 
-Alors les générateurs diagonaux/tordus préservent `C=0`. Pour l'anti-symplecticité orientée, la momentum map se transforme avec le signe opposé ; Gauss/Lorentz diagonal et Diff spatiales survivent après réduction.
+Gauss/Lorentz diagonal et Diff spatiales survivent après réduction.
 
 ## D-013 — Comptage avant scalar constraint
 
-Deux copies Ashtekar–Barbero auxiliaires : `36` dimensions de phase. Conjugaison : `18` second-class ⇒ `18`. Une seule Gauss (3) + une seule Diff spatiale (3), first-class ⇒ retrait de `12`, reste `6`. Une unique scalar constraint first-class retirerait `2`, reste `4` dimensions de phase = `2` DOF gravitationnels.
+Deux copies Ashtekar–Barbero : `36` dimensions de phase. Conjugaison `18` second-class ⇒ `18`. Gauss (3) + Diff spatiales (3), first-class ⇒ retrait de `12`, reste `6`. Une unique scalar constraint first-class donnerait `4`, soit 2 DOF gravitationnels.
 
-## D-014 — Frontière
+## D-014 — HDA algebroid pullback
 
-À construire :
+Pour le map état-dépendant des paramètres de déformation
 
 \[
-H_{BJ}[N]=H_G[z;N]+H_m^+[g_+[z],\psi_+;N]+H_m^-[g_-[z],\psi_-;N]
+\Phi_{\sigma,z}:u\mapsto u_\sigma,
 \]
 
-et vérifier sa fermeture sous **Dirac bracket** avec Gauss et Diff spatiales.
+la compatibilité correcte est
+
+\[
+\Phi_\sigma([u,v]_P)
+=[\Phi_\sigma u,\Phi_\sigma v]_\sigma
++(R_u\Phi_\sigma)v-(R_v\Phi_\sigma)u.
+\]
+
+Les termes supplémentaires sont ceux perdus dans un test frozen-coefficient.
+
+## D-015 — Multiplicateur common hyperbolique
+
+Pour
+
+\[
+S_{rec}=\int\lambda(\mathcal E k-J_2[h,h]),
+\]
+
+variation en `λ` :
+
+\[
+\mathcal E k=J_2,
+\]
+
+variation en `k` :
+
+\[
+\mathcal E\lambda=0.
+\]
+
+Dans le TT, après intégration par parties :
+
+\[
+L_{kin}\sim-\dot\lambda^{TT}\dot k^{TT}.
+\]
+
+Avec `u=(k+λ)/sqrt2`, `v=(k-λ)/sqrt2` :
+
+\[
+\int\lambda\mathcal Ek
+=\frac12\int u\mathcal Eu-\frac12\int v\mathcal Ev.
+\]
+
+Donc la reconstruction locale par multiplicateur réintroduit des modes spin-2 supplémentaires et une direction de mauvais signe.
+
+## D-016 — Graphe invariant et équation homologique
+
+Pour
+
+\[
+\dot z=Az+O(z^2),
+\qquad
+\dot w=Bw+S_2(z,z)+\cdots,
+\]
+
+chercher
+
+\[
+w=F_2(z,z)+O(z^3)
+\]
+
+impose
+
+\[
+\boxed{
+F_2(Az,z)+F_2(z,Az)-BF_2(z,z)=S_2(z,z).
+}
+\]
+
+En Fourier, le dénominateur critique est
+
+\[
+\Phi=\sigma_1\omega_1+\sigma_2\omega_2-\sigma\omega_K.
+\]
+
+## D-017 — Résonances réelles 3-ondes
+
+Pour `p=|k1|`, `q=|k2|`, `c=cosθ` :
+
+mêmes signes de fréquence :
+
+\[
+D=(p+q)^2-|\mathbf k_1+\mathbf k_2|^2=2pq(1-c),
+\]
+
+signes opposés :
+
+\[
+D=(p-q)^2-|\mathbf k_1+\mathbf k_2|^2=-2pq(1+c).
+\]
+
+Donc les résonances réelles non nulles imposent `c=+1` ou `c=-1` : les trois null momenta sont collinéaires.
+
+Le calcul direct du cross-term `G^(2)[h1,h2]`, avec polarizations `+` et `×` indépendantes, donne après projection TT un facteur commun
+
+\[
+\boxed{1-c^2}.
+\]
+
+Donc
+
+\[
+\boxed{S_2^{TT}|_{\rm real\ nonzero\ resonance}=0.}
+\]
+
+Le quotient par le wave denominator a une limite collinéaire finie.
+
+## D-018 — No-go finite-jet local via vertex cubique
+
+Supposons un opérateur bilinéaire différentiel local fini `F2` tel que
+
+\[
+G^{(1)}[F_2(h,h)]+G^{(2)}[h,h]
+\]
+
+soit pure gauge/constraint pour tout `h` libre. Polariser en `h1,h2`, contracter avec un troisième graviton libre `h3` et utiliser l'auto-adjonction formelle de `G^(1)` donne
+
+\[
+\langle h_3,G^{(2)}(h_1,h_2)\rangle=0.
+\]
+
+Une identité finite-jet locale se complexifie analytiquement. Mais Einstein possède l'amplitude complexe non nulle
+
+\[
+\mathcal M_3(1^-,2^-,3^+)
+=\kappa\frac{\langle12\rangle^6}{\langle23\rangle^2\langle31\rangle^2}.
+\]
+
+Contradiction. Donc aucun `F2` bilinéaire finite-jet local ne reconstruit le common TT générique.
+
+## D-019 — Route pseudodifférentielle et zero mode
+
+Pour les modes non résonants, et après annulation amovible sur les résonances réelles non nulles :
+
+\[
+\boxed{
+F_2^{TT}(k_1,k_2)=-\frac{S_2^{TT}(k_1,k_2)}{D(k_1,k_2)}.
+}
+\]
+
+Ce noyau est génériquement pseudodifférentiel/nonlocal sur tranche. Le corner `K=0`, issu d'un mode et de son conjugué, est séparé : projecteur TT standard dégénéré, backreaction DC/charges/memory.
