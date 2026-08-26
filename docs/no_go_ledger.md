@@ -1,121 +1,98 @@
 # No-go ledger
 
 ## NG-001 — Deux EH indépendants de signes opposés
-
-**Statut : REFUTED**
-
-Deux spin-2 réels indépendants avec cinétiques `(+,-)` ont une signature interne indéfinie ; une redéfinition réelle inversible ne change pas l'inertie. Ne pas interpréter le signe antichrone comme une deuxième cinétique gravitationnelle indépendante.
+**Statut : REFUTED** — Deux spin-2 réels indépendants avec cinétiques `(+,-)` ont une signature interne indéfinie.
 
 ## NG-002 — Somme/différence de deux EH antipodaux
-
-**Statut : REFUTED**
-
-Si `g_-(z)=g_+(-z)`, la somme annule les termes impairs (dont le cubic GR) tandis que la différence annule les termes pairs (dont le PF quadratique). Une seule action gravitationnelle parentale est requise.
+**Statut : REFUTED** — La somme tue les termes impairs, la différence les termes pairs ; impossible de garder simultanément PF sain et cubic GR.
 
 ## NG-003 — Conjugaison naturelle métrique-only locale
-
-**Statut : REFUTED**
-
-Une application Diff-naturelle pointwise bâtie uniquement avec `g` est essentiellement `cg`; fixant le fond elle a tangent `+I`, jamais `-I`. Les corrections locales de courbure de dérivées finies ne résolvent pas l'IR.
+**Statut : REFUTED** — Une application Diff-naturelle pointwise bâtie uniquement avec `g` ne peut avoir tangent `-I` au vide.
 
 ## NG-004 — Fixed soldering universel
-
-**Statut : REFUTED**
-
-`δs=0` reproduit le signe au 1PM mais casse génériquement le 2PM/Bianchi si `s` est pris comme background arbitraire. `s` doit être composite, contraint ou dynamiquement reconstruit, sans nouvelle paire canonique.
+**Statut : REFUTED** — `delta s=0` ne survit pas génériquement au 2PM/Bianchi.
 
 ## NG-005 — Tout common est non-TT
+**Statut : REFUTED** — Le common TT forcé existe sans nouvelle donnée homogène indépendante.
 
-**Statut : REFUTED**
-
-L'ADM 2PM laisse une liberté TT et l'évolution force génériquement une réponse TT quadratique. L'absence de second graviton signifie absence de données homogènes TT indépendantes, non absence de TT.
-
-## NG-006 — Antipode fixe `z→-z` comme symétrie exacte
-
-**Statut : REFUTED**
-
-Une symétrie symplectique fixe `-I` d'un Hamiltonien GR imposerait `H(-z)=H(z)` et tuerait tous les termes impairs, notamment le vertex cubique.
+## NG-006 — Antipode fixe `z->-z` comme symétrie exacte
+**Statut : REFUTED** — Il tuerait le vertex cubique GR.
 
 ## NG-007 — Deux HDA indépendantes + pull-over spatial local
+**Statut : REFUTED** — Les structure functions diffèrent pour `gamma_+ != gamma_-`; une seule jauge parentale est requise.
 
-**Statut : REFUTED**
-
-Les brackets `H-H` utilisent les métriques spatiales respectives comme structure functions. Pour `γ_+≠γ_-`, une identification locale générique échoue ; un contre-exemple TT montre la non-intégrabilité du pull-over spatial. Utiliser une seule jauge parentale.
-
-## NG-008 — Deux Einstein–matière ordinaires puis contrainte de conjugaison
-
-**Statut : REFUTED**
-
-Au linéaire, `h_-=-h_+` combiné à `G[h_+]=T_+`, `G[h_-]=T_-` impose `T_-=-T_+`. Les deux matières ne resteraient pas indépendantes. Le cross-source doit venir du parent/chain rule.
+## NG-008 — Deux Einstein-matière ordinaires puis contrainte de conjugaison
+**Statut : REFUTED** — Au linéaire cela impose une relation non physique entre `T_+` et `T_-`.
 
 ## NG-009 — Double cover = automatiquement un seul graviton
-
-**Statut : REFUTED**
-
-Une involution/deck map fournit une structure géométrique Z2, mais des données de champ aux deux points peuvent rester indépendantes. Il faut une relation de phase space/contrainte/reconstruction.
+**Statut : REFUTED** — La topologie seule n'identifie pas les données de champ ; il faut une reconstruction/contrainte de phase space.
 
 ## NG-010 — 5D GR réel sain donne Janus automatiquement
-
-**Statut : REFUTED**
-
-Le zero-mode sain d'un parent 5D réel standard donne un common massless graviton ; un cinquième temps pour inverser des signes produit des problèmes de ghost. La structure Janus exige plus qu'une dimension réelle supplémentaire.
+**Statut : REFUTED** — Le zero-mode sain reste un common graviton ; un second temps introduit des ghosts.
 
 ## NG-011 — Para-complex Palatini/Plebanski minimal
+**Statut : REFUTED** — La décomposition naïve donne deux secteurs GR et quatre DOF spin-2.
 
-**Statut : REFUTED**
-
-La décomposition naïve se sépare en deux secteurs GR, donc quatre DOF spin-2. Elle ne réalise pas l'unique phase space recherché.
-
-## NG-012 — `Ω^2` ou `Tr(Q^2)` comme dynamique complète
-
-**Statut : REFUTED**
-
-Ces objets sont utiles comme langage cinématique/reconstruction, mais ne reproduisent pas à eux seuls toutes les composantes de la dynamique GR ni le vertex cubique correct.
+## NG-012 — `Omega^2` ou `Tr(Q^2)` comme dynamique complète
+**Statut : REFUTED** — Bon langage cinématique, dynamique GR insuffisante.
 
 ## NG-013 — QNM partner automatique par covariance Teukolsky
+**Statut : REFUTED** — Le map local PDE ne préserve pas automatiquement les conditions globales.
 
-**Statut : REFUTED**
-
-Le map local des PDE ne préserve pas les conditions globales : la branche `(-M,-a)` repliée n'a pas le même future horizon. Pas de spectre QNM simplement `ω→-ω` sans analyse globale.
-
-## NG-014 — Interpréter tout `PT` coadjoint comme simple pullback métrique spacetime
-
-**Statut : REFUTED**
-
-Le `PT` spacetime ordinaire de Schwarzschild conserve le paramètre `M` lorsqu'il échange future/past null infinity ; le signe de charge coadjointe demande un lift/twist gravitationnel supplémentaire.
+## NG-014 — Tout PT coadjoint = simple pullback métrique spacetime
+**Statut : REFUTED** — Le signe de charge coadjointe demande un lift/twist gravitationnel supplémentaire.
 
 ## NG-015 — Auxiliaire algébrique unique éliminable
-
-**Statut : REFUTED**
-
-Ajouter un tenseur/coframe auxiliaire `s` sans dérivées puis le résoudre algébriquement et de façon unique comme `s=S(g)` ne contourne pas le no-go naturel. La covariance Diff force `S` à être un map naturel; sans autre structure locale, `S(g)=c g`. Après élimination, `g_-` redevient proportionnel à `g` et son tangent au vide est `+I`, pas le signe Janus.
+**Statut : REFUTED** — Un `s=S(g)` local/naturel retombe sur `s=cg` et ne produit pas le signe Janus.
 
 ## NG-016 — Mean-connection midpoint
-
-**Statut : REFUTED**
-
-La condition `Γ[s]=(Γ[g_+]+Γ[g_-])/2` ne détermine pas le common `s_2` au 2PM : le terme `s_2` s'annule et la condition impose à la place une restriction quadratique sur le relatif. Pour le TT simple `h_xx=f(z), h_yy=-f(z)`, une composante de l'obstruction vaut `Q^z_xx=-1/2 f f'`, non nulle génériquement.
+**Statut : REFUTED** — La condition moyenne sur les connexions impose une obstruction quadratique au lieu de fixer le common.
 
 ## NG-017 — Graphe common bilinéaire finite-jet local
-
-**Statut : REFUTED**
-
-Supposer un opérateur bilinéaire différentiel local à nombre fini de dérivées `F2` tel que `G^(1)[F2(h,h)] + G^(2)[h,h]` soit pure gauge/constraint pour tous les gravitons libres ferait disparaître le vertex cubique on-shell après contraction avec un troisième graviton, par auto-adjonction de `G^(1)`. Une identité locale finite-jet se complexifie analytiquement, mais l'amplitude complexe Einstein à trois gravitons `M3(--+)` est non nulle. Donc le common TT générique ne peut pas être un graphe bilinéaire finite-jet local. Ce no-go n'exclut pas un graphe pseudodifférentiel/nonlocal, elliptique, de bord ou global.
+**Statut : REFUTED** — Contradiction avec l'amplitude complexe Einstein à trois gravitons non nulle.
 
 ## NG-018 — Antichronie stationnaire habillée
-
-**Statut : REFUTED**
-
-Une involution anti-symplectique stationnaire obtenue par canonical dressing de `R0(q,p)=(-q,p)` passe formellement au cubic/2PM et a la bonne parité au quartique/3PM, mais échoue au quintique/4PM dans le secteur radiatif hard. Le dressing pseudodifférentiel est asymptotiquement identité sur des wave packets hard ; une amplitude réelle cinq-gravitons non nulle implique donc un terme résonant quintique `Z5 != 0`, incompatible avec une reversing symmetry stationnaire exacte.
+**Statut : REFUTED** — Le hard five-graviton `Z5 != 0` bloque une reversing symmetry stationnaire exacte.
 
 ## NG-019 — Full linear antipode sur les directions de jauge
-
-**Statut : REFUTED**
-
-Avec un seul Diff parent et deux readouts équivariants, les deux métriques ont le même tangent sur une direction purement gauge : `Dg_+[δξz]=Dg_-[δξz]=L_ξ gbar`. Le signe Janus ne peut donc pas être `-I` sur tout le tangent ; il doit agir seulement sur des observables physiques sélectionnés.
+**Statut : REFUTED** — Avec un seul Diff, les deux readouts ont le même tangent sur une direction pure gauge.
 
 ## NG-020 — Projecteur radiatif Lorentz-covariant metric-only sur le cône nul
+**Statut : REFUTED** — Impossible d'annuler toutes les gauge directions et de conserver les hélicités physiques avec seulement `eta,k` et un projecteur régulier on-shell.
 
+## NG-021 — Opposite Diff charge interne à base fixe
 **Statut : REFUTED**
 
-Il n'existe pas de projecteur linéaire translation-invariant, Lorentz-covariant et régulier sur `k^2=0`, construit uniquement avec `η` et `k`, qui annule toutes les directions de jauge `k_(μ ξ_ν)` tout en agissant comme identité sur les hélicités physiques du graviton. Le transverse projector covariant nécessite `1/k^2` et devient singulier sur le cône nul. Une structure supplémentaire est obligatoire : foliation/reference vector, gauge section, frame asymptotique, boundary/deck ou construction relationnelle.
+Une réalisation one-sheet par
+
+\[
+\delta_\xi\psi_-=-\mathcal L_\xi\psi_-
+\]
+
+échoue parce que `xi -> -xi` n'est pas un automorphisme de l'algèbre des champs de vecteurs. Le bon transport est un pushforward géométrique `tau_*` entre feuilles.
+
+## NG-022 — Pur deck `g_-=tau^*g_+` comme completion Janus complète
+**Statut : REFUTED**
+
+Un pur deck diffeomorphism ne produit que deux géométries isométriques. Il ne suffit donc pas à générer le signe Newtonien opposé ou deux readouts physiques distincts. La structure minimale doit être `deck on base + nontrivial fiber readout/twist`.
+
+## NG-023 — Readout spacetime retarded dans une ordinary causal variational action
+**Statut : REFUTED**
+
+Si `Dg_-` contient `G_ret`, le source variationnel contient l'adjoint `G_adv` sous le pairing standard. On ne peut donc pas avoir génériquement simultanément `retarded readout + ordinary single-history action + purely retarded parent backreaction` sans formalisme causal supplémentaire.
+
+## NG-024 — Bare ADM symplectic form pour physical readout réellement `K`-dependent
+**Statut : REFUTED**
+
+Si un physical readout dépend de `K(q,dot q)`, le Legendre transform impose
+
+\[
+P=\pi_G+\mathcal A_++\mathcal A_-.
+\]
+
+La symplectic form en variables géométriques contient `Omega_mix`; `bare ADM bracket + strictly additive Hamiltonian` n'est donc pas une représentation canonique complète générique.
+
+## NG-025 — Interpréter un gauge embedding field-dependent comme une interaction physique
+**Statut : REFUTED**
+
+Si `g=F_X^*hat g` et `psi=F_X^*hat psi`, la variation simultanée sous `X` est Noether-triviale modulo bord. Les termes obtenus en variant seulement le metric embedding tout en gelant artificiellement la matière ne constituent pas un no-go physique.
