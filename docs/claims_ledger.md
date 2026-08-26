@@ -44,3 +44,8 @@ Chaque entrée a exactement un statut.
 | BJ-C038 | CONJECTURE | Dynamic soldering et corrections affines de connexion dans la récursion Bondi sont deux expressions du même mécanisme géométrique. |
 | BJ-C039 | REFUTED | Le double cover topologique seul réduit le nombre de DOF gravitationnels. |
 | BJ-C040 | REFUTED | L'action fondamentale naïve `∫sqrt(|s|) Tr(Q^2)` fournit à elle seule une complétion GR/Janus saine. |
+| BJ-C041 | PROVED_HERE | Une reconstruction `g_-[e,ω]` locale, algébrique, sans dérivées ni tenseur interne supplémentaire ne peut dépendre de `ω` à cause de sa transformation Lorentz inhomogène ; elle se réduit donc à `c e^Tηe`. |
+| BJ-C042 | PROVED_HERE | Dans la sous-classe `configuration-only + shared normal`, la fermeture d'une unique HDA pour une matière minimale exige `α^2 qbar^{ij}=q^{ij}`, donc une métrique effective conforme au parent. |
+| BJ-C043 | PROVED_HERE | Une dépendance ultralocale `qbar(q,p)` ne répare pas ce mismatch dans le sous-secteur homogène/frozen-coefficient : la condition conforme réapparaît pour `π` et `∂φ` constants arbitraires. |
+| BJ-C044 | PROVED_HERE | Pour deux métriques sur la même hypersurface, une déformation normale parentale se décompose sectoriellement en lapse + shift : `n=α_± n_± + b_±^i e_i`; le scalar generator matière parent contient donc `H_{⊥,±}[α_±N]+D_±[b_±N]`. |
+| BJ-C045 | CONJECTURE | La fermeture non conforme peut être sauvée par le pullback lapse/shift dépendant de l'état et les termes de réaction des contraintes second-class dans un parent auxiliaire à un seul kinetic gravitationnel. |
