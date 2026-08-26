@@ -4,7 +4,7 @@
 
 ## État en une phrase
 
-La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante, mais sa version **locale finite-jet** est exclue au 2PM pour le common TT générique. Le test de résonance réelle radiative passe : les résonances non nulles sont collinéaires et le vrai source TT quadratique s'annule sur cette surface. Le vertex complexe à trois gravitons de GR exclut toutefois un graphe bilinéaire différentiel local de nombre fini de dérivées. La voie la plus locale restante est un **graphe pseudodifférentiel/nonlocal sur tranche**. Un calcul explicite montre que son noyau TT bilinéaire est d'**ordre pseudodifférentiel zéro** et régulier sur les résonances collinéaires non nulles ; le vrai danger se déplace vers les limites soft et le secteur `K=0` (charges/backreaction/memory).
+La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. Sa version **locale finite-jet** est exclue au 2PM pour le common TT générique, mais le secteur radiatif non nul admet formellement un **graphe canonique pseudodifférentiel** : le common coordinate et son momentum sont tous deux déterminés par le même phase space parent via une transformation de normal form générée par un fonctionnel cubique `G3`. Le sheet map peut alors être habillé en une involution anti-symplectique non linéaire jusqu'au 2PM. Le secteur `K=0` est séparé : il relève des contraintes, charges ADM/Bondi et memory, avec la graduation JSG des charges, et non d'un simple « common even » radiatif.
 
 ## Architecture retenue
 
@@ -83,7 +83,7 @@ Donc :
 \boxed{\text{pas de }F_2\text{ bilinéaire finite-jet local générique pour le common TT}.}
 \]
 
-## Nouveau résultat positif — noyau TT explicite
+## Noyau TT pseudodifférentiel
 
 Pour les modes non résonants, et après annulation amovible sur les résonances collinéaires non nulles,
 
@@ -93,39 +93,128 @@ F_2^{TT}=\frac{2A^{TT}}{D}
 
 (dans les conventions du benchmark), avec `A^TT` le cross-source Einstein projeté et `D=Ω²-|K|²`.
 
-Pour les quatre canaux de polarisation `++→+`, `+×→×`, `×+→×`, `××→+`, le facteur résonant s'annule exactement. Les kernels obtenus sont homogènes de degré zéro sous
+Les kernels calculés sont homogènes de degré zéro sous
 
 \[
-(p,q)\mapsto(\lambda p,\lambda q).
+(p,q)\mapsto(\lambda p,\lambda q),
 \]
 
-Donc la reconstruction radiative 2PM survivante est naturellement un **opérateur bilinéaire pseudodifférentiel d'ordre zéro** : nonlocal sur tranche, mais sans croissance UV supplémentaire dans ce benchmark.
+et réguliers sur les résonances collinéaires non nulles. La reconstruction radiative survivante est donc naturellement un opérateur bilinéaire pseudodifférentiel d'ordre zéro.
 
-Les limites collinéaires non nulles sont finies. Les singularités restantes sont soft/IR (`1/p`, `1/q`, `1/|K|`) et surtout le corner
+## Nouveau résultat — complétion canonique du graphe radiatif
+
+Sur le phase space TT réduit, écrire `z=(q,p)` et le would-be common pair `w=(k,π)`. Si
 
 \[
-K=0,
+k=K_2(z,z),
 \]
 
-qui correspond au secteur DC/backreaction/charges/memory et doit être traité séparément des ondes TT radiatives.
+l'invariance du graphe fixe automatiquement le momentum common :
+
+\[
+\boxed{
+P_2(z,z)=K_2(Az,z)+K_2(z,Az)-S_q^{(2)}(z,z),
+}
+\]
+
+avec `π=P2`; en variables oscillateur normalisées `S_q=0` et chaque mode satisfait
+
+\[
+\pi_{12}=-i(\sigma_1\omega_1+\sigma_2\omega_2)k_{12}.
+\]
+
+Donc `π_k` n'est pas une nouvelle donnée de Cauchy.
+
+La condition anti-symplectique de changement de feuille impose localement
+
+\[
+\boxed{
+K_2=\frac{\delta G_3}{\delta p},
+\qquad
+P_2=-\frac{\delta G_3}{\delta q},
+}
+\]
+
+soit `F2=X_{G3}`. L'équation de graphe devient alors l'équation homologique Hamiltonienne
+
+\[
+\boxed{\{H_2,G_3\}=-H_3^{rad}}
+\]
+
+à convention de signe près.
+
+Comme il n'existe pas de résonance réelle 3-onde non nulle avec vertex TT non nul, cette équation admet formellement une solution pseudodifférentielle dans le secteur radiatif non nul.
+
+## Involution antichrone habillée
+
+Soit le map linéaire propre-futur
+
+\[
+R_0(q,p)=(-q,p),
+\qquad R_0^*\Omega=-\Omega.
+\]
+
+Avec la transformation canonique de normal form `T=exp(X_{G3})`, définir
+
+\[
+\boxed{R_{dress}=T^{-1}R_0T.}
+\]
+
+Alors, formellement dans le secteur radiatif non nul jusqu'au 2PM/cubique :
+
+\[
+R_{dress}^2=1,
+\qquad
+R_{dress}^*\Omega=-\Omega,
+\]
+
+et `R_dress` est une symétrie renversante de la dynamique normal-formée à cet ordre.
+
+C'est la première réalisation explicite de l'idée « antipode non linéaire/dressed » compatible avec le vertex cubique sans seconde paire gravitationnelle.
+
+## Secteur `K=0` : charges plutôt que TT radiatif
+
+Le corner `K=0` issu d'un mode et de son conjugué ne doit pas être obtenu en prolongeant le projecteur TT radiatif. L'ADM constraint donne par exemple, en section York,
+
+\[
+\Delta\psi=\frac18(R^{(2)}[q,q]-p^2),
+\]
+
+et pour des données localisées l'inverse Laplacien produit un tail `1/r` dont le coefficient est la correction quadratique de charge ADM.
+
+À null infinity :
+
+\[
+\frac{dm_B}{du}=-\mathcal F_E[N],
+\qquad
+m_-(u)=-m_+(-u),
+\]
+
+avec flux quadratique even mais charge masse JSG-odd. Donc le zero/soft common est gradué par la représentation des charges, pas simplement par l'ordre perturbatif.
+
+## Architecture 2PM révisée en trois canaux
+
+1. **Radiatif non nul TT** : graphe canonique pseudodifférentiel normal-form `F_NF^(2)`.
+2. **Scalar/longitudinal** : contraintes Hamiltonienne/momentum, reconstruction elliptique après gauge fixing.
+3. **Zero/soft/charges** : ADM/Bondi charges, balance laws, memory et données asymptotiques/deck ; graduation JSG propre aux charges.
+
+Ce découpage reste compatible avec un seul phase space gravitationnel. L'existence d'un parent local covariant unique produisant simultanément les trois canaux reste `OPEN`.
 
 ## Frontière centrale
 
-Déterminer si ce graphe pseudodifférentiel peut rester :
+Le prochain risque sérieux n'est plus le cubic/2PM radiatif non nul. Il est :
 
-- un graphe symplectique d'un seul phase space ;
-- compatible avec HDA/Dirac parentale ;
-- compatible avec la graduation JSG ;
-- sans acausalité physique ni nouvelle paire homogène ;
-- dérivable éventuellement d'un **parent local sur une géométrie globale/two-sheet**, même si la reconstruction réduite est spatialement nonlocale.
+- le matching exact du `G3` canonique avec le noyau TT métrique et la HDA ;
+- le secteur soft/`K=0` complet ;
+- surtout le **quartic / 3PM**, où de vraies résonances à quatre ondes existent et peuvent obstruer une conjugaison dressed stationnaire.
 
 ## Prochaine passe
 
-1. Reconstituer le momentum common `π_k` à partir du même noyau et tester l'invariance/symplecticité du graphe `(k,π_k)=F_2(q,p)`.
-2. Analyser les limites soft dans des variables gauge-invariantes.
-3. Traiter `K=0` avec contraintes Hamiltonienne/momentum + ADM/Bondi charges/memory.
-4. Vérifier si les singularités `1/p`, `1/q`, `1/|K|` disparaissent quand le secteur contraint non-TT complet est réintroduit.
-5. Chercher un parent local dont la réduction produit ce noyau d'ordre zéro sans insérer une nonlocalité fondamentale dans l'action matière.
+1. Construire `G3` explicitement dans une convention ADM TT fixée et reproduire les kernels de polarisation du benchmark.
+2. Vérifier explicitement `R_dress` à l'ordre quadratique sur `(q,p)`.
+3. Calculer la charge ADM quadratique d'un paquet d'ondes localisé et la raccorder à Bondi mass/memory.
+4. Passer ensuite au test normal-form **quartique / 3PM** : identifier la partie résonante de `H4 + 1/2{H3,G3}` et sa parité sous `R0`.
+5. Falsificateur : un terme résonant quartique incompatible avec la graduation requise et impossible à éliminer sans nouvelle donnée canonique ou nonlocalité temporelle.
 
 Détails :
 - `research/derivations/2026-08-26_scalar_constraint_hda_pass1.md`
@@ -133,3 +222,4 @@ Détails :
 - `research/derivations/2026-08-26_common_sector_multiplier_no_go.md`
 - `research/derivations/2026-08-26_real_resonance_and_local_graph_no_go.md`
 - `research/derivations/2026-08-26_explicit_tt_normal_form_kernel.md`
+- `research/derivations/2026-08-26_canonical_normal_form_graph_and_zero_mode.md`
