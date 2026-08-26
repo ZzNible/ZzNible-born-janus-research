@@ -95,3 +95,9 @@ Ajouter un tenseur/coframe auxiliaire `s` sans dérivées puis le résoudre alg�
 **Statut : REFUTED**
 
 La condition `Γ[s]=(Γ[g_+]+Γ[g_-])/2` ne détermine pas le common `s_2` au 2PM : le terme `s_2` s'annule et la condition impose à la place une restriction quadratique sur le relatif. Pour le TT simple `h_xx=f(z), h_yy=-f(z)`, une composante de l'obstruction vaut `Q^z_xx=-1/2 f f'`, non nulle génériquement.
+
+## NG-017 — Graphe common bilinéaire finite-jet local
+
+**Statut : REFUTED**
+
+Supposer un opérateur bilinéaire différentiel local à nombre fini de dérivées `F2` tel que `G^(1)[F2(h,h)] + G^(2)[h,h]` soit pure gauge/constraint pour tous les gravitons libres ferait disparaître le vertex cubique on-shell après contraction avec un troisième graviton, par auto-adjonction de `G^(1)`. Une identité locale finite-jet se complexifie analytiquement, mais l'amplitude complexe Einstein à trois gravitons `M3(--+)` est non nulle. Donc le common TT générique ne peut pas être un graphe bilinéaire finite-jet local. Ce no-go n'exclut pas un graphe pseudodifférentiel/nonlocal, elliptique, de bord ou global.
