@@ -4,7 +4,7 @@
 
 ## État en une phrase
 
-La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. La stationary phase-space antichrony est `REFUTED`; la ligne préférée est **deux reconstructions `E_±[z]` sur un seul phase space, avec un `Z2` dans le fiber des readouts**. La deuxième-order completion sous le Diff diagonal peut être reconstruite à partir d'une gauge slice sans nouveau DOF. En revanche, un nouveau no-go montre que le grading radiatif ne peut pas être un projecteur Lorentz-covariant régulier construit avec le metric perturbation seul sur le cône nul : une structure de référence/bord/foliation est inévitable. Le verrou central se déplace donc vers la **refoliation / single-HDA avec frame relationnel ou boundary-defined**.
+La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. La stationary phase-space antichrony est `REFUTED`; la ligne préférée reste **deux reconstructions `E_±[z]` sur un seul phase space, avec un `Z2` dans le fiber des readouts**. La second-order completion sous le Diff diagonal passe sans nouveau DOF. Nouveau résultat important : **le premier vrai test de refoliation normal-normal HDA passe dans un benchmark TT autour de Minkowski** lorsque le frame est défini relationnellement par des clocks gravitationnels construits à partir des variables ADM elles-mêmes. Le mismatch de structure functions est réparé exactement par le terme d'état-dépendance du lapse/shift pullback. Aucun nouveau champ-clock n'est nécessaire.
 
 ## Architecture retenue
 
@@ -52,7 +52,7 @@ DR_0[R_0(\xi)]=0.
 }
 \]
 
-Donc les deux métriques ont le **même** tangent sur les directions de jauge. Le signe moins Janus ne peut concerner que des directions physiques sélectionnées.
+Donc les deux métriques ont le même tangent sur les directions de jauge. Le signe moins Janus ne peut concerner que des directions physiques sélectionnées.
 
 Si `P_-` projette sur les directions physiques odd et annule les gauge directions :
 
@@ -77,21 +77,7 @@ Dans une décomposition SVT Minkowski :
 - **asymptotic four-momentum `P^mu`** : `-1` (`SOURCE_JANUS`) ;
 - **Lorentz charges `J^{mu nu}`** : `+1` (`SOURCE_JANUS`).
 
-Le character operator candidat est donc, par strates :
-
-\[
-\boxed{
-J_1
-=+I_{\mathcal G}
-\oplus(-I)_S
-\oplus(+I)_V
-\oplus(-I)_T
-\oplus(-I)_{P^\mu}
-\oplus(+I)_{J^{\mu\nu}}.
-}
-\]
-
-## Second-order tensorial completion — nouveau PASS kinematique
+## Second-order tensorial completion — PASS kinematique
 
 Avec
 
@@ -101,25 +87,21 @@ C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
 R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots,
 \]
 
-la covariance tensorielle impose
+la covariance impose
 
 \[
 \boxed{r_1'=r_1,}
+\qquad
+\boxed{r_2'=r_2+2\mathcal L_{\xi_1}r_1.}
 \]
+
+Choisir une gauge slice et un dressing `X[z]` donne
 
 \[
-\boxed{r_2'=r_2+2\mathcal L_{\xi_1}r_1,}
+\boxed{C=e^{\mathcal L_X}\widehat C,\qquad R=e^{\mathcal L_X}\widehat R,}
 \]
 
-et les lois standard correspondantes pour `c1,c2`.
-
-Choisir une gauge slice et noter les kernels réduits par des hats. Si `X[z]` est la diffeo field-dependent ramenant la slice vers le représentant arbitraire :
-
-\[
-\boxed{C=e^{\mathcal L_X}\widehat C,\qquad R=e^{\mathcal L_X}\widehat R.}
-\]
-
-À 2PM :
+avec
 
 \[
 \boxed{
@@ -131,7 +113,7 @@ c_2=\widehat c_2+2\mathcal L_{X_1}\widehat c_1+(\mathcal L_{X_2}+\mathcal L_{X_1
 \boxed{r_2=\widehat r_2+2\mathcal L_{X_1}\widehat r_1.}
 \]
 
-Donc la gauge completion tensorielle des kernels TT/scalar/longitudinal est fixée sans nouvelle paire canonique. Le choix réduit minimal `hat r2_TT=0` reste une hypothèse de completion, pas un theorem.
+Aucune nouvelle paire canonique n'est introduite.
 
 ## Noyau common 2PM conservé
 
@@ -148,52 +130,115 @@ Sur la gauge slice :
 - TT nonzero : normal-form pseudodifférentiel d'ordre zéro ;
 - `K=0` : charges ADM/Bondi, memory, données de bord.
 
-Ce common ne représente pas un second graviton tant qu'aucune solution homogène indépendante n'est admise.
+## No-go conservé — pas de projecteur radiatif covariant metric-only
 
-## Nouveau no-go — pas de projecteur radiatif covariant metric-only
+Pour un graviton massless `k^2=0`, il n'existe pas de projecteur Lorentz-covariant régulier construit seulement avec `eta` et `k` qui annule toutes les gauge directions et conserve les hélicités physiques. Le spatial TT projector reste valide sur phase space ADM réduit mais dépend d'une foliation/frame relationnel.
 
-Pour un graviton massless `k^2=0`, il n'existe pas de projecteur Lorentz-covariant régulier construit seulement avec `eta` et `k` qui :
+## Nouveau PASS — clocks gravitationnels relationnels
 
-1. annule toutes les gauge directions `k_(mu xi_nu)` ;
-2. agit comme identité sur les hélicités physiques.
-
-Le transverse projector covariant utilise
-
-\[
-\theta_{\mu\nu}=\eta_{\mu\nu}-\frac{k_\mu k_\nu}{k^2},
-\]
-
-et devient singulier précisément sur le cône nul.
-
-Donc :
+Autour de Minkowski, pour les modes spatiaux non nuls, définir
 
 \[
 \boxed{
-\text{le grading radiatif }P_-\text{ ne peut pas être un readout covariant metric-only sans structure supplémentaire.}
+\tau_Y=-\frac12\Delta^{-1}\pi,
 }
 \]
 
-Le spatial TT projector reste valide sur phase space ADM réduit, mais dépend d'une foliation. Une reconstruction covariante radiative exige au moins un reference vector/frame, une gauge section, des données Bondi/scattering, ou une structure relationnelle/deck.
-
-## Conséquence pour la refoliation/HDA
-
-La nonlocalité/relationnalité n'est plus seulement un effet 2PM : elle est déjà forcée au linéaire dans le radiatif si l'on veut séparer gauge et hélicité physique.
-
-Le HDA test ne peut donc pas tenir `P_-` fixe sous changement de foliation. Il doit inclure la variation du frame/normal qui définit le projector ou la reconstruction boundary data.
-
-Le state-dependent lapse/shift map
+et
 
 \[
-\Phi_{\pm,z}:(N,N^i)\mapsto(N_\pm,N_\pm^i)
+\boxed{
+X_i=\Delta^{-1}\left(\partial^j h_{ij}-\frac12\partial_i h\right).
+}
 \]
 
-doit être complété par la transformation de cette structure relationnelle et satisfaire
+Dans les conventions ADM adoptées :
 
 \[
-\Phi_\sigma([u,v]_P)
-=[\Phi_\sigma u,\Phi_\sigma v]_\sigma
-+(R_u\Phi_\sigma)v-(R_v\Phi_\sigma)u.
+\boxed{\delta_N\tau_Y=N,}
+\qquad
+\boxed{\delta_vX_i=v_i.}
 \]
+
+Donc `(tau_Y,X_i)` sont des coordonnées de jauge gravitationnelles construites avec le **même phase space**, pas de nouveaux champs.
+
+## Premier test normal-normal HDA — PASS
+
+Sur une slice TT/time-symmetric :
+
+\[
+q^+_{ij}=\delta_{ij}+\epsilon h_{ij},
+\qquad
+q^-_{ij}=\delta_{ij}-\epsilon h_{ij}.
+\]
+
+Pour
+
+\[
+\beta_j=N\partial_jM-M\partial_jN,
+\]
+
+le parent exige
+
+\[
+v_+^i=(\delta^{ij}-\epsilon h^{ij})\beta_j,
+\]
+
+alors que le bracket intrinsèque frozen de la branche minus donne
+
+\[
+v_{-,intr}^i=(\delta^{ij}+\epsilon h^{ij})\beta_j.
+\]
+
+Le mismatch est
+
+\[
+-2\epsilon h^{ij}\beta_j.
+\]
+
+Le relational clock induit un shift state-dependent
+
+\[
+\boxed{b_N^i=2\epsilon N h^{ij}\partial_j\tau_Y+O(3).}
+\]
+
+Même si `b_N=0` sur la gauge slice `tau_Y=0`, sa variation donne
+
+\[
+\boxed{
+(\delta_N b_M-\delta_M b_N)^i
+=-2\epsilon h^{ij}\beta_j,
+}
+\]
+
+qui répare **exactement** le mismatch :
+
+\[
+(q_-)^{ij}\beta_j+(\delta_N b_M-\delta_M b_N)^i
+=(q_+)^{ij}\beta_j.
+\]
+
+Donc le morphisme d'algebroïde HDA passe au premier ordre non trivial TT pour deux déformations normales.
+
+Statut : `PROVED_HERE — FIRST REFOLIATION / NORMAL-NORMAL HDA PASS`.
+
+## Conséquence conceptuelle
+
+Le précédent no-go `configuration-only + shared normal` reste valide. La correction minimale requise est désormais identifiée :
+
+\[
+\boxed{
+\text{le pullback de refoliation doit dépendre du momentum/extrinsic curvature, ou équivalent.}
+}
+\]
+
+Le York-clock construit à partir de `pi` fournit exactement cette dépendance sans ajouter de DOF.
+
+## Matière à ce benchmark
+
+La branche matière minus utilise le lapse/shift pullback état-dépendant ; la plus branche utilise le parent descriptor. Au niveau de la structure function HDA testée ici, aucune relation entre les deux matières indépendantes n'est imposée.
+
+Full matter-backreacting scalar closure reste `OPEN`.
 
 ## Fiber Z2
 
@@ -203,15 +248,7 @@ doit être complété par la transformation de cette structure relationnelle et 
 \tau=\begin{pmatrix}0&I\\I&0\end{pmatrix}.
 \]
 
-`tau` échange les outputs sans exiger `z -> Rz`; aucun parity selection rule artificiel n'est imposé au Hamiltonien Einstein.
-
-Localement :
-
-\[
-\boxed{g_\pm=g_0[z]e^{\pm X[z]}.}
-\]
-
-Le fiber exchange agit sur les outputs, pas nécessairement comme dynamical symmetry sur le parent state.
+`tau` échange les outputs sans imposer de dynamical symmetry sur `z`.
 
 ## No-go conservés
 
@@ -229,18 +266,17 @@ Le fiber exchange agit sur les outputs, pas nécessairement comme dynamical symm
 
 ## Frontière centrale révisée
 
-Deux routes restent raisonnables avant d'ajouter tout nouveau champ dynamique :
+Le premier obstacle de refoliation TT est franchi. Le prochain test vraiment discriminant est maintenant :
 
-### Route A — reduced/ADM relational
-
-Construire le grading et `c2,r2` sur une foliation/gauge relationnelle, puis inclure explicitement la transformation du frame sous le single scalar constraint.
-
-### Route B — boundary/scattering/deck
-
-Prendre les données Bondi/scattering/JSG comme données primaires de reconstruction, puis résoudre le bulk inward. Cette route est naturellement compatible avec l'absence d'un helicity projector Lorentz-canonique on-shell.
-
-Le prochain calcul doit tester la première nontrivial refoliation identity pour la Route A ; en parallèle, la Route B doit être formulée comme map exact de données asymptotiques avec grading `(P^mu,J^{mu nu})=(-,+)`.
+1. **scalar/Newtonian + TT combiné** avec les mêmes clocks relationnels ;
+2. extension away from `pi=0` ;
+3. normal-spatial bracket et normal-normal bracket complet ;
+4. insertion du `c2,r2` second-order complet ;
+5. matières indépendantes avec backreaction ;
+6. zero modes `Delta^{-1}` remplacés par charges ADM/Bondi/boundary data ;
+7. traduction Cartan/Holst/Lorentz-covariant du clock/frame relationnel.
 
 Détails :
 - `research/derivations/2026-08-26_second_order_equivariant_reconstruction.md`
 - `research/derivations/2026-08-26_covariant_linear_projector_no_go.md`
+- `research/derivations/2026-08-26_refoliation_york_clock_hda_pass.md`
