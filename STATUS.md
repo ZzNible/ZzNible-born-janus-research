@@ -4,7 +4,7 @@
 
 ## État en une phrase
 
-La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. Sa version **locale finite-jet** est exclue au 2PM pour le common TT générique, mais le secteur radiatif non nul admet formellement un **graphe canonique pseudodifférentiel** : le common coordinate et son momentum sont tous deux déterminés par le même phase space parent via une transformation de normal form générée par un fonctionnel cubique `G3`. Le sheet map peut alors être habillé en une involution anti-symplectique non linéaire jusqu'au 2PM. Le secteur `K=0` est séparé : il relève des contraintes, charges ADM/Bondi et memory, avec la graduation JSG des charges, et non d'un simple « common even » radiatif.
+La piste `ONE gravity + TWO induced metrics + TWO independent matter sectors` reste vivante. La version locale finite-jet est exclue au 2PM pour le common TT, mais le secteur radiatif non nul admet formellement un graphe canonique pseudodifférentiel et une involution antichrone habillée. **Nouvelle correction importante : le quartique/3PM n'est pas le prochain no-go.** La parité Hamiltonienne impose que tout terme quartique effectif soit compatible avec l'involution renversante. Le premier nouvel obstacle radiatif possible apparaît à l'ordre **quintique / 4PM**, via la partie résonante à cinq ondes.
 
 ## Architecture retenue
 
@@ -51,175 +51,128 @@ d'où le `T_+-T_-` linéaire.
 7. first-order `λ(ḱ-F)` : nouvelle paire canonique ;
 8. graphe bilinéaire **finite-jet local** du common TT à 2PM : exclu par le vertex complexe non nul à trois gravitons.
 
-## Résonance réelle 2PM
+## Secteur radiatif 2PM : graphe canonique pseudodifférentiel
 
-Pour deux ondes TT réelles de modules `p,q`, angle `θ`, `c=cosθ`, les coefficients TT du cross-source quadratique calculés directement contiennent tous
-
-\[
-\boxed{1-c^2}.
-\]
-
-Les résonances réelles non nulles imposent `c=+1` (mêmes signes de fréquence) ou `c=-1` (signes opposés), donc
-
-\[
-\boxed{S_2^{TT}|_{\rm real\ resonance}=0.}
-\]
-
-Le falsificateur « source TT résonant réel non nul » ne tue pas la piste.
-
-## No-go de localité finite-jet
-
-Si un opérateur bilinéaire différentiel local fini `F2` satisfaisait génériquement
-
-\[
-G^{(1)}[F_2(h,h)]+G^{(2)}[h,h]=\text{pure gauge/constraint},
-\]
-
-le vertex cubique on-shell devrait s'annuler après contraction avec un troisième graviton libre. Une identité finite-jet locale se complexifie analytiquement, mais Einstein possède `M3(--+)≠0`. Contradiction.
-
-Donc :
-
-\[
-\boxed{\text{pas de }F_2\text{ bilinéaire finite-jet local générique pour le common TT}.}
-\]
-
-## Noyau TT pseudodifférentiel
-
-Pour les modes non résonants, et après annulation amovible sur les résonances collinéaires non nulles,
+Le vrai cross-source TT quadratique s'annule sur les résonances réelles non nulles de trois ondes. Le noyau formel
 
 \[
 F_2^{TT}=\frac{2A^{TT}}{D}
 \]
 
-(dans les conventions du benchmark), avec `A^TT` le cross-source Einstein projeté et `D=Ω²-|K|²`.
+est d'ordre pseudodifférentiel zéro et régulier sur les résonances collinéaires non nulles.
 
-Les kernels calculés sont homogènes de degré zéro sous
-
-\[
-(p,q)\mapsto(\lambda p,\lambda q),
-\]
-
-et réguliers sur les résonances collinéaires non nulles. La reconstruction radiative survivante est donc naturellement un opérateur bilinéaire pseudodifférentiel d'ordre zéro.
-
-## Nouveau résultat — complétion canonique du graphe radiatif
-
-Sur le phase space TT réduit, écrire `z=(q,p)` et le would-be common pair `w=(k,π)`. Si
-
-\[
-k=K_2(z,z),
-\]
-
-l'invariance du graphe fixe automatiquement le momentum common :
-
-\[
-\boxed{
-P_2(z,z)=K_2(Az,z)+K_2(z,Az)-S_q^{(2)}(z,z),
-}
-\]
-
-avec `π=P2`; en variables oscillateur normalisées `S_q=0` et chaque mode satisfait
+Le momentum common est fixé par invariance du graphe ; en variables TT normalisées :
 
 \[
 \pi_{12}=-i(\sigma_1\omega_1+\sigma_2\omega_2)k_{12}.
 \]
 
-Donc `π_k` n'est pas une nouvelle donnée de Cauchy.
-
-La condition anti-symplectique de changement de feuille impose localement
+L'anti-symplecticité implique localement l'existence d'un générateur cubique :
 
 \[
-\boxed{
 K_2=\frac{\delta G_3}{\delta p},
 \qquad
 P_2=-\frac{\delta G_3}{\delta q},
-}
 \]
 
-soit `F2=X_{G3}`. L'équation de graphe devient alors l'équation homologique Hamiltonienne
+et l'équation homologique devient
 
 \[
-\boxed{\{H_2,G_3\}=-H_3^{rad}}
+\{H_2,G_3\}=-H_3^{rad}.
 \]
 
-à convention de signe près.
-
-Comme il n'existe pas de résonance réelle 3-onde non nulle avec vertex TT non nul, cette équation admet formellement une solution pseudodifférentielle dans le secteur radiatif non nul.
-
-## Involution antichrone habillée
-
-Soit le map linéaire propre-futur
+Avec `T=exp(X_G3)` :
 
 \[
+R_{dress}=T^{-1}R_0T,
+\qquad
 R_0(q,p)=(-q,p),
-\qquad R_0^*\Omega=-\Omega.
 \]
 
-Avec la transformation canonique de normal form `T=exp(X_{G3})`, définir
+est formellement une involution anti-symplectique renversante jusqu'au cubic/2PM dans le secteur radiatif non nul.
+
+## Nouveau résultat — règle de parité Hamiltonienne
+
+Dans un chart canonique time-reversal symmetric, la GR vide satisfait `H∘T=H` avec `T(q,p)=(q,-p)`. Comme
 
 \[
-\boxed{R_{dress}=T^{-1}R_0T.}
+R_0(q,p)=(-q,p)=S\circ T(q,p),
 \]
 
-Alors, formellement dans le secteur radiatif non nul jusqu'au 2PM/cubique :
+où `S(q,p)=(-q,-p)`, chaque terme homogène du Hamiltonien satisfait
 
 \[
-R_{dress}^2=1,
-\qquad
-R_{dress}^*\Omega=-\Omega,
+\boxed{H_n\circ R_0=(-1)^nH_n.}
 \]
 
-et `R_dress` est une symétrie renversante de la dynamique normal-formée à cet ordre.
-
-C'est la première réalisation explicite de l'idée « antipode non linéaire/dressed » compatible avec le vertex cubique sans seconde paire gravitationnelle.
-
-## Secteur `K=0` : charges plutôt que TT radiatif
-
-Le corner `K=0` issu d'un mode et de son conjugué ne doit pas être obtenu en prolongeant le projecteur TT radiatif. L'ADM constraint donne par exemple, en section York,
+Pour une anti-symplecticité,
 
 \[
-\Delta\psi=\frac18(R^{(2)}[q,q]-p^2),
+\{F,G\}\circ R_0=-\{F\circ R_0,G\circ R_0\}.
 \]
 
-et pour des données localisées l'inverse Laplacien produit un tail `1/r` dont le coefficient est la correction quadratique de charge ADM.
-
-À null infinity :
+Le générateur cubique `G3` peut être choisi **even** sous `R0`. Après sa transformation :
 
 \[
-\frac{dm_B}{du}=-\mathcal F_E[N],
-\qquad
-m_-(u)=-m_+(-u),
+\boxed{H'_4=H_4+\frac12\{H_3,G_3\}}
 \]
 
-avec flux quadratique even mais charge masse JSG-odd. Donc le zero/soft common est gradué par la représentation des charges, pas simplement par l'ordre perturbatif.
+est automatiquement **even** sous `R0`.
 
-## Architecture 2PM révisée en trois canaux
+### Conclusion
 
-1. **Radiatif non nul TT** : graphe canonique pseudodifférentiel normal-form `F_NF^(2)`.
+\[
+\boxed{\text{Les résonances quatre-ondes ne sont pas une obstruction de symétrie.}}
+\]
+
+Elles peuvent rester physiquement non nulles : leur parité est exactement celle permise par l'involution renversante.
+
+Si l'on normalise le quartique non résonant, le générateur `G4` est odd sous `R0`.
+
+## Premier nouvel obstacle possible : quintique / 4PM
+
+Après élimination du cubic non résonant, tout le degré cinq effectif reste `R0`-odd. En séparant
+
+\[
+H^{eff}_5=Z_5+H_{5,nr},
+\]
+
+le générateur `G5` peut éliminer seulement la partie non résonante. La partie résonante satisfait
+
+\[
+\boxed{Z_5\circ R_0=-Z_5.}
+\]
+
+Pour qu'un `R0` normal-formé reste une reversing symmetry stationnaire à cet ordre, il faut donc
+
+\[
+\boxed{Z_5=0.}
+\]
+
+C'est le premier nouveau test radiatif après le PASS cubic.
+
+Les résonances réelles cinq-ondes sont génériquement non collinéaires (`2→3` massless). Les amplitudes tree Einstein à cinq gravitons sont connues non nulles. Cela constitue une forte alerte que `Z5` soit non nul, mais **ce n'est pas encore PROVED_HERE** car notre dressing `G3/G4` est pseudodifférentiel et l'équivalence de scattering sous cette transformation doit être démontrée.
+
+## Secteur `K=0`
+
+Le zero/soft sector reste séparé du TT radiatif : contraintes ADM, charges, Bondi mass/angular momentum, memory et données de bord. Le flux quadratique peut être even alors que la charge masse reste JSG-odd.
+
+## Architecture 2PM/3PM actuelle en trois canaux
+
+1. **Radiatif non nul TT** : graphe canonique pseudodifférentiel normal-form ; quartique resonant permis.
 2. **Scalar/longitudinal** : contraintes Hamiltonienne/momentum, reconstruction elliptique après gauge fixing.
-3. **Zero/soft/charges** : ADM/Bondi charges, balance laws, memory et données asymptotiques/deck ; graduation JSG propre aux charges.
-
-Ce découpage reste compatible avec un seul phase space gravitationnel. L'existence d'un parent local covariant unique produisant simultanément les trois canaux reste `OPEN`.
+3. **Zero/soft/charges** : ADM/Bondi charges, balance laws, memory et données asymptotiques/deck.
 
 ## Frontière centrale
 
-Le prochain risque sérieux n'est plus le cubic/2PM radiatif non nul. Il est :
+Le prochain test vraiment discriminant de la **time-independent dressed antichrony** est maintenant le quintique/4PM :
 
-- le matching exact du `G3` canonique avec le noyau TT métrique et la HDA ;
-- le secteur soft/`K=0` complet ;
-- surtout le **quartic / 3PM**, où de vraies résonances à quatre ondes existent et peuvent obstruer une conjugaison dressed stationnaire.
-
-## Prochaine passe
-
-1. Construire `G3` explicitement dans une convention ADM TT fixée et reproduire les kernels de polarisation du benchmark.
-2. Vérifier explicitement `R_dress` à l'ordre quadratique sur `(q,p)`.
-3. Calculer la charge ADM quadratique d'un paquet d'ondes localisé et la raccorder à Bondi mass/memory.
-4. Passer ensuite au test normal-form **quartique / 3PM** : identifier la partie résonante de `H4 + 1/2{H3,G3}` et sa parité sous `R0`.
-5. Falsificateur : un terme résonant quartique incompatible avec la graduation requise et impossible à éliminer sans nouvelle donnée canonique ou nonlocalité temporelle.
+1. construire `H5_eff` dans la même convention canonique que `G3` ;
+2. extraire sa partie résonante `Z5` ;
+3. l'évaluer sur un vrai `2→3` graviton scattering réel non collinéaire ;
+4. démontrer si le dressing pseudodifférentiel est asymptotiquement identité/scattering-equivalent ;
+5. si `Z5≠0`, enregistrer un no-go pour la **conjugaison antichrone stationnaire par dressing canonique** au-delà du 3PM, sans pour autant réfuter la plus générale architecture à deux reconstructions sur un seul phase space.
 
 Détails :
-- `research/derivations/2026-08-26_scalar_constraint_hda_pass1.md`
-- `research/derivations/2026-08-26_scalar_constraint_hda_pass2.md`
-- `research/derivations/2026-08-26_common_sector_multiplier_no_go.md`
-- `research/derivations/2026-08-26_real_resonance_and_local_graph_no_go.md`
-- `research/derivations/2026-08-26_explicit_tt_normal_form_kernel.md`
 - `research/derivations/2026-08-26_canonical_normal_form_graph_and_zero_mode.md`
+- `research/derivations/2026-08-26_quartic_parity_pass_and_quintic_resonance_test.md`
