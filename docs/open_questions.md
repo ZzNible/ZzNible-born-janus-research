@@ -15,57 +15,84 @@ avec une seule structure function parentale et seulement 2 DOF gravitationnels.
 
 **Falsificateur :** apparition d'un terme non-combinaison des contraintes restantes ou d'une contrainte secondaire imposant une relation entre `ψ_+` et `ψ_-`.
 
-### OQ-002 — Reconstruction différentielle sans second graviton
+### OQ-002 — Reconstruction sans second graviton
 
-Le no-go algébrique élimine désormais `g_-[e,ω,s]` si `s` est purement algébrique et éliminable de façon unique. Construire une reconstruction Diff/Lorentz covariante où le common/soldering est fixé par une contrainte différentielle, topologique ou de bord **sans donnée homogène indépendante**.
+Les versions algébriques/locales finite-jet ont été éliminées. Construire une reconstruction Diff/Lorentz covariante où le common/soldering est fixé sans donnée homogène indépendante, via l'une des voies encore ouvertes :
 
-Conditions minimales :
+- graphe pseudodifférentiel/nonlocal sur tranche ;
+- reconstruction elliptique ;
+- reconstruction de bord/scattering ;
+- structure globale/two-sheet ;
+- secteur topologique/dégénéré sans DOF local.
 
-- `Dg_-=-Dg_+` dans les directions JSG-odd au vide ;
-- directions JSG-even préservées ;
-- aucun second kinetic EH/Holst ;
-- le common 2PM forcé, y compris TT, doit être reconstruit ;
-- aucune nouvelle paire canonique homogène.
+Conditions minimales : `Dg_-=-Dg_+` sur les directions JSG-odd, JSG-even préservé, aucun second EH/Holst, common 2PM forcé reproduit, aucun second Cauchy pair.
 
-### OQ-015 — Algebroid morphism des lapse/shift
+### OQ-015 — Algebroid morphism lapse/shift
 
-Construire explicitement le map état-dépendant
+Construire explicitement
 
 \[
 \Phi_{\pm,z}:(N,N^i)\mapsto(N_\pm,N_\pm^i)
 \]
 
-et vérifier :
+et vérifier
 
 \[
-\Phi([u,v]_P)=[\Phi u,\Phi v]_\pm+(R_u\Phi)v-(R_v\Phi)u.
+\Phi([u,v]_P)=[\Phi u,\Phi v]_\pm+(R_u\Phi)v-(R_v\Phi)u
 \]
 
-Le test doit être fait au moins jusqu'au premier ordre non trivial autour de Minkowski.
+au premier ordre non trivial autour de Minkowski.
 
-### OQ-016 — Even Einstein equation comme contrainte de reconstruction
+### OQ-016 — Common hyperbolique local
 
-En variables `g_±=s e^{±X}`, tester si
+**Résolu négativement pour le multiplicateur local ordinaire.**
+
+`λ(Ek-J_2)` réintroduit l'équation adjointe `Eλ=0` et des modes TT supplémentaires ; `λ(ḱ-F)` ajoute une paire canonique. Conserver cette entrée uniquement comme no-go historique.
+
+### OQ-017 — Noyau normal-form/pseudodifférentiel `F2`
+
+Construire explicitement, dans les variables ADM réduites,
 
 \[
-E_{even}[s,X]=\tfrac12(G[g_+]+G[g_-])=0
+F_2^{TT}(k_1,k_2)=-\frac{S_2^{TT}(k_1,k_2)}{D(k_1,k_2)}.
 \]
 
-peut être utilisée comme équation de reconstruction du common sans sa propre paire de Cauchy homogène. Déterminer si une formulation locale avec multiplicateurs introduit inévitablement des modes adjoints supplémentaires.
+À déterminer :
+
+- ordre pseudodifférentiel ;
+- régularité collinéaire après annulation du facteur résonant ;
+- singularités IR/soft ;
+- dépendance exacte à `q,p` ;
+- compatibilité symplectique du graphe.
+
+### OQ-018 — Secteur `K=0` / memory / charges
+
+Traiter séparément le produit mode-conjugué `K=0`, où le TT projector usuel dégénère. Raccorder :
+
+- contraintes Hamiltonienne/momentum ;
+- variation des charges ADM/Bondi ;
+- memory ;
+- midpoint/common DC.
+
+Déterminer si ce secteur est elliptique/constraint-driven ou requiert une histoire de bord.
+
+### OQ-019 — Parent local vs reconstruction réduite nonlocale
+
+Une reconstruction pseudodifférentielle sur phase space réduit peut-elle provenir d'un parent **local** sur une géométrie globale/two-sheet, la nonlocalité n'apparaissant qu'après résolution des contraintes/gauge ? C'est désormais une question architecturale centrale.
 
 ## P1 — Structure des contraintes
 
 ### OQ-003 — Lorentz complet sans time gauge
 
-Refaire la compatibilité des contraintes de conjugaison avec la formulation Holst Lorentz-covariante complète et ses contraintes de simplicité/second-class propres.
+Refaire la compatibilité des contraintes de conjugaison avec la formulation Holst Lorentz-covariante complète et ses contraintes propres.
 
 ### OQ-004 — Dirac matrix non linéaire
 
-Calculer la matrice de Dirac complète lorsque `D J(z)` dépend de l'état, puis vérifier non-dégénérescence dans les vraies directions physiques.
+Calculer la matrice de Dirac complète lorsque `D J(z)` dépend de l'état et vérifier sa non-dégénérescence dans les directions physiques.
 
 ### OQ-005 — Structure function du HDA
 
-Identifier quelle métrique/reconstruction détermine `β^i=q^{ij}(N∂_jM-M∂_jN)` dans le parent. Elle ne peut pas être simultanément `q_+` et `q_-` si elles sont indépendantes ; le parent doit fournir une unique structure.
+Identifier quelle métrique/reconstruction détermine `β^i=q^{ij}(N∂_jM-M∂_jN)` dans le parent et comment elle se projette vers les deux métriques physiques.
 
 ## P2 — Matière et énergie
 
@@ -75,31 +102,31 @@ Identifier quelle métrique/reconstruction détermine `β^i=q^{ij}(N∂_jM-M∂_
 
 ### OQ-007 — Hamiltonien propre/orienté
 
-Définir proprement les générateurs d'énergie des deux secteurs avec leurs futurs propres et vérifier bornes classiques en présence d'interactions gravitationnelles.
+Définir les générateurs d'énergie des deux secteurs avec leurs futurs propres et vérifier les bornes classiques avec interaction gravitationnelle.
 
 ## P3 — Non-linéaire/radiatif
 
 ### OQ-008 — Common TT forcé
 
-Raccorder coefficient par coefficient l'ADM 2PM forcé, le transported antipode et le midpoint exponentiel.
+Raccorder coefficient par coefficient l'ADM 2PM forcé, le noyau normal-form, le midpoint exponentiel et le transported antipode.
 
 ### OQ-009 — Bondi/BMS second ordre
 
-Fixer les frames BMS des deux branches avant de comparer memory, charges et common sector.
+Fixer les frames BMS avant de comparer memory, charges et common sector.
 
 ### OQ-010 — Kerr second ordre
 
-Vérifier la graduation `(M,J)` et les flux au second ordre avec conditions aux bords propres, sans utiliser la pathologie globale du `r<0` standard comme fondement physique.
+Vérifier la graduation `(M,J)` et les flux au second ordre avec conditions aux bords propres.
 
 ## P4 — QFT
 
 ### OQ-011 — Soft graviton
 
-Reprendre le no-go de l'universalité du graviton massless avec momenta orientés/branches et déterminer si le loophole est réel ou seulement un changement de notation.
+Reprendre l'universalité du graviton massless avec momenta orientés/branches et déterminer si le loophole est réel.
 
 ### OQ-012 — GNS/superselection
 
-Déterminer si les secteurs antichrones doivent être des représentations disjointes plutôt qu'un unique Fock space. Vérifier vacuum stability et unitarité.
+Déterminer si les secteurs antichrones doivent être des représentations disjointes ; vérifier vacuum stability et unitarité.
 
 ### OQ-013 — Mesure Dirac
 
@@ -109,4 +136,4 @@ Au non linéaire, calculer `sqrt(det Δ)` et rechercher nouveaux pôles/anomalie
 
 ### OQ-014 — Deux équations publiées vs une équation parentale
 
-Montrer si la seconde équation métrique Janus publiée peut être une projection/conjuguée/conséquence d'un parent unique. Sinon, documenter clairement que notre construction est une nouvelle complétion possible et non une dérivation du JCM publié.
+Montrer si la seconde équation métrique Janus publiée peut être une projection/conjuguée/conséquence d'un parent unique. Sinon, documenter explicitement que notre construction est une nouvelle complétion possible.
