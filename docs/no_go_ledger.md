@@ -101,3 +101,21 @@ La condition `Γ[s]=(Γ[g_+]+Γ[g_-])/2` ne détermine pas le common `s_2` au 2P
 **Statut : REFUTED**
 
 Supposer un opérateur bilinéaire différentiel local à nombre fini de dérivées `F2` tel que `G^(1)[F2(h,h)] + G^(2)[h,h]` soit pure gauge/constraint pour tous les gravitons libres ferait disparaître le vertex cubique on-shell après contraction avec un troisième graviton, par auto-adjonction de `G^(1)`. Une identité locale finite-jet se complexifie analytiquement, mais l'amplitude complexe Einstein à trois gravitons `M3(--+)` est non nulle. Donc le common TT générique ne peut pas être un graphe bilinéaire finite-jet local. Ce no-go n'exclut pas un graphe pseudodifférentiel/nonlocal, elliptique, de bord ou global.
+
+## NG-018 — Antichronie stationnaire habillée
+
+**Statut : REFUTED**
+
+Une involution anti-symplectique stationnaire obtenue par canonical dressing de `R0(q,p)=(-q,p)` passe formellement au cubic/2PM et a la bonne parité au quartique/3PM, mais échoue au quintique/4PM dans le secteur radiatif hard. Le dressing pseudodifférentiel est asymptotiquement identité sur des wave packets hard ; une amplitude réelle cinq-gravitons non nulle implique donc un terme résonant quintique `Z5 != 0`, incompatible avec une reversing symmetry stationnaire exacte.
+
+## NG-019 — Full linear antipode sur les directions de jauge
+
+**Statut : REFUTED**
+
+Avec un seul Diff parent et deux readouts équivariants, les deux métriques ont le même tangent sur une direction purement gauge : `Dg_+[δξz]=Dg_-[δξz]=L_ξ gbar`. Le signe Janus ne peut donc pas être `-I` sur tout le tangent ; il doit agir seulement sur des observables physiques sélectionnés.
+
+## NG-020 — Projecteur radiatif Lorentz-covariant metric-only sur le cône nul
+
+**Statut : REFUTED**
+
+Il n'existe pas de projecteur linéaire translation-invariant, Lorentz-covariant et régulier sur `k^2=0`, construit uniquement avec `η` et `k`, qui annule toutes les directions de jauge `k_(μ ξ_ν)` tout en agissant comme identité sur les hélicités physiques du graviton. Le transverse projector covariant nécessite `1/k^2` et devient singulier sur le cône nul. Une structure supplémentaire est obligatoire : foliation/reference vector, gauge section, frame asymptotique, boundary/deck ou construction relationnelle.
