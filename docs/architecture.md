@@ -5,44 +5,74 @@
 Un seul état gravitationnel fondamental :
 
 \[
-z\in\mathcal P_{grav}.
+\boxed{z\in\mathcal P_{grav}.}
 \]
 
-Deux métriques physiques sont reconstruites :
+Deux métriques physiques sont des readouts du même état :
 
 \[
 \boxed{g_+=\mathscr E_+[z],\qquad g_-=\mathscr E_-[z].}
 \]
 
-Les deux secteurs matière sont indépendants et se couplent minimalement à leur propre métrique.
+La relation entre les deux readouts n'est pas une stationary symmetry `z->Rz`. Cette sous-piste est réfutée par le hard five-graviton no-go.
 
-La relation entre les métriques **n'est plus supposée provenir d'une symétrie stationnaire du phase space parent**. Cette sous-piste est réfutée par le hard five-graviton/quintic no-go.
+## 2. Global two-sheet structure
 
-## 2. Action minimale
+Introduire un two-fold cover
 
 \[
-S=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
+\pi:\widetilde M\to M,
+\qquad
+\tau^2=1,
 \]
 
-Une seule action gravitationnelle fondamentale. Deux actions matière.
+et un exchange/twist dans le fiber des readouts.
 
-## 3. Common/relative outputs
+Le bundle naturel est
 
-Définir exactement :
+\[
+\boxed{
+\mathcal E_{met}
+=\widetilde M\times_{\mathbb Z_2}
+(\mathrm{Met}\times\mathrm{Met}).
+}
+\]
+
+Le deck agit sur la base ; le `Z2` du fiber échange/transforme les deux readouts.
+
+Important :
+
+\[
+\boxed{g_-=\tau^*g_+}
+\]
+
+seul est insuffisant, car cela ne donne que deux géométries isométriques. Le modèle exige un **nontrivial fiber reconstruction/twist** en plus du deck.
+
+## 3. Action minimale
+
+La forme cible reste
+
+\[
+\boxed{
+S=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
+}
+\]
+
+Une seule action cinétique gravitationnelle. Deux matières indépendantes, chacune minimale dans son propre readout.
+
+Si un physical readout dépend de `K`, la structure canonique complète doit inclure la correction de Legendre/symplectic form correspondante ; la formule ci-dessus est une notation covariante, pas l'affirmation d'un bare ADM Hamiltonian strictement additif.
+
+## 4. Common / relative readouts
 
 \[
 C=\frac12(g_++g_-),
 \qquad
 R=\frac12(g_+-g_-),
-\]
-
-\[
+\qquad
 \boxed{g_\pm=C\pm R.}
 \]
 
-`C[z]` est le common/midpoint reconstruction ; `R[z]` le relative reconstruction.
-
-Avec `Pi_±=sqrt(|g_±|)T_±`, la variation matière est :
+Avec `Pi_±=sqrt(|g_±|)T_±` :
 
 \[
 \boxed{
@@ -52,205 +82,241 @@ Avec `Pi_±=sqrt(|g_±|)T_±`, la variation matière est :
 }
 \]
 
-La somme des stress couple au common, la différence au relative.
+Sur les physical odd directions, le relative Jacobian donne la différence de sources. Sur les gauge directions, les deux readouts ont le même tangent.
 
-## 4. Diff diagonal et graduation linéaire
+## 5. Physical readout vs gauge embedding
 
-Les deux maps doivent être Diff-équivariants :
-
-\[
-g_\pm[f^*z]=f^*g_\pm[z].
-\]
-
-Au vacuum `C[0]=gbar`, `R[0]=0`, une direction de gauge `R_0(ξ)` satisfait :
+Factoriser autant que possible
 
 \[
-DC_0[R_0(\xi)]=\mathcal L_\xi\bar g,
-\qquad
-DR_0[R_0(\xi)]=0.
-\]
-
-Donc les deux métriques ont **le même tangent sur les gauge directions**.
-
-Le signe Janus ne s'applique qu'à des directions physiques sélectionnées. Écrire :
-
-\[
-T_0\mathcal P=\mathcal G\oplus V_-\oplus V_+,
-\]
-
-avec `G` gauge, `V_-` JSG-odd, `V_+` JSG-even.
-
-Si `P_-` projette sur `V_-` et annule `G`, alors :
-
-\[
-\boxed{J_1=I-2P_-}
-\]
-
-et
-
-\[
-Dg_{+,0}=L,
-\qquad
-Dg_{-,0}=L\circ J_1.
-\]
-
-C'est la forme linéaire correcte du « conjugate but not independent ».
-
-## 5. Benchmark TT et nonlocalité réduite
-
-Sur une tranche Minkowski :
-
-\[
-\theta_{ij}=\delta_{ij}-\frac{k_i k_j}{|k|^2},
+\boxed{
+g_\sigma=F_{X_\sigma[z]}^*\widehat g_\sigma,}
 \]
 
 \[
-P^{TT}_{ij,kl}
-=\frac12(\theta_{ik}\theta_{jl}+\theta_{il}\theta_{jk}-\theta_{ij}\theta_{kl}).
+\boxed{\psi_\sigma=F_{X_\sigma[z]}^*\widehat\psi_\sigma.}
 \]
 
-Le benchmark radiatif :
+Le `F_X` est le gauge/frame embedding. Les hatted variables portent le physical readout.
+
+Pour une matière généralement covariante, la variation simultanée sous un changement de frame est Noether-triviale modulo bord. Ne jamais interpréter comme interaction physique un terme provenant uniquement du metric embedding si la matière correspondante n'a pas été co-transportée.
+
+## 6. Une seule Diff parentale
+
+Un internal opposite charge
 
 \[
-\boxed{h^-_{ij}=h^+_{ij}-2(P^{TT}h^+)_{ij}}
+\delta_\xi\psi_-=-\mathcal L_\xi\psi_-
 \]
 
-flippe les TT et laisse les gauge directions identiques.
+est impossible : `xi->-xi` n'est pas un automorphisme de l'algèbre Diff.
 
-Le `1/|k|^2` montre qu'après réduction/gauge-fixing la reconstruction relative est naturellement pseudodifférentielle/nonlocale sur tranche. Cela n'implique pas encore qu'un parent covariant doive être fondamentalement nonlocal.
-
-## 6. Gauge completion nonlinéaire
-
-Avec
+Le bon transport entre feuilles est
 
 \[
-C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
-\qquad
-R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots,
+\boxed{\delta_\xi\psi_-=\mathcal L_{\tau_*\xi}\psi_-.}
 \]
 
-et `ξ=εξ1+ε²ξ2/2+...`, l'équivalence tensorielle impose :
+Puisque
 
 \[
-r_1'=r_1,
+\tau_*[\xi,\eta]=[\tau_*\xi,\tau_*\eta],
 \]
+
+il s'agit bien d'une représentation de la même Diff parentale, pas de `Diff_+ x Diff_-`.
+
+## 7. Pull-over géométrique des déformations
+
+Pour chaque branche :
 
 \[
-\boxed{r_2'=r_2+2\mathcal L_{\xi_1}r_1.}
+\rho_{\sigma,z}(N,N^i)=Nn_\sigma+N^ie_i^{(\sigma)}.
 \]
 
-Le relative perturbation linéaire est gauge-invariant ; les higher jets doivent fournir la completion tensorielle requise.
-
-## 7. Taylor jets indépendants au-delà du linéaire
-
-Écrire :
+Définir
 
 \[
-\mathscr E_\pm(z)=\bar g+L_\pm z+\frac12B_\pm(z,z)+\frac16C_\pm(z,z,z)+\cdots.
+\boxed{
+\Phi_{-,z}
+=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}.
+}
 \]
 
-Après le hard five-point no-go, **ne pas** imposer la parité qui suivrait d'un `z -> Rz` stationary parent symmetry.
+C'est la définition géométrique du pull-over lapse/shift : convertir le descriptor en vecteur spacetime, le transporter par le deck, puis le redécomposer dans le normal/tangent frame de `g_-`.
 
-Les jets `B_±,C_±,...` sont déterminés par :
-
-- Diff/Lorentz equivariance ;
-- single HDA/scalar constraint ;
-- GR nonlinear dynamics ;
-- JSG charge grading ;
-- absence de seconde donnée homogène.
-
-Ils ne sont pas contraints par un antipode parent exact.
-
-## 8. Fiber Z2
-
-Assembler :
+Elle implique
 
 \[
-\mathbb G[z]=\mathrm{diag}(g_+[z],g_-[z]).
+\boxed{
+\Phi_-([u,v]_+)
+=[\Phi_-u,\Phi_-v]_-
++(R_u\Phi_-)v-(R_v\Phi_-)u.
+}
 \]
 
-Le sheet exchange agit sur le **fiber de reconstruction** :
+Le York/CMC benchmark est une représentation ADM locale de ce mécanisme et non une structure fondamentale supplémentaire.
+
+## 8. Linear folded source
+
+Sur le reduced physical tangent, soit
 
 \[
-\tau=\begin{pmatrix}0&I\\I&0\end{pmatrix},
-\qquad
-\tau\mathbb G[z]\tau^{-1}
-=\mathrm{diag}(g_-[z],g_+[z]).
+J_1=I-2P_-.
 \]
 
-Aucun map `z -> Rz` n'est requis. Donc ce Z2 ne contraint pas le Hamiltonien parent par une sélection de parité et n'interdit pas les amplitudes impaires de GR.
-
-## 9. Soldering/Born/exponential language
-
-La relation inverse-soldering reste utile :
+Avec `L=D\hat g_{+,0}` et après repliage de la feuille minus :
 
 \[
-g_-=s^Tg_+^{-1}s.
+\boxed{
+\mathcal J_z^{(1)}
+=\frac12L^\dagger
+\left(
+\Pi_++J_1^\dagger\tau^*\Pi_-
+\right).
+}
 \]
 
-Localement, quand le logarithme/midpoint existe :
+Sur un bloc odd :
 
 \[
-\boxed{g_\pm=g_0[z]e^{\pm X[z]}.}
+\boxed{\mathcal J_z^{(1)}\propto\Pi_+-\tau^*\Pi_-.}
 \]
 
-Le fiber exchange est `X -> -X` **au niveau des outputs**, sans action nécessaire sur `z`.
+Cela produit le signe Janus sans wrong-sign matter kinetic term.
 
-Au 2PM dans un odd TT sector :
+## 9. Newtonian benchmark
+
+Dans le secteur gravitoelectrique odd :
 
 \[
-g_0=\bar g+S_2[X,P_X]+O(3),
+\boxed{\Delta\Phi=4\pi G(\rho_+-\rho_-).}
 \]
 
-\[
- g_\pm=\bar g\pm\bar gX+S_2+\frac12\bar gX^2+O(3).
-\]
-
-Au cubic et au-delà, `g0` n'est pas obligé d'être even en `X`; des common odd-order jets sont autorisés et nécessaires pour éviter le hard five-point selection-rule no-go.
-
-## 10. Auxiliaire doublé / réduction Dirac
-
-Le doublement peut toujours être utilisé comme outil de réduction : deux copies auxiliaires plus contraintes second-class de non-indépendance peuvent produire un seul phase space réduit et la chain rule des sources.
-
-Mais l'ancienne identification forte
-
-\[
-z_- = \mathcal J(z_+)
-\]
-
-comme **symétrie dynamique stationnaire exacte** n'est plus une exigence de l'architecture fondamentale. Le doublement auxiliaire doit être interprété comme représentation/constraint device, pas comme deux dynamiques Einstein indépendantes.
-
-## 11. Jauge parentale
-
-Un seul groupe Diff/Lorentz parent. Les reconstructions doivent être equivariantes. Le map état-dépendant des lapse/shift vers chaque metric branch doit former le morphisme d'algebroïde HDA requis.
-
-Le parent doit avoir une seule contrainte scalaire :
-
-\[
-H_{BJ}[N]
-=H_G[z;N]+C_+[z,\psi_+;N]+C_-[z,\psi_-;N],
-\]
-
-avec les branch lapse/shift pullbacks inclus dans `C_±`.
-
-## 12. Frontière actuelle
-
-Construire le grading operator linéaire complet `P_-` sur :
-
-1. TT radiatif ;
-2. scalar/Newtonian/Bardeen ;
-3. vector/angular momentum ;
-4. charges ADM/Bondi ;
-5. gauge directions.
-
-Benchmarks :
+Avec les deux readouts
 
 \[
 \Phi_-=-\Phi_+,
-\qquad
-(M,J)\mapsto(-M,J),
 \]
 
-plus le radiative TT benchmark.
+les accélérations sont opposées : like-like attraction, unlike repulsion.
 
-Puis construire `c2,r2` complets et tester le **single scalar constraint/HDA**. C'est désormais la vraie frontière classique.
+## 10. JSG grading et deck asymptotique
+
+Le corpus JSG donne
+
+\[
+P^\mu\;\text{odd},
+\qquad
+J^{\mu\nu}\;\text{even}.
+\]
+
+Pour
+
+\[
+\tau_{PT}:x^\mu\mapsto-x^\mu,
+\]
+
+on obtient
+
+\[
+\boxed{\tau_*P_\mu=-P_\mu,}
+\qquad
+\boxed{\tau_*J_{\mu\nu}=+J_{\mu\nu}.}
+\]
+
+Le charge grading est donc naturellement compatible avec un deck PT.
+
+Ne pas en déduire un signe uniforme pour tout le local vector bulk : charge grading, bulk grading et base deck action sont des notions distinctes.
+
+## 11. Kerr benchmark
+
+\[
+M=P^0,\qquad J=Ma.
+\]
+
+Le benchmark est
+
+\[
+\boxed{M\to-M,\quad J\to J,\quad a\to-a,}
+\]
+
+soit
+
+\[
+\boxed{(M,a)\to(-M,-a).}
+\]
+
+Pour l'analyse perturbative Kerr, utiliser `(M,a)` comme variables analytiques naturelles ; ne pas classer naïvement des monômes indépendants `(M,J)` près de `M=0`.
+
+## 12. Second order
+
+Sur le physical reduced readout :
+
+\[
+\widehat C
+=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
+\]
+
+\[
+\widehat R
+=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots.
+\]
+
+Le common 2PM contient :
+
+- scalar/longitudinal constraint response ;
+- forced TT normal-form/pseudodifferential response ;
+- soft/charge/boundary completion.
+
+Aucun de ces termes n'est un second graviton s'il ne porte aucune donnée homogène indépendante.
+
+La full tensorial gauge completion est obtenue par le co-dressing `F_X`.
+
+## 13. Physical K-dependence
+
+Si les hatted physical readouts dépendent de `K`, le Legendre transform donne
+
+\[
+\boxed{P^{ij}=\pi_G^{ij}+\mathcal A_+^{ij}+\mathcal A_-^{ij}.}
+\]
+
+La symplectic form géométrique contient
+
+\[
+\boxed{\Omega_{mix}=\delta\int(\mathcal A_++\mathcal A_-)\delta q.}
+\]
+
+Après Darboux/canonicalisation, des cross terms gravitationnels sont forcés. Ils décrivent l'interaction via l'unique gravité et ne constituent pas un second spin-2.
+
+## 14. Causal nonlocality
+
+Une reconstruction véritablement retarded dans le spacetime, insérée dans une ordinary single-history action, produit un adjoint advanced dans la variation. Préférer pour la construction classique :
+
+- nonlocalité spatiale/elliptique sur tranche ;
+- boundary/charge data pour zero modes ;
+- ou un formalisme causal différent si une nonlocalité temporelle devient indispensable.
+
+## 15. Hard scattering
+
+Le deck/fiber exchange n'agit pas comme une stationary symmetry du parent state. Il n'impose donc aucune sélection de parité au Hamiltonien gravitationnel et reste compatible avec le nonzero five-graviton amplitude.
+
+Le no-go `Z5!=0` continue de fermer uniquement la route `E_-=E_+∘R` avec exact stationary dressed antichrony.
+
+## 16. QFT
+
+Le possible soft-graviton loophole via orientation/deck est seulement `CONJECTURE`. Aucune conclusion de vacuum stability, unitarité ou positive energy n'est acquise.
+
+## 17. Frontière actuelle
+
+Construire un **first-order Cartan/Holst parent on quotient/cover** qui réalise simultanément :
+
+1. une seule paire kinetic tetrad/connection ;
+2. deck `tau` sur la base ;
+3. deux coframe/metric physical readouts du même canonical state ;
+4. matter co-transported avec son frame ;
+5. un nontrivial fiber twist qui ne se réduit pas à `g_-=tau^*g_+` ;
+6. une seule scalar constraint ;
+7. closure du scalar-scalar bracket ;
+8. exactement 2 gravitational local DOF.
+
+C'est désormais le test classique décisif.
