@@ -17,7 +17,7 @@ Chaque entrée a exactement un statut.
 | BJ-C011 | PROVED_HERE | Le critère DOF correct est l'absence de nouvelle paire TT homogène indépendante, pas l'absence de composantes TT. |
 | BJ-C012 | REFUTED | Une conjugaison instantanée locale `g_-(t)=F[g_+(t)]` métrique-only est génériquement suffisante. Le 2PM dépend aussi des moments/données de phase. |
 | BJ-C013 | REFUTED | Un antipode fixe `z→-z` peut être une symétrie exacte d'un Hamiltonien GR non linéaire avec vertex cubique non nul. |
-| BJ-C014 | PROVED_HERE | Si `Θ_t=Φ_t Θ_0 Φ_{-t}`, l'antipode transporté reste une involution (symplectique si `Θ_0` l'est) et sa première correction est pilotée par le vertex cubique. |
+| BJ-C014 | PROVED_HERE | Si `Θ_t=Φ_t Θ_0 Φ_{-t}`, l'antipode transporté reste une involution et sa première correction est pilotée par le vertex cubique. |
 | BJ-C015 | SOURCE_JANUS | Le corpus Janus 2007 affirme des métriques conjuguées/non indépendantes et écrit des équations à sources opposées. |
 | BJ-C016 | SOURCE_JANUS | Le JSG 2024 distingue les composantes orthochrones/antichrones et donne une action coadjointe où PT inverse `P^μ` tandis que le moment lorentzien suit une graduation différente. |
 | BJ-C017 | SOURCE_JANUS | Le programme topologique 2008 utilise un revêtement à deux feuillets/projectif avec flèches de temps antiparallèles dans les régions adjacentes. |
@@ -32,7 +32,7 @@ Chaque entrée a exactement un statut.
 | BJ-C026 | PROVED_HERE | Sous équivariance, Gauss/Lorentz diagonal préserve le graphe de conjugaison. |
 | BJ-C027 | PROVED_HERE | Sous équivariance, les Diff spatiales diagonales préservent le graphe et leur algèbre survit après réduction. |
 | BJ-C028 | PROVED_HERE | Comptage conditionnel Ashtekar–Barbero auxiliaire : après conjugaison second-class + Gauss + Diff spatiales, il reste 6 dimensions de phase ; une unique contrainte scalaire first-class fermerait à 4 = 2 DOF. |
-| BJ-C029 | CONJECTURE | Il existe une formulation Cartan/Holst locale et Diff/Lorentz équivariante réalisant les deux reconstructions sans second spin-2. |
+| BJ-C029 | CONJECTURE | Il existe une formulation Cartan/Holst Diff/Lorentz équivariante réalisant les deux reconstructions sans second spin-2. |
 | BJ-C030 | CONJECTURE | L'unique scalar constraint parent ferme sous Dirac bracket avec la HDA diagonale correcte. |
 | BJ-C031 | PROVED_HERE | Benchmark Kerr : `(M,a)→(-M,-a)` implique `(M,J)→(-M,J)` et respecte la graduation JSG sur masse/spin. |
 | BJ-C032 | PROVED_HERE | Pour Kerr principal, `Ψ2(-M,-a;R)=-conj(Ψ2(M,a;R))` lorsqu'on replie les deux asymptotiques sur un même rayon positif. |
@@ -46,17 +46,21 @@ Chaque entrée a exactement un statut.
 | BJ-C040 | REFUTED | L'action fondamentale naïve `∫sqrt(|s|) Tr(Q^2)` fournit à elle seule une complétion GR/Janus saine. |
 | BJ-C041 | PROVED_HERE | Une reconstruction `g_-[e,ω]` locale, algébrique, sans dérivées ni tenseur interne supplémentaire ne peut dépendre de `ω` à cause de sa transformation Lorentz inhomogène ; elle se réduit donc à `c e^Tηe`. |
 | BJ-C042 | PROVED_HERE | Dans la sous-classe `configuration-only + shared normal`, la fermeture d'une unique HDA pour une matière minimale exige `α^2 qbar^{ij}=q^{ij}`, donc une métrique effective conforme au parent. |
-| BJ-C043 | PROVED_HERE | Une dépendance ultralocale `qbar(q,p)` ne répare pas ce mismatch dans le sous-secteur homogène/frozen-coefficient : la condition conforme réapparaît pour `π` et `∂φ` constants arbitraires. |
+| BJ-C043 | PROVED_HERE | Une dépendance ultralocale `qbar(q,p)` ne répare pas ce mismatch dans le sous-secteur homogène/frozen-coefficient. |
 | BJ-C044 | PROVED_HERE | Pour deux métriques sur la même hypersurface, une déformation normale parentale se décompose sectoriellement en lapse + shift : `n=α_± n_± + b_±^i e_i`; le scalar generator matière parent contient donc `H_{⊥,±}[α_±N]+D_±[b_±N]`. |
 | BJ-C045 | CONJECTURE | La fermeture non conforme peut être sauvée par le pullback lapse/shift dépendant de l'état et les termes de réaction des contraintes second-class dans un parent auxiliaire à un seul kinetic gravitationnel. |
-| BJ-C046 | PROVED_HERE | Le pullback état-dépendant des paramètres lapse/shift doit satisfaire une identité de morphisme de l'algebroïde des déformations d'hypersurface, incluant les termes `(R_u Φ)v-(R_v Φ)u`; le test frozen-coefficient omet précisément ces termes. |
-| BJ-C047 | KNOWN_THEOREM | Si un parent local manifestement Diff-covariant à une seule jauge existe et que son secteur auxiliaire est purement second-class, la réduction de Dirac conserve les générateurs Diff first-class et leur fermeture ; le vrai verrou devient donc l'existence de la reconstruction covariante sans second DOF. |
-| BJ-C048 | PROVED_HERE | Un auxiliaire tensoriel purement algébrique, sans dérivées, unique et Diff-covariant, éliminé localement comme `s=S(g)`, redonne un map naturel `g_- = c g` et ne peut produire `Dg_-=-Dg_+` au vide. |
-| BJ-C049 | REFUTED | La condition différentielle naïve `Γ[s]=(Γ[g_+]+Γ[g_-])/2` peut définir le midpoint common générique. À 2PM le `s_2` s'annule et il reste une contrainte quadratique non nulle sur un simple TT `h_xx=f(z), h_yy=-f(z)`. |
-| BJ-C050 | CONJECTURE | Le common sector pourrait être imposé comme équation de reconstruction différentielle `E_even[s,X]=0` sans données homogènes indépendantes, tandis que `E_odd` porte l'unique graviton ; la localité et le comptage DOF de cette implémentation restent à démontrer. |
-| BJ-C051 | REFUTED | Imposer une équation common hyperbolique `E k=J_2` par un multiplicateur local ordinaire `λ(Ek-J_2)` ne donne pas une reconstruction sans DOF : l'équation adjointe `Eλ=0` apparaît et le TT principal diagonalise en deux opérateurs spin-2 de signes opposés. |
-| BJ-C052 | PROVED_HERE | Une reconstruction différentielle sélectionnée par conditions retarded/advanced supprime les solutions homogènes seulement au prix d'une relation nonlocale en temps `k=G J_2`; elle n'est pas un map local Markovien de phase space. |
-| BJ-C053 | PROVED_HERE | Une implémentation first-order `λ(\dot k-F)` fait de `λ` le momentum canonique de `k` et ajoute donc une paire locale ; elle ne résout pas le comptage. |
-| BJ-C054 | PROVED_HERE | À l'ordre quadratique, l'existence d'un graphe invariant local `w=F_2(z,z)` est équivalente à l'équation homologique `F_2(Az,z)+F_2(z,Az)-B F_2(z,z)=S_2(z,z)`. |
-| BJ-C055 | CONJECTURE | Le test décisif local 2PM est la projection TT du vrai source GR sur les résonances `σ1ω1+σ2ω2=σω12`; une projection résonante non nulle exclurait un graphe bilinéaire local borné. |
-| BJ-C056 | PROVED_HERE | Pour le benchmark d'une seule onde plane plus `h_xx=f(t,z), h_yy=-f(t,z)` satisfaisant l'équation linéaire, un développement direct donne `G^(2)_xx-G^(2)_yy=0`; ce cas collinéaire ne peut donc servir de contre-exemple au test TT résonant générique. |
+| BJ-C046 | PROVED_HERE | Le pullback état-dépendant des paramètres lapse/shift doit satisfaire une identité de morphisme de l'algebroïde des déformations d'hypersurface, incluant `(R_u Φ)v-(R_v Φ)u`. |
+| BJ-C047 | KNOWN_THEOREM | Si un parent local manifestement Diff-covariant à une seule jauge existe et que son secteur auxiliaire est purement second-class, la réduction de Dirac conserve les générateurs Diff first-class et leur fermeture. |
+| BJ-C048 | PROVED_HERE | Un auxiliaire tensoriel purement algébrique, sans dérivées, unique et Diff-covariant, éliminé localement comme `s=S(g)`, redonne un map naturel `g_-=cg` et ne peut produire `Dg_-=-Dg_+` au vide. |
+| BJ-C049 | REFUTED | La condition `Γ[s]=(Γ[g_+]+Γ[g_-])/2` peut définir le midpoint common générique. À 2PM `s_2` s'annule et il reste une restriction quadratique non nulle sur un simple TT. |
+| BJ-C050 | CONJECTURE | Le common sector pourrait être imposé comme reconstruction différentielle sans données homogènes indépendantes ; la localité et le comptage DOF doivent être testés. |
+| BJ-C051 | REFUTED | Imposer une équation common hyperbolique `E k=J_2` par multiplicateur local `λ(Ek-J_2)` fait apparaître `Eλ=0` et deux opérateurs spin-2 de signes opposés dans le TT. |
+| BJ-C052 | PROVED_HERE | Une reconstruction retarded/advanced sélectionne la solution forcée au prix d'une relation nonlocale en temps. |
+| BJ-C053 | PROVED_HERE | Une implémentation first-order `λ(\dot k-F)` fait de `λ` le momentum canonique de `k` et ajoute une paire locale. |
+| BJ-C054 | PROVED_HERE | À l'ordre quadratique, l'existence d'un graphe invariant `w=F_2(z,z)` est équivalente à l'équation homologique `F_2(Az,z)+F_2(z,Az)-B F_2(z,z)=S_2(z,z)`. |
+| BJ-C055 | PROVED_HERE | Pour deux ondes TT réelles génériques, les coefficients TT du cross-source quadratique calculés directement portent tous un facteur `1-c^2`, `c=cosθ`; les résonances radiatives réelles non nulles (`c=±1`) ont donc source TT nul. |
+| BJ-C056 | PROVED_HERE | Le benchmark d'une seule onde plane collinéaire `h_xx=f(t,z), h_yy=-f(t,z)` donne `G^(2)_xx-G^(2)_yy=0`, cohérent avec l'annulation résonante réelle. |
+| BJ-C057 | KNOWN_THEOREM | Les trois impulsions massless réelles on-shell d'un processus 3-points non nul en 4D Minkowski sont collinéaires ; l'amplitude physique réelle 3-points s'annule, alors que la complexification permet des amplitudes 3-points non nulles. |
+| BJ-C058 | PROVED_HERE | Aucun opérateur bilinéaire `F_2` finite-jet local ne peut satisfaire génériquement `G^(1)F_2+G^(2)=pure gauge/constraint` sur tous les gravitons libres : cela annulerait le vertex cubique on-shell, en contradiction avec l'amplitude complexe Einstein `M3(--+)≠0`. |
+| BJ-C059 | PROVED_HERE | Pour les modes réels non résonants, et par prolongement régulier à la résonance collinéaire non nulle, un noyau formel `F_2^{TT}=-S_2^{TT}/D` peut être défini ; il est génériquement pseudodifférentiel/nonlocal sur tranche plutôt que finite-jet local. |
+| BJ-C060 | PROVED_HERE | Le corner `K=0` issu d'un mode et de son conjugué est distinct du secteur radiatif 3-onde : le projecteur TT standard y dégénère et il porte backreaction DC/charges/memory ; sa reconstruction reste une question séparée. |
