@@ -83,3 +83,15 @@ Le map local des PDE ne préserve pas les conditions globales : la branche `(-M,
 **Statut : REFUTED**
 
 Le `PT` spacetime ordinaire de Schwarzschild conserve le paramètre `M` lorsqu'il échange future/past null infinity ; le signe de charge coadjointe demande un lift/twist gravitationnel supplémentaire.
+
+## NG-015 — Auxiliaire algébrique unique éliminable
+
+**Statut : REFUTED**
+
+Ajouter un tenseur/coframe auxiliaire `s` sans dérivées puis le résoudre algébriquement et de façon unique comme `s=S(g)` ne contourne pas le no-go naturel. La covariance Diff force `S` à être un map naturel; sans autre structure locale, `S(g)=c g`. Après élimination, `g_-` redevient proportionnel à `g` et son tangent au vide est `+I`, pas le signe Janus.
+
+## NG-016 — Mean-connection midpoint
+
+**Statut : REFUTED**
+
+La condition `Γ[s]=(Γ[g_+]+Γ[g_-])/2` ne détermine pas le common `s_2` au 2PM : le terme `s_2` s'annule et la condition impose à la place une restriction quadratique sur le relatif. Pour le TT simple `h_xx=f(z), h_yy=-f(z)`, une composante de l'obstruction vaut `Q^z_xx=-1/2 f f'`, non nulle génériquement.
