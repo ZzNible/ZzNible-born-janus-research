@@ -1,0 +1,341 @@
+# Descriptor algebroid morphism on the clock slice and a repair criterion
+
+Date: 2026-08-27
+
+## 1. Purpose
+
+The preceding 1+1 toy showed that a naive shift term inserted into the **physical readout** conflicts with spatial Diff covariance. The remaining candidate is the architecture already favored in Born-Janus: keep the physical readouts tensorial and place the correction in a state-dependent branch descriptor map.
+
+This note does two things:
+
+1. proves the full NN/NV/VV descriptor-algebroid morphism on the normalized clock slice for the map already used in the project;
+2. proves that descriptor reaction terms can only repair a scalar-bracket mismatch that lies in the spatial gauge-constraint ideal. A stress-like physical residual cannot be removed by descriptor dressing alone.
+
+## 2. Parent and branch HDA brackets
+
+For a spatial metric `q`, write a hypersurface-deformation descriptor as
+
+\[
+u=(N,v).
+\]
+
+Use the convention
+
+\[
+[(N,v),(M,w)]_q
+=
+\left(
+\mathcal L_vM-\mathcal L_wN,
+[v,w]+q^{-1\sharp}(N\,dM-M\,dN)
+\right).
+\]
+
+Status: `KNOWN_THEOREM` (standard HDA descriptor bracket, convention fixed above).
+
+Let the plus branch define the parent structure function and let
+
+\[
+C^{ij}:=q_-^{ij}-q_+^{ij}.
+\]
+
+Assume a normalized scalar clock functional `T` satisfying on the clock slice
+
+\[
+\boxed{T=0,\qquad R_{(N,v)}T=N.}
+\]
+
+The second identity includes `R_{(0,v)}T=0` on the slice because `T` vanishes as a spatial scalar there.
+
+Status: prior `PROVED_HERE`, conditional on the FP normalization and with zero modes treated separately.
+
+Define
+
+\[
+\boxed{
+\Phi_-(N,v)=\left(N,\;v+B_N\right),
+\qquad
+B_N^i=N C^{ij}D_jT.
+}
+\]
+
+On the clock slice,
+
+\[
+B_N=0.
+\]
+
+## 3. State-dependent reaction term
+
+Although `B_N=0` on the slice, its phase-space derivative is not zero. For a parent deformation `u=(N,v)` and a second lapse `M`,
+
+\[
+R_u B_M^i
+=R_u\left(M C^{ij}D_jT\right).
+\]
+
+On `T=0`, terms proportional to `D_jT` vanish, leaving
+
+\[
+\boxed{
+R_u B_M^i=M C^{ij}D_jN.
+}
+\]
+
+Similarly,
+
+\[
+R_{(M,w)}B_N^i=N C^{ij}D_jM.
+\]
+
+Therefore the reaction in the antisymmetrized descriptor bracket is
+
+\[
+\boxed{
+\mathcal R^i(u_1,u_2)
+=M C^{ij}D_jN-N C^{ij}D_jM
+=-C^{ij}(N D_jM-M D_jN).
+}
+\]
+
+Status: `PROVED_HERE`.
+
+## 4. Full NN/NV/VV algebroid morphism on the clock slice
+
+Let
+
+\[
+\omega_j:=N D_jM-M D_jN.
+\]
+
+Because `B_N=B_M=0` on the slice, the ordinary minus-branch HDA bracket of the mapped descriptors contributes
+
+\[
+\left(
+\mathcal L_vM-\mathcal L_wN,
+[v,w]+q_-^{-1\sharp}\omega
+\right).
+\]
+
+Adding the state-dependent reaction gives the spatial component
+
+\[
+[v,w]+q_-^{-1\sharp}\omega-C^\sharp\omega.
+\]
+
+Since
+
+\[
+C^\sharp=q_-^{-1\sharp}-q_+^{-1\sharp},
+\]
+
+one gets
+
+\[
+\boxed{
+[v,w]+q_+^{-1\sharp}\omega.
+}
+\]
+
+The lapse component is already
+
+\[
+\mathcal L_vM-\mathcal L_wN.
+\]
+
+On the other hand, the parent/plus bracket is
+
+\[
+[(N,v),(M,w)]_{q_+}
+=
+\left(
+\mathcal L_vM-\mathcal L_wN,
+[v,w]+q_+^{-1\sharp}\omega
+\right),
+\]
+
+and applying `Phi_-` to this result adds no further `B` term on the clock slice because `D_iT=0`.
+
+Hence
+
+\[
+\boxed{
+[\Phi_-u_1,\Phi_-u_2]_{q_-}
++R_{u_1}\Phi_-(u_2)-R_{u_2}\Phi_-(u_1)
+=
+\Phi_-([u_1,u_2]_{q_+})
+}
+\]
+
+on the normalized clock slice.
+
+Status: `PROVED_HERE`.
+
+This is the full descriptor-level statement: NN, NV and VV all close in one formula under the stated assumptions. The previously emphasized NN cancellation is only the nontrivial normal-normal component of this more general algebroid morphism.
+
+## 5. Why the NV and VV pieces are not extra miracles
+
+For pure spatial descriptors, `Phi_-(0,v)=(0,v)` on the slice. Thus the VV bracket is the ordinary diagonal spatial Lie bracket.
+
+For an NV pair, all potentially dangerous `B_N` terms vanish on the slice itself; the remaining transformation is exactly the natural tensor/scalar action already encoded in the HDA bracket. No independent non-tensorial shift has been inserted into the physical readout.
+
+Status: `PROVED_HERE` on the clock slice.
+
+## 6. Descriptor-repair lemma
+
+Consider a canonical parent with scalar generators `H[N]` and existing spatial gauge generators `D_A[v^A]` (spatial Diff and, in a first-order theory, possibly Gauss/Lorentz pieces). Suppose a state-dependent branch descriptor correction is implemented by adding to the normal generator terms
+
+\[
+\Delta H[N]=\sum_A D_A[B_N^A(z)],
+\]
+
+with `B_N^A=0` on a chosen gauge/clock slice but nonzero functional derivative there.
+
+To first order in the descriptor correction, the change in the scalar-scalar bracket on that slice is
+
+\[
+\boxed{
+\delta\{H[N],H[M]\}
+=\sum_A D_A\left[R_NB_M^A-R_MB_N^A\right].
+}
+\]
+
+Terms containing `B` itself vanish on the slice, and brackets quadratic in `B` are higher order.
+
+Status: `PROVED_HERE`.
+
+Therefore state-dependent descriptor dressing changes the scalar bracket only by elements of the **ideal generated by the existing spatial gauge constraints**.
+
+Equivalently:
+
+\[
+\boxed{
+\text{descriptor dressing can repair a mismatch only if that mismatch is gauge-constraint-exact.}
+}
+\]
+
+Status: `PROVED_HERE`.
+
+## 7. Application to the exact 1+1 velocity-readout toy
+
+The exact Legendre toy had
+
+\[
+\{C[N],C[M]\}
+=D_0[w]
++\lambda\int dx\,w\,\Theta q',
+\qquad
+w=NM'-MN'.
+\]
+
+Define
+
+\[
+R[w]:=\lambda\int dx\,w\,\Theta q'.
+\]
+
+The residual is not generically in the spatial-diffeomorphism ideal.
+
+Indeed choose at an instant
+
+\[
+p=0,\qquad \pi_+=\pi_-=0,
+\]
+
+so all momentum-type spatial diffeomorphism densities vanish, while choose
+
+\[
+q'\neq0,
+\qquad
+\phi_+'\neq0\text{ and/or }\phi_-'\neq0.
+\]
+
+For the proxy matter Hamiltonian
+
+\[
+h_\sigma=\frac12\left(e^{-Q_\sigma}\pi_\sigma^2+e^{Q_\sigma}\phi_\sigma'^2\right),
+\]
+
+one then has
+
+\[
+\Theta
+=\frac12e^{Q_+}\phi_+'^2
++\frac12e^{Q_-}\phi_-'^2
+\neq0
+\]
+
+generically, so
+
+\[
+\boxed{R[w]\neq0}
+\]
+
+for suitable smearings while all spatial Diff generators vanish.
+
+Status: `PROVED_HERE`.
+
+Thus no regular descriptor reaction built only from the existing spatial gauge generators can cancel this residual.
+
+The claim
+
+> the exact 1+1 normal-velocity readout toy can be repaired solely by moving the previous shift patch from the physical readout into a state-dependent descriptor map
+
+is therefore
+
+\[
+\boxed{\texttt{REFUTED}}
+\]
+
+for this toy class.
+
+If one wants an explicit point also on the scalar-constraint surface, an ultralocal parent potential can be tuned to set `C=0` at the chosen phase-space point without changing the momentum constraints or the derivative-of-smearing residual above.
+
+## 8. Interpretation
+
+The failure of the 1+1 velocity-readout toy is **not** the same as the Born-Janus metric-structure-function problem.
+
+In the Born-Janus clock construction, the mismatch between branch HDA brackets is already a spatial-diffeomorphism-direction mismatch,
+
+\[
+(q_-^{-1}-q_+^{-1})^\sharp(N\,dM-M\,dN),
+\]
+
+and is therefore exactly of the type a state-dependent descriptor reaction can repair.
+
+In the 1+1 toy, the residual is a stress-like physical term `Theta q'`, which survives when the Diff constraints vanish. Descriptor dressing cannot convert such a physical residual into gauge.
+
+Status: `PROVED_HERE` as the comparison of the two mechanisms.
+
+## 9. New falsification criterion for the full Born-Janus scalar calculation
+
+Before attempting to tune a clock/frame pull-over to cancel any future scalar-bracket residual, first project that residual modulo the spatial Diff and Gauss/Lorentz constraint ideal.
+
+If
+
+\[
+\boxed{
+\mathcal R_{phys}
+:=\mathcal R\ \mathrm{mod}\ \langle D,G\rangle
+\neq0,
+}
+\]
+
+then no state-dependent descriptor map built from the existing gauge generators can repair the theory.
+
+Status: `PROVED_HERE` under the ordinary canonical implementation of descriptor dressing described above.
+
+This is a strong red-team test: descriptor freedom must not be used to hide a genuinely physical anomaly.
+
+## 10. Current frontier
+
+The clock/frame map itself passes the complete **kinematic descriptor algebra** test on the normalized slice. The remaining unresolved question is dynamical:
+
+\[
+\boxed{
+\{H_{BJ}[N],H_{BJ}[M]\}-D_{BJ}[\beta]-G_{BJ}[\Lambda]
+\quad\mathrm{mod}\ \langle D,G\rangle
+\stackrel{?}{=}0.
+}
+\]
+
+The next useful calculation should target the physical quotient directly, preferably in the first nontrivial 2PM two-KG sector. A nonzero TT/matter residual in this quotient is a genuine classical no-go; a pure `D/G` residual can still be absorbed by the already-proven state-dependent descriptor morphism.
