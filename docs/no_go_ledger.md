@@ -61,38 +61,73 @@
 **Statut : REFUTED** — Impossible d'annuler toutes les gauge directions et de conserver les hélicités physiques avec seulement `eta,k` et un projecteur régulier on-shell.
 
 ## NG-021 — Opposite Diff charge interne à base fixe
-**Statut : REFUTED**
-
-Une réalisation one-sheet par
-
-\[
-\delta_\xi\psi_-=-\mathcal L_\xi\psi_-
-\]
-
-échoue parce que `xi -> -xi` n'est pas un automorphisme de l'algèbre des champs de vecteurs. Le bon transport est un pushforward géométrique `tau_*` entre feuilles.
+**Statut : REFUTED** — `delta_xi psi_-=-L_xi psi_-` échoue parce que `xi -> -xi` n'est pas un automorphisme de l'algèbre des champs de vecteurs. Le bon transport est `tau_*` entre feuilles.
 
 ## NG-022 — Pur deck `g_-=tau^*g_+` comme completion Janus complète
-**Statut : REFUTED**
+**Statut : REFUTED** — Un pur deck ne produit que deux géométries isométriques. Il faut `deck on base + nontrivial fiber readout/twist`.
 
-Un pur deck diffeomorphism ne produit que deux géométries isométriques. Il ne suffit donc pas à générer le signe Newtonien opposé ou deux readouts physiques distincts. La structure minimale doit être `deck on base + nontrivial fiber readout/twist`.
-
-## NG-023 — Readout spacetime retarded dans une ordinary causal variational action
-**Statut : REFUTED**
-
-Si `Dg_-` contient `G_ret`, le source variationnel contient l'adjoint `G_adv` sous le pairing standard. On ne peut donc pas avoir génériquement simultanément `retarded readout + ordinary single-history action + purely retarded parent backreaction` sans formalisme causal supplémentaire.
+## NG-023 — Readout spacetime retarded dans une ordinary same-orientation single-history action
+**Statut : REFUTED** — L'adjoint variationnel d'un kernel retarded est advanced. Ce no-go ne couvre pas un système orienté two-boundary où le retarded propre de la feuille minus se replie en advanced sur la feuille plus.
 
 ## NG-024 — Bare ADM symplectic form pour physical readout réellement `K`-dependent
-**Statut : REFUTED**
-
-Si un physical readout dépend de `K(q,dot q)`, le Legendre transform impose
-
-\[
-P=\pi_G+\mathcal A_++\mathcal A_-.
-\]
-
-La symplectic form en variables géométriques contient `Omega_mix`; `bare ADM bracket + strictly additive Hamiltonian` n'est donc pas une représentation canonique complète générique.
+**Statut : REFUTED** — Le Legendre transform impose `P=pi_G+A_++A_-`; `bare ADM bracket + strictly additive Hamiltonian` n'est pas canonique génériquement.
 
 ## NG-025 — Interpréter un gauge embedding field-dependent comme une interaction physique
-**Statut : REFUTED**
+**Statut : REFUTED** — La variation simultanée metric + matter sous le frame map est Noether-triviale modulo bord.
 
-Si `g=F_X^*hat g` et `psi=F_X^*hat psi`, la variation simultanée sous `X` est Noether-triviale modulo bord. Les termes obtenus en variant seulement le metric embedding tout en gelant artificiellement la matière ne constituent pas un no-go physique.
+## NG-026 — Configuration-only instantaneous Cauchy readout générique
+**Statut : REFUTED** — Un graphe `q_-=F[q_+]` sur chaque tranche impose `K_-=DF[K_+]`; combiné au hard 2PM common TT pseudodifférentiel, un readout configuration-only finite-local ne peut être générique.
+
+## NG-027 — Normal-velocity HDA repair dans le proxy 1+1
+**Statut : REFUTED** — Dans le modèle 1+1 testé, la fermeture sectorielle force `F_u=0`; une dépendance générale au normal velocity ne sauve pas automatiquement la HDA. L'extension 3+1 reste non prouvée.
+
+## NG-028 — Instantaneous configuration locality squeeze
+**Statut : REFUTED** — HDA + stress separation force un map de section order-zero dans la sous-classe testée, incompatible avec le common 2PM nonlocal.
+
+## NG-029 — Normal-jet-only common rescue
+**Statut : REFUTED** — La dépendance au seul jet normal local ne suffit pas à reconstruire le common TT forcé générique sans structure spatiale pseudodifférentielle/boundary.
+
+## NG-030 — Direct local cross-matter action comme source Janus
+**Statut : REFUTED** — Un terme direct `S_cross[psi_+,psi_-]` qui produit les cross-sources modifie réciproquement les EOM des deux matières ; la route propre est le chain-rule via un parent gravitationnel commun.
+
+## NG-031 — Scalar global fiber character
+**Statut : REFUTED** — One-Diff exige le caractère `+1` sur les directions de jauge, tandis que le tangent physique Janus exige `-1`. Il faut un grading operator-valued/réduit.
+
+## NG-032 — NSF same-geometry matching = deux métriques Janus
+**Statut : REFUTED** — Le matching advanced/retarded NSF reconstruit une même géométrie ; une structure fiber/readout supplémentaire est nécessaire.
+
+## NG-033 — Identifier les dénominateurs NSF `1/(l.K +/- i0)` à des Green spacetime `1/(K^2 +/- i0)`
+**Statut : REFUTED** — L'analogie de prescription causale est structurelle, pas une identité d'opérateurs.
+
+## NG-034 — Universal odd Bondi mass-aspect map
+**Statut : REFUTED** — Avec news non nul, le terme positif quadratique `N_AB N^AB` force des corrections even ; `m_B^-=-m_B^+` coefficient par coefficient à tous les ordres échoue.
+
+## NG-035 — Universal odd full-history shear fold + full BMS equivariance
+**Statut : REFUTED** — Pour `l>=2`, le terme inhomogène de supertranslation produit un mismatch `4 D(A^*f)` ; le Goldstone soft doit être even alors que le hard shear est odd.
+
+## NG-036 — Une seule map PT/JSG globalement canonique/anti-canonique sur le BMS étendu minimal
+**Statut : REFUTED** — Le hard news block est anti-Poisson tandis que le soft canonical block est Poisson dans le phase space BMS minimal standard.
+
+## NG-037 — Uniform JSG-like odd grading sur toutes les supertranslations
+**Statut : REFUTED** — Le soft term ne suit pas le même signe que le hard term pour `l>=2`; le grading odd survit sur les quatre translations ordinaires mais ne s'étend pas uniformément à tout BMS.
+
+## NG-038 — Species-dependent opposite spin-2 coupling à momenta positifs ordinaires
+**Statut : REFUTED** — Sous les hypothèses de Weinberg, `kappa_-=-kappa_+` à momenta parent positifs viole l'universalité du soft graviton dans les processus mixtes génériques.
+
+## NG-039 — JSG `P odd / J even` comme symétrie Wigner standard d'un seul Hilbert positive-energy
+**Statut : REFUTED** — Une implémentation unitaire de `P->-P` contredit le spectre positif non trivial ; l'implémentation antiunitaire standard donne le grading générateur opposé.
+
+## NG-040 — Common-time Fock avec backward-energy minus kets + vacuum stable
+**Statut : REFUTED** — Le spectre n'est plus borné inférieurement ; la gravité ouvre `0 -> ++--` et le phase space Lorentz-invariant contient un volume de boost divergent.
+
+## NG-041 — Ordinary ket-bra / CTP quantization de l'odd readout Janus
+**Statut : REFUTED** — Le signe dual/bra et `Dg_-=-Dg_+` se compensent dans la variation parentale, donnant une source somme au lieu de `T_+-T_-`.
+
+## NG-042 — Minimal standard positive two-boundary process sur seulement `H_+,H_-`
+**Statut : REFUTED** — Sans structure supplémentaire, un process non dirigé positif normalisé est un état ket-ket ; un process dirigé déterministe est un canal CPTP ket-bra. Les deux classes ont déjà échoué sur les contraintes de signe.
+
+## NG-043 — Hidden finite Stinespring edge lisse, flat-unitary, traced, comme réparation linéaire
+**Statut : REFUTED** — Autour d'un canal unitaire, le tangent réellement entangling de l'environnement est invisible au premier ordre après trace ; seul un Hamiltonian system term subsiste, équivalent à un nouveau vertex direct. Un edge qui apprend l'état matière produit décohérence s'il est tracé, ou devient un vrai DOF s'il est conservé.
+
+## NG-044 — Positivity alone force universellement state/channel
+**Statut : REFUTED** — Les process matrices à ordre causal indéfini fournissent une classe positive normalisée plus générale. Elles exigent toutefois une structure input/output de bord élargie et ne constituent pas encore une solution Born-Janus.
