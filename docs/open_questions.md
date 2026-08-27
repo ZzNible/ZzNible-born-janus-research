@@ -1,6 +1,6 @@
 # Open questions
 
-## P0 — Verrou central
+## P0 — Verrou central classique
 
 ### OQ-001 — Unique scalar constraint parent
 
@@ -13,15 +13,24 @@ Construire explicitement une contrainte `H_BJ[N]` en premier ordre Cartan/Holst 
 
 avec une seule structure function parentale et seulement 2 DOF gravitationnels.
 
-**Falsificateur :** résidu non combinaison des contraintes restantes ou contrainte secondaire imposant une relation entre `psi_+` et `psi_-`.
+**Falsificateur :** résidu physique non combinaison des contraintes restantes, ou contrainte secondaire imposant une relation entre `psi_+` et `psi_-`.
 
-### OQ-002 — Parent cover/fiber minimal
+### OQ-002 — Scalar bracket avec deux readouts
+
+Partir d'un seul parent GR/Holst et écrire
+
+\[
+H_{BJ}[N]=H_G[N]+H_+\big[\Phi_+(N)\big]+H_-\big[\Phi_-(N)\big]+H_{mix}[N]
+\]
+
+avec `Phi_sigma` le descriptor pull-over induit par les readouts. Déterminer le terme minimal `H_mix` forcé par la dépendance phase-space des readouts et tester explicitement le bracket `H-H` au premier ordre non linéaire.
+
+### OQ-003 — Parent cover/fiber minimal
 
 Construire un parent sur un two-fold cover
 
 \[
-\pi:\widetilde M\to M,
-\qquad \tau^2=1,
+\pi:\widetilde M\to M,\qquad \tau^2=1,
 \]
 
 avec un unique gravitational phase space `z` et un readout bundle
@@ -30,15 +39,11 @@ avec un unique gravitational phase space `z` et un readout bundle
 \mathbb G[z]=(g_+[z],g_-[z])
 \]
 
-portant un nontrivial fiber exchange/twist. Le pur deck `g_-=tau^*g_+` est insuffisant.
+portant un nontrivial fiber exchange/twist. Le pur deck est insuffisant.
 
-### OQ-003 — Cartan/Holst sans second kinetic pair
+### OQ-004 — Cartan/Holst sans second kinetic pair
 
-Trouver une réalisation Lorentz-covariante avec une seule paire cinétique tetrad/connection, mais deux coframe/metric readouts reconstruits du même état. Vérifier Gauss/Lorentz diagonal et scalar constraint.
-
-### OQ-004 — Fiber reconstruction nontriviale
-
-Déterminer la structure minimale qui complète le deck : soldering/Born/associated bundle/complex structure/boundary reconstruction, sans retomber sur un auxiliaire algébrique éliminable `g_-=c g_+`.
+Trouver une réalisation Lorentz-covariante avec une seule paire cinétique tetrad/connection, deux coframe/metric readouts reconstruits du même état, Gauss/Lorentz diagonal et une seule scalar constraint.
 
 ### OQ-005 — Pull-over géométrique exact
 
@@ -52,31 +57,24 @@ au 1PM puis 2PM dans les variables Cartan/ADM et comparer aux anciennes expressi
 
 ## P1 — Readouts physiques
 
-### OQ-006 — Grading bulk vs charges
+### OQ-006 — Full nonlinear `C,R`
 
-Remplacer l'ancien signe SVT par une construction cohérente distinguant :
+Construire `c2,r2` complets dans le physical readout hatted et raccorder : ADM constraints, TT forced pseudodifferential kernel, Bondi common/even sector et boundary zero modes.
 
-- physical bulk radiative/constrained blocks ;
-- asymptotic charge grading ;
-- action du deck sur la base.
-
-Le JSG fixe `P^mu` odd et `J^{mu nu}` even, mais cela ne fixe pas un signe uniforme pour tout le vector bulk.
-
-### OQ-007 — Full nonlinear `C,R`
-
-Avec
-
-\[
-C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
-\qquad
-R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots,
-\]
-
-construire `c2,r2` complets dans le physical readout hatted, sans confondre gauge embedding et physical kernel.
-
-### OQ-008 — Common TT forcé
+### OQ-007 — Common TT forcé
 
 Raccorder le noyau normal-form pseudodifférentiel, l'ADM 2PM forcé, le midpoint exponentiel et le cover/fiber packaging, sans nouvelle solution homogène TT.
+
+### OQ-008 — Grading bulk / gauge / charges
+
+Construire un opérateur de grading cohérent distinguant :
+
+- gauge directions : even ;
+- hard physical radiative tangent : odd ;
+- soft Goldstone/memory : even dans le fold BMS standard ;
+- asymptotic Poincare charges : `P` odd, `J` even après orientation de feuille.
+
+Ne pas chercher un signe scalaire global.
 
 ### OQ-009 — Kerr second ordre
 
@@ -86,9 +84,9 @@ Tester directement l'expansion Kerr sous
 (M,a)\to(-M,-a)
 \]
 
-et éviter les classifications naïves en monômes indépendants `(M,J)` près de `M=0`.
+et comparer avec le pattern common/relative perturbatif.
 
-## P2 — Matière / symplectic structure
+## P2 — Matière / structure symplectique
 
 ### OQ-010 — Matière générique
 
@@ -96,49 +94,47 @@ et éviter les classifications naïves en monômes indépendants `(M,J)` près d
 
 ### OQ-011 — Physical `K`-dependence
 
-Si les hatted physical readouts dépendent réellement de `K`, calculer
+Si les hatted readouts dépendent de `K`, calculer
 
 \[
 \mathcal A_\sigma^{ij}=\frac{\delta L_{m,\sigma}}{\delta\dot q_{ij}},
 \]
 
-la symplectic correction `Omega_mix`, puis la canonicalisation Darboux et les cross-terms gravitationnels forcés.
+la correction symplectique, puis la canonicalisation et les cross-terms gravitationnels forcés. Ce calcul doit être intégré au test scalar-scalar plutôt que traité séparément.
 
-### OQ-012 — Hamiltonien propre/orienté
+### OQ-012 — Hamiltonien propre/orienté classique
 
-Définir les générateurs d'énergie des deux secteurs avec leurs futurs propres, le parent orientation/deck et vérifier les bornes classiques.
+Définir les générateurs d'énergie des deux secteurs avec leurs futurs propres, le parent orientation/deck et vérifier les bornes classiques au-delà du quadratique.
 
 ## P3 — Boundary / zero modes
 
 ### OQ-013 — ADM/Bondi/JSG matching
 
-Fixer comment les zero modes de `Delta^{-1}`, les charges ADM/Bondi, memory et le deck asymptotique sont raccordés au bulk readout.
+Fixer comment zero modes de `Delta^{-1}`, charges ADM/Bondi, memory et deck asymptotique se raccordent au bulk readout.
 
-### OQ-014 — Bondi/BMS second ordre
+### OQ-014 — Full BMS soft sector
 
-Fixer les frames BMS des deux feuilles avant de comparer charges, flux et memory.
+Le hard fold anti-symplectique passe, mais le soft block a un signe canonique différent. Déterminer si cette structure est seulement un readout noncanonique du parent BMS, ou si une vraie structure de bord supplémentaire est nécessaire.
 
 ### OQ-015 — Global two-sheet geometry
 
-Déterminer si le fiber `Z2` vient naturellement d'un associated bundle global, d'un soldering, ou d'une donnée asymptotique/deck. Vérifier les points fixes, orientation et causal structure.
+Déterminer si le fiber `Z2` vient naturellement d'un associated bundle global, d'un soldering, ou d'une donnée asymptotique/deck. Vérifier points fixes, orientation et causal structure.
 
-## P4 — Causalité / QFT
+## P4 — QFT — PAUSE jusqu'à fermeture classique
 
-### OQ-016 — Eviter le retarded-action no-go
+Les classes standards suivantes sont fermées sous les hypothèses testées : common Fock backward-energy, manual opposite spin-2 coupling, ordinary ket-bra/CTP quantization du readout odd, minimal state/channel process, hidden smooth finite Stinespring edge.
 
-Si une reconstruction spacetime nonlocale est nécessaire, choisir entre : nonlocalité seulement spatiale, time-symmetric kernel, in-in/Schwinger-Keldysh, ou readout défini au niveau des solutions plutôt qu'inséré naïvement dans l'action.
+### OQ-016 — Quantum boundary structure nonstandard
 
-### OQ-017 — Soft graviton oriented loophole
+Seulement si le parent classique ferme : déterminer si un vrai boundary/edge DOF, un process-matrix/two-time framework ou une autre structure nonstandard peut préserver positivité, composition et le chain-rule classique. `CONJECTURE`.
 
-Construire une vraie scattering theory two-sheet orientée et tester l'universalité soft-graviton avec le deck, sans invoquer un internal negative gravitational charge.
+### OQ-017 — GNS / vacuum / unitarité
 
-### OQ-018 — GNS / vacuum / unitarité
-
-Définir les représentations, le vacuum et la stabilité énergétique avant toute affirmation QFT.
+Seulement après OQ-001 : définir une représentation quantique où le JSG grading est un oriented charge/readout et non le spectre backward-energy d'un common Hamiltonian.
 
 ## P5 — Relation au corpus Janus
 
-### OQ-019 — Pull-over publié vs deck/frame map
+### OQ-018 — Pull-over publié vs deck/frame map
 
 Comparer précisément les pull-over maps publiés par Petit/Souriau/collaborateurs avec
 
@@ -148,7 +144,7 @@ Comparer précisément les pull-over maps publiés par Petit/Souriau/collaborate
 
 Ne pas appeler cette identification `SOURCE_JANUS` tant qu'elle n'est pas vérifiée dans les équations publiées.
 
-### OQ-020 — Deux équations publiées vs une parentale
+### OQ-019 — Deux équations publiées vs une parentale
 
 Montrer si les deux équations métriques Janus publiées peuvent être projections/reconstructions d'un parent unique. Sinon documenter explicitement que la présente construction est une nouvelle completion candidate.
 
@@ -163,7 +159,14 @@ Montrer si les deux équations métriques Janus publiées peuvent être projecti
 - stationary dressed antichrony sur le parent phase space : `REFUTED` ;
 - full linear antipode sur gauge directions : `REFUTED` ;
 - metric-only Lorentz-covariant radiative projector on-shell : `REFUTED` ;
-- internal opposite Diff charge `xi->-xi` : `REFUTED` ;
-- pure deck `g_-=tau^*g_+` comme completion complète : `REFUTED` ;
-- retarded readout + ordinary action + purely retarded backreaction : `REFUTED` ;
-- bare ADM symplectic form pour physical K-dependent readout : `REFUTED`.
+- internal opposite Diff charge : `REFUTED` ;
+- pure deck comme completion complète : `REFUTED` ;
+- normal/configuration finite-local rescue du common 2PM : `REFUTED` ;
+- scalar global fiber character : `REFUTED` ;
+- universal odd full-history BMS shear : `REFUTED` ;
+- globally canonical PT/JSG map sur minimal extended BMS : `REFUTED` ;
+- uniform odd grading de toutes les supertranslations : `REFUTED` ;
+- standard common-time quantum Janus à backward-energy kets : `REFUTED` ;
+- ordinary CTP/ket-bra quantization du readout odd : `REFUTED` ;
+- minimal positive state/channel process : `REFUTED` ;
+- hidden smooth finite Stinespring edge repair : `REFUTED`.
