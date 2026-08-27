@@ -1,5 +1,20 @@
 # External GR cross-check: third-order future/past matching in the null-surface formulation
 
+> **CORRECTION / PARTIAL SUPERSESSION — 2026-08-27**
+>
+> Re-reading the **primary arXiv v2 PDF** (arXiv:2605.19764v2, 28 Jul 2026) shows that parts of the first version of this note over-interpreted search metadata. In particular:
+>
+> - the current v2 paper classifies the connected `delta a_3^out delta a_3^out` sector as a **genuine one-loop topology**, not as the tree four-graviton amplitude;
+> - the formula `16 pi G s^3/(tu)` is **not** established by this v2 paper in the way claimed below;
+> - the NSF paired-cone denominator is the affine generator denominator `l^-(z') . K`, not automatically the full spacetime wave symbol `D=K^2`;
+> - the paper's advanced and retarded reconstructions are explicitly two reconstructions of the **same GR metric**, not two physical metrics.
+>
+> Therefore the source attribution in old Sections 3–5 and the phrase "nonzero physical four-graviton result" in Section 11 are `REFUTED` as claims about this specific source. The standard nonzero Einstein four-graviton tree amplitude remains `KNOWN_THEOREM` from independent amplitude theory, but it is not proved by this citation. The future/past matching, opposite `i0` prescriptions, antipodal map, principal-value combination and same-geometry statement **are** supported by the v2 PDF.
+>
+> Canonical correction and new derivation: `research/derivations/2026-08-27_nsf_v2_correction_and_fiber_i0_split.md`.
+>
+> The historical text below is retained so the error trail is not erased.
+
 Date: 2026-08-27
 
 ## 1. Why this source matters
@@ -37,6 +52,8 @@ Status: `PROVED_HERE` as a structural comparison; not an identification of the t
 
 ## 3. Independent four-wave amplitude check
 
+**SUPERSEDED / SOURCE ATTRIBUTION REFUTED.** The primary v2 PDF does not establish this section's claimed amplitude result for the `delta a_3 delta a_3` sector; it classifies that sector as one-loop topology. Retained only as historical error trail.
+
 For the physical graviton scattering channel studied in the paper, the reported third-order kernels reproduce
 
 \[
@@ -48,81 +65,17 @@ For the physical graviton scattering channel studied in the paper, the reported 
 
 in the authors' asymptotic-mode normalization.
 
-Status: `KNOWN_THEOREM` because the nonzero Einstein four-graviton tree amplitude is independently standard and the quoted coefficient is explicitly derived in the source's normalization.
-
-For generic real `2 -> 2` kinematics with
-
-\[
-s\neq0,\qquad t\neq0,\qquad u\neq0,
-\]
-
-this proves that the third-order physical radiative current has a nonzero on-shell TT/helicity projection.
-
-Status: `PROVED_HERE` using the standard source/amplitude correspondence.
-
-Thus the conclusion of the preceding Born-Janus pass,
-
-\[
-\boxed{(G_R-G_A)S_3^{\rm eff}\neq0}
-\]
-
-for generic hard four-wave data, receives an independent GR cross-check.
-
-Status: `PROVED_HERE` conditional on the standard correspondence between the on-shell cubic effective source and the tree four-graviton amplitude.
+Status: `REFUTED` as attribution to arXiv:2605.19764v2.
 
 ## 4. Explicit on-shell current normalization
 
-Define the helicity-projected amputated third-order current `J_3` by factoring out the gravitational coupling according to the source paper's normalization:
+**SUPERSEDED.** This section depended on the incorrect source attribution in Section 3.
 
-\[
-\boxed{
-\mathcal M_4=16\pi G\,J_3.
-}
-\]
-
-Then
-
-\[
-\boxed{J_3=\frac{s^3}{tu}.}
-\]
-
-For center-of-mass scattering at right angle,
-
-\[
-|s|=4E^2,
-\qquad
-|t|=|u|=2E^2,
-\]
-
-hence
-
-\[
-\boxed{|J_3|=16E^2}
-\]
-
-and
-
-\[
-\boxed{|\mathcal M_4|=256\pi G E^2}
-\]
-
-in that normalization, modulo the overall phase/sign convention of the S-matrix.
-
-Status: `PROVED_HERE` algebraically from the cited amplitude formula and the specified kinematics.
-
-The absolute number is not important for Born-Janus; the decisive fact is that the on-shell current is nonzero.
+Status: `REFUTED` as a source-derived result from arXiv:2605.19764v2.
 
 ## 5. Bianchi/Ward compatibility of the on-shell source
 
-The cubic effective Einstein source is constrained by the lower-order Bianchi identities. On lower-order shell, its physical on-shell projection obeys the graviton Ward identity: replacing an external polarization by a pure-gauge polarization gives zero amplitude.
-
-Status: `KNOWN_THEOREM`.
-
-Therefore the nonzero four-wave current belongs to the physical transverse helicity space rather than to a pure-gauge source direction.
-
-Status: `PROVED_HERE`.
-
-This directly answers one possible objection to the oriented Green activation: the first nonzero `G_C S_3` term is not merely a gauge artifact.
+The general Ward/Bianchi statement remains `KNOWN_THEOREM`, but the claimed independent on-shell-current confirmation from this NSF v2 paper is not established here.
 
 ## 6. Exact structural overlap with the Born-Janus Green split
 
@@ -144,26 +97,13 @@ For a formally self-adjoint wave operator,
 
 Status: `KNOWN_THEOREM`.
 
-The NSF paper independently finds a third-order future/past paired reconstruction, antipodal matching, and principal-value paired-cone kernels.
-
-The mathematical overlap is therefore:
-
-\[
-\boxed{
-\text{future/past pairing}
-\longrightarrow
-\text{principal-value off-shell kernel}
-+\text{radiative on-shell completion}.
-}
-\]
-
-Status: `PROVED_HERE` as a comparison of structures.
+The NSF paper independently finds a third-order future/past paired reconstruction, antipodal matching, and principal-value paired-cone kernels. **But its denominator is an affine null-generator denominator, not automatically the spacetime wave symbol.** The exact identification with `G_S/G_C` is therefore `CONJECTURE`, not `PROVED_HERE`.
 
 The statement
 
 > the NSF paired-cone construction is the Born-Janus two-sheet reconstruction
 
-is `REFUTED` as an identification: the NSF paper is ordinary one-metric GR scattering and introduces no Janus negative sector or second physical metric.
+is `REFUTED` as an identification: the NSF paper is ordinary one-metric GR and explicitly matches advanced/retarded reconstructions to the same metric.
 
 ## 7. Antipodal map versus Janus deck
 
@@ -189,103 +129,53 @@ Whether the Janus deck can be realized by, or consistently combined with, the NS
 
 ## 8. Wave packets remove the plane-wave distribution ambiguity
 
-The external paper explicitly treats smooth wave packets as the physical domain of the radiative operator distributions. This is important for the Born-Janus Green construction because an eternal exact plane wave can make products involving
-
-\[
-\delta(D)
-\]
-
-and exact momentum-conservation deltas distributionally misleading.
+The external paper explicitly treats smooth wave packets as the physical domain of the radiative operator distributions.
 
 Status: `KNOWN_THEOREM` / standard scattering-theory requirement, independently emphasized by the source.
 
-Therefore future Born-Janus tests of
-
-\[
-G_C S_3
-\]
-
-should be formulated for compact/smooth packets or asymptotic test states, not by multiplying formal plane-wave delta functions at exact resonance.
+Therefore future Born-Janus distributional tests should use smooth packets or asymptotic test states.
 
 Status: `PROVED_HERE` as a methodological consequence.
 
-## 9. Møller/scattering-map interpretation
+## 9. Moller/scattering-map interpretation
 
-In perturbative hyperbolic field theory, retarded and advanced Møller maps send reference/free data to interacting solutions with retarded or advanced boundary conditions, and their relative composition defines the classical scattering map.
+In perturbative hyperbolic field theory, retarded and advanced Moller maps send reference/free data to interacting solutions with retarded or advanced boundary conditions, and their relative composition defines the classical scattering map.
 
 Status: `KNOWN_THEOREM`.
 
 The oriented Green readouts suggest the solution-space candidate
 
 \[
-\boxed{
 \mathscr E_+[z]\sim \mathcal R_{\rm ret}[z],
 \qquad
-\mathscr E_-[z]\sim\tau^*\mathcal R_{\rm adv}[z],
-}
+\mathscr E_-[z]\sim\tau^*\mathcal R_{\rm adv}[z].
 \]
-
-where both are reconstructed from one underlying asymptotic/gravitational datum `z`.
 
 Status: `CONJECTURE` as a Born-Janus completion ansatz.
 
-The NSF paper is relevant because it explicitly constructs a third-order scattering map from matched future/past reconstructions, so this Møller/scattering language is not merely formal decoration: ordinary GR already admits closely related reconstruction technology.
-
-Status: `PROVED_HERE` as a methodological comparison.
+However, **without an additional nontrivial fiber twist**, the NSF same-geometry matching makes the retarded/advanced pair only two reconstructions of one metric and cannot itself generate distinct Janus metrics. This stronger point is developed in the correction note.
 
 ## 10. DOF consequence
 
-If `R_ret[z]` and `R_adv[z]` are maps from the same reference/asymptotic solution datum, then the pair
-
-\[
-(\mathscr E_+[z],\mathscr E_-[z])
-\]
-
-contains no second independent radiative Cauchy datum merely by being two outputs.
+If two reconstruction maps are outputs of the same reference/asymptotic datum, the mere existence of two outputs does not add an independent radiative datum.
 
 Status: `PROVED_HERE` kinematically.
 
-This does **not** yet prove that a local canonical Cartan/Holst action with two matter sectors can realize these two outputs while retaining one scalar constraint. That remains `CONJECTURE`.
+This does not prove a Born-Janus parent scalar constraint.
 
-## 11. Why this may be more useful than brute-force ADM 3PM
+## 11. Research-strategy correction
 
-A direct cubic ADM tensor expansion is possible but extremely large and gauge-sensitive. The NSF third-order construction already provides:
+The useful externally supported ingredients of the NSF v2 paper are:
 
-- a full recursive third-order GR source;
-- future/past matched radiative reconstruction;
-- explicit frequency/sign branches;
+- complete third-order recursive GR geometry in its own NSF variables;
+- future/past advanced-retarded matching;
 - antipodal folding;
-- helicity projection;
-- a nonzero physical four-graviton result;
-- an asymptotic scattering map.
+- opposite `i0` prescriptions;
+- principal-value paired-cone kernels;
+- explicit statement that the two reconstructions describe the same spacetime metric;
+- no added homogeneous contribution in the matching normalization;
+- smooth wave packets as the physical domain.
 
-Status: `KNOWN_THEOREM` for the external construction.
+The previous claim that this paper itself provides a nonzero tree-level four-graviton benchmark from the third-order `delta a_3 delta a_3` sector is `REFUTED`.
 
-Therefore the most efficient next Born-Janus falsification test is to **reuse the NSF third-order kernel as a GR benchmark**, then insert only the Born-Janus sheet grading/orientation rule and ask whether the resulting common/relative split is consistent.
-
-Status: `PROVED_HERE` as a research-strategy conclusion.
-
-## 12. Concrete next calculation
-
-Take the complete third-order NSF kernel
-
-\[
-\mathcal C^{(3),\mathrm{tot}}
-=\mathcal C^{(3),\mathrm{cut}}
-+\mathcal C^{(3),\mathrm{pair}}
-\]
-
-in each frequency branch.
-
-Then:
-
-1. assign the Born-Janus first-order folded sign to each incoming linear graviton;
-2. exchange future/past pieces under the candidate PT/deck;
-3. form the sheet common/relative combinations;
-4. check whether the common third-order on-shell term is deck-even and the relative principal-value term deck-odd;
-5. verify that the physical four-wave helicity amplitude is preserved rather than cancelled;
-6. check whether any extra homogeneous radiative datum appears beyond the asymptotic scattering datum.
-
-If the deck grading cancels the known nonzero four-graviton amplitude, the oriented Born-Janus completion is `REFUTED` in the hard 3PM sector.
-
-If it preserves the amplitude while assigning the retarded/advanced outputs to two readouts of one scattering datum, this is a substantially stronger classical completion candidate, but still `CONJECTURE` until matter backreaction and the parent scalar constraint are built.
+The corrected next use of the NSF source is therefore not "import its four-graviton amplitude", but **insert a Born-Janus fiber character into its explicit `+i0/-i0` future/past pair and determine what survives**. See the canonical correction note.
