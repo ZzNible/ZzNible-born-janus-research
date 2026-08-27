@@ -1,6 +1,6 @@
 # Derivation log
 
-Ce fichier consigne les equations structurantes. Pour les détails historiques, voir les fichiers de `research/derivations/`.
+Ce fichier consigne les équations structurantes. Pour les détails historiques, voir `research/derivations/`.
 
 ## D-001 — Inverse soldering
 
@@ -72,7 +72,7 @@ Dg_-[\delta z]=Dg_0[\delta z]e^{-X}-g_0\int_0^1e^{-(1-u)X}DX[\delta z]e^{-uX}du.
 K_{ij}=\epsilon p^{TT}_{ij}+\epsilon^2\ell_{ij}.
 \]
 
-Les contraintes fixent scalar/longitudinal ; l'evolution peut forcer un TT common sans nouvelle donnée homogène indépendante.
+Les contraintes fixent scalar/longitudinal ; l'évolution peut forcer un TT common sans nouvelle donnée homogène indépendante.
 
 ## D-007 — Fixed antipode obstruction
 
@@ -116,7 +116,7 @@ Deux copies auxiliaires liées par contraintes second-class peuvent réduire à 
 
 ## D-012 — Jauge diagonale
 
-Sous equivariance, Gauss/Lorentz diagonal et Diff spatiales préservent le graphe de reconstruction.
+Sous équivariance, Gauss/Lorentz diagonal et Diff spatiales préservent le graphe de reconstruction.
 
 ## D-013 — Comptage avant scalar constraint
 
@@ -150,11 +150,7 @@ Les résonances massless réelles non nulles sont collinéaires et le cross-sour
 \boxed{1-c^2},
 \]
 
-donc
-
-\[
-S_2^{TT}|_{res}=0.
-\]
+donc `S_2^{TT}|_{res}=0`.
 
 ## D-018 — No-go finite-jet local via vertex cubique
 
@@ -169,8 +165,6 @@ Une identité bilinéaire finite-jet locale annulant le common TT tuerait l'ampl
 hors zero mode. Le corner `K=0` porte charges/memory/backreaction DC.
 
 ## D-020 — Second-order gauge completion
-
-Avec
 
 \[
 C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
@@ -214,21 +208,7 @@ Si
 g=F_X^*\hat g,\qquad \psi=F_X^*\hat\psi,
 \]
 
-alors
-
-\[
-S_m[F_X^*\hat g,F_X^*\hat\psi]=S_m[\hat g,\hat\psi].
-\]
-
-Infinitesimalement :
-
-\[
-\frac12\langle\Pi,\mathcal L_\xi g\rangle
-+\langle E_\psi,\mathcal L_\xi\psi\rangle
-=\text{boundary}.
-\]
-
-La partie pure-frame de la reconstruction est donc Noether-triviale.
+alors `S_m[F_X^*hat g,F_X^*hat psi]=S_m[hat g,hat psi]`; la partie pure-frame est Noether-triviale.
 
 ## D-023 — Internal minus Diff no-go
 
@@ -238,98 +218,50 @@ La partie pure-frame de la reconstruction est donc Noether-triviale.
 \neq-\mathcal L_{[\xi,\eta]}.
 \]
 
-Donc `xi -> -xi` n'est pas une représentation de Diff.
-
 ## D-024 — Deck pushforward
-
-Pour un deck diffeomorphism `tau` :
 
 \[
 \boxed{\tau_*[\xi,\eta]=[\tau_*\xi,\tau_*\eta].}
 \]
 
-La matière minus peut donc transformer avec `L_{tau_*xi}` sous la même Diff parentale.
-
 ## D-025 — Geometric pull-over
 
-Définir
-
 \[
-\rho_{\sigma,z}(N,N^i)=Nn_\sigma+N^ie_i^{(\sigma)}.
-\]
-
-Alors
-
-\[
+\rho_{\sigma,z}(N,N^i)=Nn_\sigma+N^ie_i^{(\sigma)},
+\qquad
 \boxed{\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}.}
 \]
 
-Si `X=tau_*rho_+(u)`, alors
-
-\[
-N_-=-g_-(X,n_-),
-\qquad
-N_-^i=q_-^{ij}g_-(X,e_j^-).
-\]
-
-Le HDA morphism suit de la préservation du Lie bracket par `tau_*` et de la dépendance d'état des normales.
-
 ## D-026 — Associated deck + fiber bundle
-
-Avec un two-fold cover `pi: Mtilde -> M` et fiber exchange `S`, le readout bundle minimal est
 
 \[
 \boxed{\mathcal E_{met}=\widetilde M\times_{Z_2}(\mathrm{Met}\times\mathrm{Met}).}
 \]
 
-Une section equivariant satisfait
-
-\[
-\widetilde{\mathbb G}(\tau x)=S\widetilde{\mathbb G}(x).
-\]
-
-Le même `z` paramètre les deux outputs ; aucune seconde variation `delta z_-` n'existe.
+Une section equivariant satisfait `Gtilde(tau x)=S Gtilde(x)`; le même `z` paramètre les deux outputs.
 
 ## D-027 — Pure deck insuffisant
 
-Si `g_-=tau^*g_+` sans fiber twist, les deux métriques sont isométriques. Le deck seul ne produit donc pas deux readouts Janus localement distincts.
+Si `g_-=tau^*g_+` sans fiber twist, les deux métriques sont isométriques.
 
 ## D-028 — Folded linear source
-
-Sur le reduced physical tangent :
 
 \[
 D(\tau^*\hat g_-)_{0}=L\circ J_1,
 \qquad J_1=I-2P_-.
 \]
 
-Ainsi
-
 \[
 \boxed{\mathcal J_z^{(1)}=\frac12L^\dagger(\Pi_++J_1^\dagger\tau^*\Pi_-).}
 \]
 
-Sur un bloc odd :
-
-\[
-\mathcal J_z^{(1)}\propto \Pi_+-\tau^*\Pi_-.
-\]
+Sur un bloc odd : `Pi_+-tau^*Pi_-`.
 
 ## D-029 — Asymptotic PT grading
 
-Pour
-
 \[
-\tau_{PT}:x^\mu\to-x^\mu,
+\boxed{\tau_*P_\mu=-P_\mu,\qquad \tau_*J_{\mu\nu}=+J_{\mu\nu}.}
 \]
-
-\[
-\boxed{\tau_*P_\mu=-P_\mu,}
-\qquad
-\boxed{\tau_*J_{\mu\nu}=+J_{\mu\nu}.}
-\]
-
-Cela reproduit la graduation JSG des générateurs.
 
 ## D-030 — Kerr under deck/JSG
 
@@ -337,49 +269,183 @@ Cela reproduit la graduation JSG des générateurs.
 \boxed{(M,a)\to(-M,-a)}
 \]
 
-et donc `J=Ma -> J`. En variables analytiques `(M,a)`, un monôme `M^m a^n` prend le caractère `(-1)^{m+n}`.
+et donc `J=Ma -> J`.
 
 ## D-031 — Retarded variational adjoint
 
-Si
-
-\[
-F[q](t)=\int_{-\infty}^tK(t,s)q(s)ds,
-\]
-
-alors
-
-\[
-\frac{\delta}{\delta q(s)}\int J(t)F[q](t)dt
-=\int_s^\infty J(t)K(t,s)dt.
-\]
-
-Un readout retarded génère donc un adjoint advanced dans une action ordinaire.
+Un readout retarded produit un adjoint advanced dans une action ordinary same-orientation. Avec feuilles de temps opposé, le retarded propre minus peut se replier en advanced plus ; le no-go doit donc être restreint à la prescription same-orientation.
 
 ## D-032 — Physical K-dependence and symplectic correction
-
-Pour un physical readout `g_sigma(q,K)` dans une action time-local :
 
 \[
 \boxed{P^{ij}=\pi_G^{ij}+\mathcal A_+^{ij}+\mathcal A_-^{ij}.}
 \]
 
-En variables géométriques :
-
 \[
 \boxed{\Omega_{mix}=\delta\int(\mathcal A_+^{ij}+\mathcal A_-^{ij})\delta q_{ij}.}
 \]
 
-Après canonicalisation, `pi_G=P-A_+-A_-` force des cross-terms gravitationnels mais n'ajoute aucun nouveau spin-2.
-
 ## D-033 — 2PM DOF under deck/fiber
 
-Sur une reduced slice :
+Tous les coefficients `c_n,r_n` sont des fonctionnels du même parent state `z`; le packaging deck/fiber n'ajoute aucune paire canonique gravitationnelle.
+
+## D-034 — Oriented Green common/relative split
+
+Avec source 3PM odd `S_3`, feuille plus retarded et feuille minus own-time-retarded repliée advanced :
 
 \[
-\hat C=\bar g+\epsilon c_1+\frac{\epsilon^2}{2}c_2+\cdots,
-\qquad
-\hat R=\epsilon r_1+\frac{\epsilon^2}{2}r_2+\cdots.
+h_3^+=G_RS_3,\qquad h_3^-=-G_AS_3,
 \]
 
-Tous les coefficients sont des fonctionnels du même parent state `z`; le deck/fiber packaging n'ajoute donc aucune paire canonique gravitationnelle.
+\[
+\boxed{C_3=\tfrac12(G_R-G_A)S_3,\qquad R_3=\tfrac12(G_R+G_A)S_3.}
+\]
+
+Au 2PM even, les rôles causal/time-symmetric sont échangés.
+
+## D-035 — Operator-valued fiber grading
+
+Un signe scalaire global échoue. Le minimum linéaire est
+
+\[
+\boxed{\Gamma_1=I-2P_{odd}.}
+\]
+
+Avec
+
+\[
+\mathcal K_\Gamma=\frac12[(x+i0)^{-1}I+(x-i0)^{-1}\Gamma],
+\]
+
+le bloc even donne `PV(1/x)` et le bloc odd `-i pi delta(x)`.
+
+## D-036 — Reduced symplectic/JSG bridge
+
+PT/deck :
+
+\[
+T_{PT}(Q,P)=(UQ,-UP),\qquad T_{PT}^*\Omega=-\Omega.
+\]
+
+Fiber odd : `S_fib(Q,P)=(-Q,-P)` symplectique. Après fold :
+
+\[
+\boxed{Q_-=-Q_+,\qquad P_-=+P_+.}
+\]
+
+Avec opposite sheet orientation :
+
+\[
+\boxed{P_-^\mu=-P_+^\mu,\qquad J_-^{\mu\nu}=+J_+^{\mu\nu}.}
+\]
+
+## D-037 — Bondi hard fold
+
+Sous `v=-u`, hard shear odd implique news even. Le hard Ashtekar-Streubel fold est anti-symplectique et le news norm reste positif. Le Bondi flux est positif dans le futur propre de chaque feuille.
+
+Le terme `N_AB N^AB` réfute une masse Bondi géométrique odd coefficient par coefficient ; fixed-soft-frame, le pattern odd/even/odd passe jusqu'au 3PM.
+
+## D-038 — BMS hard/soft split
+
+PT-conjugated supertranslation :
+
+\[
+\boxed{\alpha f=-\mathcal A^*f.}
+\]
+
+BMS equivariance force : hard shear odd, Goldstone soft even, memory even. Le hard block est anti-Poisson et le soft block Poisson ; une map globale canonique/anti-canonique PT/JSG sur le minimal extended BMS phase space est impossible.
+
+## D-039 — Standard-QFT Janus trilemma
+
+- positive-energy species + manual opposite spin-2 coupling : incompatible avec Weinberg universality ;
+- actual backward-common-energy minus kets : spectral condition/vacuum stability échouent ;
+- JSG `P odd/J even` n'est pas une standard Wigner symmetry generator grading sur un Hilbert positive-energy non trivial.
+
+## D-040 — Two-boundary sign cancellation
+
+Pour un process ket-bra :
+
+\[
+\mathcal L[z]=H_+[g_+[z]]^L-H_-[g_-[z]]^R.
+\]
+
+Donc
+
+\[
+\delta_z\mathcal L=(Dg_+)^\dagger T_+^L-(Dg_-)^\dagger T_-^R.
+\]
+
+Avec `Dg_-=-Dg_+` :
+
+\[
+\boxed{\delta_z\mathcal L\propto T_++T_-}
+\]
+
+au lieu de la source Janus relative.
+
+## D-041 — Minimal process / Stinespring edge
+
+Un process positif minimal sur seulement `H_+,H_-` retombe sur state ket-ket ou channel ket-bra. Un hidden edge lisse autour d'un canal unitaire a tangent
+
+\[
+V_1=A\otimes|0\rangle+B\otimes|1\rangle,\qquad A+A^\dagger=0,
+\]
+
+mais après trace :
+
+\[
+\boxed{\frac{d\mathcal E_z}{dz}\Big|_0(\rho)=-i[K,\rho].}
+\]
+
+Le tangent réellement entangling `B` n'agit pas au premier ordre ; la réparation linéaire exige donc un nouveau vertex direct ou un vrai edge DOF/nonunitary process.
+
+## D-042 — Scalar constraint as moment-map problem
+
+Pour un readout time-local `K`-dependent :
+
+\[
+P=\pi_G+\mathcal A_++\mathcal A_-.
+\]
+
+En variables canoniques :
+
+\[
+\boxed{H_G[N;q,P-\mathcal A]}
+\]
+
+et donc, au premier ordre en `A`,
+
+\[
+\boxed{
+H_{mix}^{(1)}[N]
+=-\left\langle\frac{\delta H_G[N]}{\delta P},\mathcal A_++\mathcal A_-\right\rangle.
+}
+\]
+
+Dans la convention ADM standard :
+
+\[
+\boxed{
+H_{mix}^{(1)}[N]
+=-\int d^3x\,\frac{4\kappa N}{\sqrt q}
+(P_{ij}-\tfrac12q_{ij}P)(\mathcal A_+^{ij}+\mathcal A_-^{ij}).
+}
+\]
+
+La fermeture doit inclure simultanément descriptor reaction + symplectic/Legendre reaction.
+
+## D-043 — Integrability falsifier for the parent scalar
+
+Sur le phase space corrigé, définir
+
+\[
+\boxed{\alpha_N:=\iota_{X_N^{diag}}\Omega_{BJ}.}
+\]
+
+Une scalar constraint `H_BJ[N]` existe localement seulement si
+
+\[
+\boxed{\delta\alpha_N=0}
+\]
+
+modulo contraintes de jauge et termes de bord contrôlés. Un résidu compact-support physique non nul après toutes les corrections est un no-go direct avant même le calcul `\{H,H\}`.
