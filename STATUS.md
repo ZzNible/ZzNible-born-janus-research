@@ -1,10 +1,85 @@
 # STATUS — Born–Janus
 
-**Date canonique : 2026-08-27**
+**Date canonique : 2026-08-29**
 
 ## État en une phrase
 
-La piste classique préférée reste **ONE gravitational phase space + TWO physical metric readouts + deck/PT on base + nontrivial fiber reconstruction**, avec une seule Diff/Lorentz parentale et aucun second graviton. Les derniers tests ont fortement resserré la quantification : la QFT standard à un seul Hilbert/Fock, la quantification ket-bra/CTP minimale, le process positif minimal state/channel et le hidden Stinespring edge lisse sont `REFUTED` pour réaliser simultanément le readout odd et la source `T_+-T_-`. La priorité revient donc au verrou classique : construire ou réfuter UNE scalar constraint parentale Cartan/Holst first-class.
+La piste classique préférée reste **ONE gravitational phase space + TWO physical metric readouts + deck/PT on base + nontrivial fiber reconstruction**, avec une seule Diff/Lorentz parentale et aucun second graviton. Une nouvelle passe a maintenant fermé plus précisément la lecture all-order de la bivariation Janus 2015 : l'exacte règle `δg_+^{-1}+δg_-^{-1}=0` s'intègre en une feuille affine `g_+^{-1}+g_-^{-1}=Q0`, qui n'est pas background-free Diff-invariante pour `Q0≠0`, et elle échoue avec deux contraintes scalaires Einstein de vide sur un benchmark TT à 2PM. La correction one-phase-space `q_±=δ±εh+ε²c` passe au contraire ce test scalaire. Le prochain verrou est donc le normal-generator/scalar bracket **avec matière + pull-over + correction symplectique**, pas la pure-gravity scalar projection.
+
+## Nouveau résultat 2026-08-29 — bivariation exacte vs reconstruction corrigée
+
+`SOURCE_JANUS`: le papier 2015 utilise
+
+\[
+\delta g_+^{\mu\nu}=-\delta g_-^{\mu\nu}.
+\]
+
+Prise exactement sur les métriques inverses, cette distribution est intégrable :
+
+\[
+\boxed{g_+^{-1}+g_-^{-1}=Q_0.}
+\]
+
+Pour `Q0` fixe non nul, une Diff diagonale donne `L_xi Q0`; la feuille n'est donc pas préservée par la Diff complète. Faire transformer `Q0` revient à introduire un spurion/background; le rendre `Q0[z]` dynamique revient à réintroduire le common readout. `PROVED_HERE`.
+
+Autour d'un fond commun :
+
+\[
+g_+=\bar g+\epsilon h+\epsilon^2a+\cdots
+\]
+
+implique sous Eq.(14) exacte
+
+\[
+g_-=\bar g-\epsilon h+\epsilon^2(2h\bar g^{-1}h-a)+\cdots,
+\]
+
+et donc
+
+\[
+\boxed{C^{(2)}=h\bar g^{-1}h.}
+\]
+
+Sur le benchmark TT time-symmetric
+
+\[
+h_{xx}=H(z),\qquad h_{yy}=-H(z),
+\]
+
+les deux contraintes scalaires Einstein de vide exigeraient
+
+\[
+R^{(1)}[h^2]+R^{(2)}[h,h]=0,
+\]
+
+mais le résidu vaut
+
+\[
+\boxed{-2HH''-\frac52(H')^2\neq0}
+\]
+
+génériquement. La lecture `exact Eq.(14) + two vacuum Einstein scalar constraints` est donc `REFUTED` à 2PM dans cette classe.
+
+Pour la reconstruction corrigée
+
+\[
+q_\pm=\delta\pm\epsilon h+\epsilon^2c,
+\qquad p_-^{(1)}=p_+^{(1)}=p^{TT},
+\]
+
+les deux contraintes coïncident au même ordre :
+
+\[
+\boxed{R^{(1)}[c]=p^{ij}p_{ij}-R^{(2)}[h,h].}
+\]
+
+Cela fixe seulement la projection scalaire de `c`; le common TT forcé reste à déterminer par évolution/invariant graph/bord sans nouvelle paire homogène. Pour `H=A cos(kz)` et `c_ij=f δ_ij`, le mode non nul est
+
+\[
+\boxed{f_{2k}=\frac{7A^2}{32}\cos2kz,}
+\]
+
+tandis que le mode DC renvoie explicitement au secteur global/charges/bord.
 
 ## Architecture classique survivante
 
@@ -52,6 +127,14 @@ Avec `Pi_±=sqrt(|g_±|)T_±` :
 
 Sur le tangent physique odd, le Jacobien opposé donne la différence de sources. Sur les directions de jauge, les deux readouts doivent porter la même Diff parentale.
 
+La bivariation corrigée se lit
+
+\[
+\boxed{\delta g_-=-\delta g_+ +2\delta C.}
+\]
+
+Le signe opposé est donc un statement sur le tangent physique relatif, pas sur toute direction de champ.
+
 ## One Diff / geometric pull-over
 
 La branche minus transporte la même Diff via le deck :
@@ -72,7 +155,7 @@ et
 \boxed{\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}.}
 \]
 
-Le morphisme HDA état-dépendant correspondant passe au premier ordre non trivial dans le benchmark York/TT. Les routes configuration-only, finite-jet local et normal-jet-only ont été davantage resserrées ; une dépendance phase-space/nonlocale spatiale ou boundary/history reste nécessaire pour les corrections communes génériques.
+Le morphisme HDA état-dépendant correspondant passe au premier ordre non trivial dans le benchmark York/TT. Les routes configuration-only, finite-jet local et normal-jet-only restent fermées ; une dépendance phase-space/nonlocale spatiale ou boundary/history est nécessaire pour les corrections communes génériques.
 
 ## Hard 2PM / 3PM et oriented Green
 
@@ -80,51 +163,35 @@ Un benchmark Einstein TT explicite montre un cross-source quadratique non nul ho
 
 À 3PM, la source effective est odd si `h1` est odd et le hard `h2` even ; le quatre-graviton Einstein non nul fournit un canal on-shell réel pour le morceau causal. Cela motive une décomposition orientée retarded/advanced au niveau des solutions, pas une stationary symmetry du parent.
 
-`G_ret^†=G_adv` est `KNOWN_THEOREM`. Avec orientations temporelles opposées, le retarded propre de la feuille minus se replie en advanced sur la feuille plus. Un noyau direct-sum off-diagonal peut être variationnel et retarded dans le futur propre de chaque feuille. Le blanket no-go « opposite arrows impossible in an action » est donc corrigé : le no-go reste pour une ordinary single-history same-orientation prescription, pas pour tout système orienté à deux bords.
+`G_ret^†=G_adv` est `KNOWN_THEOREM`. Avec orientations temporelles opposées, le retarded propre de la feuille minus se replie en advanced sur la feuille plus. Un noyau direct-sum off-diagonal peut être variationnel et retarded dans le futur propre de chaque feuille. Le blanket no-go « opposite arrows impossible in an action » reste donc limité à une ordinary single-history same-orientation prescription.
 
-## NSF / fiber grading / `i0`
-
-Le NSF v2 externe reconstruit la même géométrie depuis `I+` et `I-`; il ne fournit pas deux métriques physiques Janus. Ses dénominateurs sont de type `1/(l·K±i0)`, pas automatiquement le Green spacetime `1/(K^2±i0)`. L'import naïf comme complétion Janus est `REFUTED`.
+## Fiber grading
 
 Un caractère fiber scalaire `Gamma=chi I` est `REFUTED` : one-Diff exige `+1` sur les directions de jauge alors que le tangent physique Janus exige `-1`.
 
-La structure minimale est operator-valued :
+Le split linéaire minimal est operator-valued :
 
 \[
-\Gamma_1=I-2P_{odd}.
+\Gamma_1=I-2P_{odd},
 \]
 
-Pour
+ou, sous un split vertical/horizontal régulier,
 
 \[
-\mathcal K_\Gamma=\frac12\left(\frac1{x+i0}I+\frac1{x-i0}\Gamma\right),
+\Gamma_1=2K(K^\dagger K)^{-1}K^\dagger-I.
 \]
 
-le bloc even sélectionne `PV(1/x)` et le bloc odd sélectionne le terme on-shell `-i pi delta(x)` (`PROVED_HERE`).
+Cette réalisation explicite exige une inversion différentielle/nonlocale, conformément aux no-go précédents.
 
 ## Symplectic/JSG reduced bridge
 
-Sur le phase space radiatif réduit, le PT/deck Cauchy lift est anti-symplectique, tandis que le fiber sign `(-Q,-P)` est symplectique. Leur combinaison donne, après folding,
+Sur le phase space radiatif réduit, le PT/deck Cauchy lift est anti-symplectique, tandis que le fiber sign `(-Q,-P)` est symplectique. Après folding :
 
 \[
-\boxed{Q_-=-Q_+,\qquad P_-=+P_+}
+\boxed{Q_-=-Q_+,\qquad P_-=+P_+}.
 \]
 
-et, avec
-
-\[
-\Omega_o=\Omega_+-\Omega_-,
-\]
-
-le graphe porte
-
-\[
-\Omega_o|_{graph}=2\Omega,
-\]
-
-donc une seule paire radiative.
-
-Le moment-map standard d'une application anti-symplectique donnerait seul le grading opposé au JSG ; l'orientation symplectique opposée de la feuille minus fournit le signe supplémentaire et redonne
+Avec l'orientation symplectique opposée de la feuille minus, le moment map orienté redonne
 
 \[
 \boxed{P_-^\mu=-P_+^\mu,\qquad J_-^{\mu\nu}=+J_+^{\mu\nu}.}
@@ -132,85 +199,51 @@ Le moment-map standard d'une application anti-symplectique donnerait seul le gra
 
 Au niveau quadratique, le Hamiltonien est positif dans le futur propre de chaque feuille même si le `P^0` replié de la branche minus est négatif.
 
-## Bondi/BMS : hard passe, soft impose un split
+## Bondi/BMS
 
-Le fold radiatif hard à null infinity est anti-symplectique et conserve une norme de news positive. Le Bondi mass-loss law est standard avec flux positif dans le futur propre de chaque feuille.
+Le hard null-infinity fold conserve une norme de news positive et est anti-symplectique. Une règle géométrique strictement odd pour le Bondi mass aspect à tous les ordres est `REFUTED` par le flux `N_{AB}N^{AB}`.
 
-Une règle géométrique strictement odd pour le Bondi mass aspect à tous les ordres est `REFUTED` par le terme positif `N_{AB}N^{AB}`. En fixed-soft-frame, la parité perturbative odd/even/odd passe explicitement jusqu'au 3PM.
-
-Le full BMS soft sector impose cependant :
+Le soft BMS impose :
 
 \[
 \boxed{\text{hard shear odd},\qquad \text{Goldstone soft even},\qquad \text{memory even}.}
 \]
 
-Dans le phase space BMS étendu minimal, le hard block est anti-Poisson et le soft block Poisson. Une seule map PT/JSG globalement canonique ou anti-canonique est donc `REFUTED` sous ces hypothèses. Le grading JSG survit sur les translations ordinaires `l=0,1`, mais son extension uniforme à toutes les supertranslations est `REFUTED`.
+Une map PT/JSG globalement canonique ou anti-canonique sur le BMS étendu minimal est `REFUTED`; le grading JSG survit sur les translations ordinaires mais pas uniformément sur toutes les supertranslations.
 
-## Leading soft graviton
+## QFT — pause
 
-Le théorème soft de Weinberg est compatible avec un couplage spin-2 universel seulement. Une espèce positive-energy à laquelle on attribue manuellement `kappa_-=-kappa_+` est `REFUTED` sous les hypothèses standard.
+Les quantifications minimales suivantes restent `REFUTED` sous leurs hypothèses : common-time Fock backward-energy, manual opposite spin-2 coupling, ordinary ket-bra/CTP quantization du readout odd, minimal state/channel process, hidden smooth finite Stinespring edge.
 
-Algébriquement, un oriented momentum readout
+Ne pas revenir à la QFT avant fermeture ou no-go du parent classique.
 
-\[
-P_i^\mu=\chi_i p_i^\mu,\qquad \chi_\pm=\pm1,
-\]
+## Frontière centrale mise à jour
 
-produit le signe effectif dans le soft factor sans changer `kappa`. Cela passe le leading-soft gauge test comme readout de charge, mais ne construit pas encore une QFT.
+La pure-gravity scalar projection n'est plus le test le plus discriminant : elle passe pour la reconstruction corrigée et ne fixe de toute façon pas le common TT.
 
-## Quantum no-go frontier
-
-Les passes QFT ont maintenant fermé plusieurs complétions minimales :
-
-1. **one common Hilbert/Fock + actual backward-energy minus kets** : `REFUTED` comme théorie à vacuum stable sous les hypothèses Lorentz/spectral standard ; la gravité ouvre des canaux de vacuum decay et le volume de boost est divergent ;
-2. **positive-energy ket-ket + manual opposite spin-2 coupling** : `REFUTED` par l'universalité de Weinberg ;
-3. **ordinary unitary ket-bra / CTP two-boundary quantization** avec `Dg_-=-Dg_+` : `REFUTED` comme quantification directe de la source classique, car le signe dual/bra et le signe readout se compensent et donnent `T_++T_-` ;
-4. **minimal positive process on only `H_+,H_-`** : `REFUTED` sous les hypothèses state/channel standard ; un process non dirigé est un état ket-ket, un process dirigé déterministe est un canal CPTP ket-bra ;
-5. **hidden finite Stinespring edge, smooth, flat-unitary, traced, without extra spin-2 vertex** : `REFUTED` comme réparation linéaire. Autour d'un canal unitaire, le tangent environnemental entangling est invisible au premier ordre après trace ; seul un Hamiltonian system term subsiste, qui revient à un nouveau vertex direct.
-
-Le JSG grading `P odd / J even` ne peut pas être la loi de transformation des générateurs d'une symétrie Wigner standard sur un Hilbert positif-énergie non trivial (`PROVED_HERE`). Il peut encore être un oriented charge/readout.
-
-Une complétion quantique, si elle existe, doit modifier au moins une hypothèse standard : vrai boundary/edge quantum DOF, process-matrix/two-time structure, nonanalytic response, ou modification de l'architecture classique. Toutes ces voies restent `CONJECTURE`.
-
-**Décision actuelle : pause de la branche QFT.** Ne pas inventer de structure exotique avant d'avoir fermé le verrou classique.
-
-## No-go principaux actuellement actifs
-
-- deux EH/GR indépendants ou second spin-2 négatif ;
-- metric-only local naturel ;
-- topology/double-cover seul ;
-- mean-connection midpoint ;
-- common finite-jet local ;
-- stationary dressed phase-space antichrony ;
-- full linear antipode sur gauge directions ;
-- projecteur radiatif metric-only Lorentz-covariant on-shell ;
-- internal opposite Diff charge `xi -> -xi` ;
-- pure deck `g_-=tau^*g_+` comme complétion locale complète ;
-- same-orientation retarded readout dans une ordinary single-history action ;
-- bare ADM symplectic form pour un physical readout réellement `K`-dependent ;
-- direct local cross-matter action comme source Janus sans modifier les deux EOM matière ;
-- instantaneous configuration-only / normal-jet-only finite-local rescue du common 2PM ;
-- scalar global fiber character ;
-- universal odd full-history Bondi/BMS shear ;
-- global canonical/anti-canonical PT/JSG map sur le BMS étendu minimal ;
-- standard Fock/CTP/minimal process/hidden-edge quantum completions décrites ci-dessus.
-
-## Frontière centrale — reprise classique
-
-Construire maintenant un **parent Cartan/Holst sur quotient/cover** avec :
-
-1. une seule paire cinétique tetrad/connection ;
-2. deck action sur la base ;
-3. deux coframe/metric readouts reconstruits du même canonical state ;
-4. deux matières indépendantes, co-transportées avec leurs frames ;
-5. une seule scalar constraint ;
-6. vérification explicite du scalar-scalar bracket au premier ordre non linéaire ;
-7. aucun second homogeneous TT pair.
-
-Le falsificateur prioritaire reste :
+Le test prioritaire devient un **benchmark matière compact-support** où l'on calcule
 
 \[
-\boxed{\{H_{BJ}[N],H_{BJ}[M]\}\;\text{contient un résidu physique qui n'est ni Diff, ni Gauss/Lorentz, ni contrainte existante}.}
+\boxed{\alpha_N:=\iota_{X_N^{diag}}\Omega_{BJ}}
 \]
 
-La prochaine passe doit viser directement ce bracket, pas revenir à la QFT tant que le parent classique n'est pas établi.
+avec simultanément :
+
+1. source chain-rule `T_+-T_-` sur le tangent physique odd ;
+2. descriptor/frame reaction via `Phi_-` ;
+3. physical readout dépendant de `K`/momentum ;
+4. correction symplectique/Legendre `Omega_mix` et `H_mix`.
+
+D'abord tester
+
+\[
+\boxed{\delta\alpha_N=0}
+\]
+
+modulo Gauss/Diff/bord. Seulement si cela passe, intégrer `H_BJ[N]` et calculer
+
+\[
+\boxed{\{H_{BJ}[N],H_{BJ}[M]\}}
+\]
+
+pour chercher un résidu physique non absorbable.
