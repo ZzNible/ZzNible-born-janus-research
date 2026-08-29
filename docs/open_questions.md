@@ -25,6 +25,8 @@ H_{BJ}[N]=H_G[N]+H_+\big[\Phi_+(N)\big]+H_-\big[\Phi_-(N)\big]+H_{mix}[N]
 
 avec `Phi_sigma` le descriptor pull-over induit par les readouts. Déterminer le terme minimal `H_mix` forcé par la dépendance phase-space des readouts et tester explicitement le bracket `H-H` au premier ordre non linéaire.
 
+**Mise à jour 2026-08-29 :** le benchmark pure-gravity TT montre que la reconstruction corrigée `q_±=delta±epsilon h+epsilon^2c` passe la contrainte scalaire à 2PM; cette contrainte ne fixe que la projection scalaire de `c`. Le prochain test discriminant doit donc inclure la matière, le pull-over état-dépendant et la correction symplectique/Legendre.
+
 ### OQ-003 — Parent cover/fiber minimal
 
 Construire un parent sur un two-fold cover
@@ -55,11 +57,36 @@ Développer explicitement
 
 au 1PM puis 2PM dans les variables Cartan/ADM et comparer aux anciennes expressions York/CMC.
 
+### OQ-020 — Matter-coupled normal generator
+
+Sur un benchmark compact-support avec deux scalaires KG indépendants et un seul parent gravitationnel, calculer
+
+\[
+\alpha_N=\iota_{X_N^{diag}}\Omega_{BJ}
+\]
+
+à l'ordre minimal où les quatre effets coexistent :
+
+1. source chain-rule `T_+-T_-` sur le tangent physique odd ;
+2. descriptor pull-over `Phi_-` état-dépendant ;
+3. dépendance `K`/momentum des physical readouts ;
+4. `Omega_mix` et `H_mix` issus du Legendre transform.
+
+Tester d'abord `delta alpha_N=0`; seulement si ce test passe, calculer `\{H[N],H[M]\}`. C'est désormais le falsificateur P0 prioritaire.
+
 ## P1 — Readouts physiques
 
 ### OQ-006 — Full nonlinear `C,R`
 
 Construire `c2,r2` complets dans le physical readout hatted et raccorder : ADM constraints, TT forced pseudodifferential kernel, Bondi common/even sector et boundary zero modes.
+
+**Mise à jour :** décomposer explicitement le Hessien common en
+
+\[
+B=B_{constrained}+B_{TT}+B_{gauge/soft}.
+\]
+
+Le scalar constraint fixe `B_constrained`; `B_TT` doit venir de l'évolution/invariant graph; les zero modes demandent les données de bord/charges.
 
 ### OQ-007 — Common TT forcé
 
@@ -112,6 +139,8 @@ Définir les générateurs d'énergie des deux secteurs avec leurs futurs propre
 
 Fixer comment zero modes de `Delta^{-1}`, charges ADM/Bondi, memory et deck asymptotique se raccordent au bulk readout.
 
+Le benchmark TT `H=A cos(kz)` produit explicitement une source DC dans la contrainte scalaire 2PM, tandis que le mode `2k` est inversible localement. Utiliser ce cas comme test simple du raccord bulk/zero-mode.
+
 ### OQ-014 — Full BMS soft sector
 
 Le hard fold anti-symplectique passe, mais le soft block a un signe canonique différent. Déterminer si cette structure est seulement un readout noncanonique du parent BMS, ou si une vraie structure de bord supplémentaire est nécessaire.
@@ -148,6 +177,8 @@ Ne pas appeler cette identification `SOURCE_JANUS` tant qu'elle n'est pas vérif
 
 Montrer si les deux équations métriques Janus publiées peuvent être projections/reconstructions d'un parent unique. Sinon documenter explicitement que la présente construction est une nouvelle completion candidate.
 
+**Mise à jour 2026-08-29 :** l'exacte Eq.(14) de 2015, prise comme loi non linéaire, s'intègre en `g_+^{-1}+g_-^{-1}=Q0`, échoue à être une feuille background-free Diff-invariante et échoue avec deux contraintes scalaires Einstein de vide sur un benchmark TT à 2PM. Ne plus traiter Eq.(14) exacte comme candidat fondamental all-order.
+
 ## Questions résolues négativement / historique
 
 - deux EH/GR indépendants : `REFUTED` ;
@@ -158,6 +189,8 @@ Montrer si les deux équations métriques Janus publiées peuvent être projecti
 - common finite-jet local : `REFUTED` ;
 - stationary dressed antichrony sur le parent phase space : `REFUTED` ;
 - full linear antipode sur gauge directions : `REFUTED` ;
+- exact Eq.(14) leaf comme relation background-free Diff-invariante : `REFUTED` ;
+- exact Eq.(14) + deux vacuum Einstein scalar constraints : `REFUTED` ;
 - metric-only Lorentz-covariant radiative projector on-shell : `REFUTED` ;
 - internal opposite Diff charge : `REFUTED` ;
 - pure deck comme completion complète : `REFUTED` ;
