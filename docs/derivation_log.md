@@ -449,3 +449,83 @@ Une scalar constraint `H_BJ[N]` existe localement seulement si
 \]
 
 modulo contraintes de jauge et termes de bord contrôlés. Un résidu compact-support physique non nul après toutes les corrections est un no-go direct avant même le calcul `\{H,H\}`.
+
+## D-044 — Exact bivariation leaves
+
+L'exacte règle 2015 sur les inverses s'intègre en
+
+\[
+\boxed{g_+^{-1}+g_-^{-1}=Q_0.}
+\]
+
+Une feuille avec `Q_0` fixe non nul n'est pas invariante sous la Diff diagonale complète. La famille peut être rendue covariante seulement en faisant transformer `Q_0` comme background/spurion, ou en promouvant `Q_0[z]`, ce qui réintroduit un common readout dynamique.
+
+## D-045 — Exact Eq.(14) fixes un common 2PM
+
+Autour de `gbar`, si
+
+\[
+g_+=gbar+\epsilon h+\epsilon^2a+\cdots,
+\]
+
+alors la feuille exacte impose
+
+\[
+g_-=gbar-\epsilon h+\epsilon^2(2hgbar^{-1}h-a)+\cdots.
+\]
+
+Donc
+
+\[
+\boxed{C^{(2)}=hgbar^{-1}h.}
+\]
+
+## D-046 — 2PM TT scalar mismatch of exact bivariation
+
+Pour `h_xx=H(z), h_yy=-H(z)`, `p=0` :
+
+\[
+R^{(2)}[h,h]=2HH''+\frac32(H')^2,
+\]
+
+\[
+R^{(1)}[h^2]=-4[(H')^2+HH''].
+\]
+
+Deux contraintes scalaires Einstein de vide + exacte Eq.(14) exigeraient
+
+\[
+R^{(1)}[h^2]+R^{(2)}[h,h]=0,
+\]
+
+mais
+
+\[
+\boxed{-2HH''-\frac52(H')^2\neq0}
+\]
+
+génériquement.
+
+## D-047 — Corrected common reflection passes scalar 2PM
+
+Pour
+
+\[
+q_\pm=\delta\pm\epsilon h+\epsilon^2c,
+\qquad
+p_-^{(1)}=p_+^{(1)}=p^{TT},
+\]
+
+les deux contraintes scalaires ADM coïncident à 2PM :
+
+\[
+\boxed{R^{(1)}[c]=p^{ij}p_{ij}-R^{(2)}[h,h].}
+\]
+
+Cette équation ne fixe que la projection scalaire de `c`; `c^{TT}` reste dans le noyau et doit être fixé par l'évolution/invariant graph/bord sans nouvelle paire homogène. Pour `H=A cos(kz)`, ansatz `c_ij=f delta_ij`, le mode non nul est
+
+\[
+\boxed{f_{2k}=\frac{7A^2}{32}\cos 2kz,}
+\]
+
+alors que le mode DC requiert des données globales/charges/bord.
