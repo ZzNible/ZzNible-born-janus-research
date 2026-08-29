@@ -131,3 +131,9 @@
 
 ## NG-044 — Positivity alone force universellement state/channel
 **Statut : REFUTED** — Les process matrices à ordre causal indéfini fournissent une classe positive normalisée plus générale. Elles exigent toutefois une structure input/output de bord élargie et ne constituent pas encore une solution Born-Janus.
+
+## NG-045 — Exacte bivariation 2015 comme feuille Diff-invariante background-free
+**Statut : REFUTED** — `δg_+^{-1}+δg_-^{-1}=0` s'intègre en `g_+^{-1}+g_-^{-1}=Q_0`. Pour `Q_0` fixe non nul, cette feuille n'est pas préservée par la Diff diagonale complète. Faire transformer `Q_0` le rend spurion/background; le rendre `Q_0[z]` abandonne la bivariation exacte sur toutes directions.
+
+## NG-046 — Exacte Eq.(14) + deux contraintes Einstein de vide à 2PM
+**Statut : REFUTED** — Sur le benchmark TT time-symmetric `h_xx=H(z), h_yy=-H(z)`, Eq.(14) impose `C^(2)=h^2`, mais les deux contraintes scalaires exigeraient `R^(1)[h^2]+R^(2)[h,h]=0`; le résidu `-2HH''-(5/2)(H')^2` est génériquement non nul.
