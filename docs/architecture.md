@@ -14,19 +14,17 @@ Deux métriques physiques sont des readouts du même état :
 \boxed{g_+=\mathscr E_+[z],\qquad g_-=\mathscr E_-[z].}
 \]
 
-La relation entre les deux readouts n'est pas une stationary symmetry `z->Rz`; cette sous-piste est réfutée par le hard five-graviton no-go.
+La relation entre les deux readouts n'est pas une stationary symmetry `z->Rz`; cette sous-classe est réfutée par le hard five-graviton no-go.
 
 ## 2. Global two-sheet structure
 
 Introduire
 
 \[
-\pi:\widetilde M\to M,
-\qquad
-\tau^2=1,
+\pi:\widetilde M\to M,\qquad \tau^2=1,
 \]
 
-et un exchange/twist dans le fiber des readouts :
+avec exchange/twist dans le fiber des readouts :
 
 \[
 \boxed{
@@ -37,7 +35,7 @@ et un exchange/twist dans le fiber des readouts :
 
 Le pur deck `g_-=tau^*g_+` est insuffisant car il ne donne que deux géométries isométriques.
 
-## 3. Action classique cible
+## 3. Action classique cible actuelle
 
 \[
 \boxed{
@@ -47,58 +45,63 @@ S=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
 
 Une seule action cinétique gravitationnelle ; deux matières indépendantes, chacune minimale dans son propre readout.
 
-Cette écriture est covariante/schématique. Si un readout physique dépend de momentum/extrinsic curvature, le Legendre transform modifie la symplectic form et force des cross terms ; un bare ADM Hamiltonian strictement additif est alors faux.
+**Changement d'hypothèse 2026-08-31 :** dans la branche survivante, `g_-` n'est plus soumis à une deuxième équation Einstein vacuum fondamentale générique. Il est un readout composite du parent unique. Les pairs Schwarzschild/Kerr peuvent survivre comme sous-variétés de solutions où les deux readouts se trouvent chacun être Einstein vacuum.
 
-## 4. Common / relative readouts
+Cette branche est `CONJECTURE` et constitue une completion nouvelle, non `SOURCE_JANUS`.
 
-\[
-C=\frac12(g_++g_-),
-\qquad
-R=\frac12(g_+-g_-),
-\qquad
-g_\pm=C\pm R.
-\]
+## 4. Signe matière par chain rule
 
 Avec `Pi_±=sqrt(|g_±|)T_±` :
 
 \[
 \boxed{
 \mathcal J_z
-=\frac12(DC)^\dagger(\Pi_++\Pi_-)
-+\frac12(DR)^\dagger(\Pi_+-\Pi_-).
+=(Dg_+)^\dagger\Pi_+
++(Dg_-)^\dagger\Pi_-.
 }
 \]
 
-Sur les physical odd directions, le relative Jacobian donne la différence de sources. Sur les gauge directions, les deux readouts portent la même Diff parentale.
-
-## 5. Physical readout vs gauge embedding
-
-Factoriser autant que possible
+Sur le tangent physique odd,
 
 \[
-\boxed{g_\sigma=F_{X_\sigma[z]}^*\widehat g_\sigma,\qquad
-\psi_\sigma=F_{X_\sigma[z]}^*\widehat\psi_\sigma.}
+Dg_-=-Dg_+,
 \]
 
-Le `F_X` est pure gauge/frame embedding ; les hatted variables portent le physical readout. La variation simultanée metric + matter sous `F_X` est Noether-triviale modulo bord.
+et donc le source parentale est
 
-## 6. Une seule Diff parentale
+\[
+\boxed{T_+-T_-}
+\]
+
+avec les deux actions matière de même signe.
+
+Ne pas ajouter un signe bulk supplémentaire à `S_m^-` ou `H_-` : cela redonnerait une source somme.
+
+## 5. Une seule Diff/Lorentz parentale
 
 Le bon transport est
 
 \[
-\boxed{\delta_\xi\psi_-=\mathcal L_{\tau_*\xi}\psi_-.}
+\boxed{\delta_\xi\psi_-=\mathcal L_{\tau_*\xi}\psi_-}
 \]
 
-Puisque
+avec
 
 \[
-\tau_*[\xi,\eta]=[\tau_*\xi,\tau_*\eta],
+\tau_*[\xi,\eta]=[\tau_*\xi,\tau_*\eta].
 \]
 
-il s'agit d'une seule Diff parentale, pas de `Diff_+ x Diff_-`.
+Les directions de jauge doivent être **even** entre les readouts, alors que le tangent physique source-relevant est **odd**.
 
-## 7. Pull-over géométrique des déformations
+## 6. Embedding clocks
+
+Un gravity-only intrinsic York/CMC clock universel est `REFUTED` dans la classe ADM/KG testée à cause du stress spatial matière.
+
+La bonne structure de descriptor est le parametrized embedding pure-gauge : une paire d'embedding supplémentaire accompagnée d'une contrainte first-class n'ajoute aucun DOF physique.
+
+Le global CMC/York reste seulement un chart réduit local lorsque disponible.
+
+## 7. Pull-over géométrique
 
 \[
 \rho_{\sigma,z}(N,N^i)=Nn_\sigma+N^ie_i^{(\sigma)},
@@ -106,193 +109,236 @@ il s'agit d'une seule Diff parentale, pas de `Diff_+ x Diff_-`.
 
 \[
 \boxed{
-\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}.}
-\]
-
-Le descriptor map est état-dépendant et satisfait
-
-\[
-\boxed{
-\Phi_-([u,v]_+)
-=[\Phi_-u,\Phi_-v]_-
-+(R_u\Phi_-)v-(R_v\Phi_-)u.
+\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}.
 }
 \]
 
-Le York/CMC benchmark est une représentation ADM locale de ce changement de normal/frame.
+Le descriptor map est état-dépendant et doit satisfaire le morphisme HDA avec reaction terms. Le mismatch frozen de structure functions n'est donc pas seul un no-go.
 
-## 8. Linear folded source
+## 8. Pourquoi la branche momentum-dependent forte est fermée
 
-Sur le reduced physical tangent :
+Pour deux matières indépendantes et deux composite metric readouts, définir
 
 \[
-J_1=I-2P_{odd}.
+\Pi_{+-}=\{q_+,q_-\}_G.
 \]
 
-Avec `L=D\hat g_{+,0}` :
+La stress polarization à `(rho_\pm,j_\pm)` fixes force dans la classe separable/gravity-only-descriptor
+
+\[
+N\Pi_{+-}M-M\Pi_{+-}N=0.
+\]
+
+Avec
+
+\[
+q_\pm=q_0\pm Q+C_2[Q,P]+\cdots,
+\]
+
+cela impose l'ultralocalité du momentum derivative stress-visible. Mais si les deux readouts doivent chacun satisfaire la generic vacuum Einstein scalar constraint à 2PM,
+
+\[
+R^{(1)}[C_2]=P^2-R^{(2)}[Q,Q],
+\]
+
+une inverse-differential momentum-quadratic response est nécessaire.
+
+Donc cette classe est `REFUTED`.
+
+Un regular pure-gravity second-class/Dirac repair ne sauve pas la partie symétrique nonlocale du mixed bracket et est lui aussi `REFUTED` sous les hypothèses testées.
+
+## 9. Configuration-only hard-bulk readout
+
+La branche préférée impose autant que possible
+
+\[
+\boxed{D_Pq_+=D_Pq_-=0.}
+\]
+
+Alors
+
+\[
+\boxed{\{H_+,H_-\}_G=0}
+\]
+
+et les gravity-induced self matter brackets disparaissent également. Le mixed `T_+T_-` Poisson obstruction est absent.
+
+Cela ne signifie pas qu'un metric-only local map suffit : un map Diff-natural construit avec `q` seul et tangent physique `-I` est déjà `REFUTED`.
+
+Il faut donc
+
+\[
+\boxed{q_-=F_X[q_+]}
+\]
+
+avec structure relationnelle/embedding/nonlocale/bord `X` sans nouveau graviton.
+
+## 10. Inverse soldering comme représentation privilégiée
+
+Une écriture utile est
+
+\[
+\boxed{q_-=s^Tq_+^{-1}s.}
+\]
+
+Pour `s=s^T` positif et `A=q_+^{-1}s`, à `s` fixe sur une variation physique :
+
+\[
+\delta q_-=-A^T\delta q_+A.
+\]
+
+Le lift anti-cotangent exact est
+
+\[
+\boxed{\pi_-=A^{-1}\pi_+A^{-T}},
+\]
+
+avec
+
+\[
+R_s^2=I,\qquad R_s^*\Omega=-\Omega.
+\]
+
+Le DeWitt momentum numerator est invariant. Si
+
+\[
+J_s=\sqrt{\det q_-/\det q_+},
+\]
+
+alors
+
+\[
+\mathcal T_-=J_s^{-1}\mathcal T_+,
+\]
+
+et le lapse
+
+\[
+\boxed{N_-=J_sN_+}
+\]
+
+fait coïncider les kinetic Hamiltonian blocks exactement.
+
+Le défaut GR restant est purement configurationnel :
+
+\[
+\boxed{\mathcal V_s[q]=J_s^2R[q_-]-R[q_+].}
+\]
+
+Le source exact de la matière minus est transporté comme
+
+\[
+\boxed{T_{eff}=T_+-JAT_-A^T.}
+\]
+
+## 11. Ce que le soldering ne peut pas être
+
+Un fixed/state-independent positive `s` ne fournit pas le generic normal-natural deck : `REFUTED`.
+
+Un fixed homogeneous `s` ne reproduit pas la generic published Janus FLRW opposite-acceleration dynamics : `REFUTED`.
+
+Un `s` arbitrairement dynamique ne sélectionne rien : pour toute paire positive,
+
+\[
+\boxed{s=q_+\#q_-}
+\]
+
+est l'unique geometric-mean solution de `q_-=s q_+^{-1}s`.
+
+Donc `s` est surtout une **paramétrisation** utile. La vraie loi à construire est `F_X`.
+
+## 12. Kinematics du grading avec inverse soldering
+
+Le map
+
+\[
+F(q,s)=s^Tq^{-1}s
+\]
+
+est Diff-natural sous simultaneous pullback de `q` et `s`.
+
+Au common point :
+
+- physical horizontal variation avec `delta s=0` : `delta q_-=-delta q_+`;
+- parent Diff avec `s` co-transformé : `delta_\xi q_-=L_\xi q_-`.
+
+Cela réalise cinématiquement le required **physical-odd / gauge-even** split.
+
+Une donnée `s` externe non variée serait seulement spurion-covariant; elle n'est pas une solution Noether fondamentale.
+
+## 13. Benchmark submanifolds
+
+Si une famille parentale `g_+(lambda)` est invariante et qu'une involution des paramètres `iota` existe, on peut définir
+
+\[
+\boxed{g_-(lambda)=g_+(iota lambda)}.
+\]
+
+Cela ne crée aucune donnée de Cauchy minus indépendante.
+
+Schwarzschild `M->-M` et Kerr `(M,a)->(-M,-a)` sont les principaux benchmarks à faire émerger d'un **même** `F_X`, pas de prescriptions ad hoc séparées.
+
+La cosmologie doit être reconstruite dans cette architecture; la published two-equation FLRW dynamics n'est pas automatiquement conservée.
+
+## 14. Boundary/JSG
+
+Le grading asymptotique testé reste
+
+\[
+\boxed{P^\mu_-=-P^\mu_+,\qquad J^{\mu\nu}_-=+J^{\mu\nu}_+.}
+\]
+
+Le hard radiative block et le soft/Coulomb block n'ont pas un caractère symplectique uniforme. Ne pas chercher une unique antipodal sign rule sur toutes les variables BMS.
+
+## 15. Falsificateurs actuels
+
+Pour un candidat configuration-only relationnel `F_X`, calculer d'abord le normal-equivariance defect
 
 \[
 \boxed{
-\mathcal J_z^{(1)}
-=\frac12L^\dagger(\Pi_++J_1^\dagger\tau^*\Pi_-).
+\mathfrak E_{-,N}
+=D F_X[X_N]
+-\mathcal L_{\rho_-(\Phi_-N)}F_X(q)
+-\lambda_{-,N}\cdot F_X(q).
 }
 \]
 
-Sur un bloc odd :
-
-\[
-\boxed{\mathcal J_z^{(1)}\propto\Pi_+-\tau^*\Pi_-.}
-\]
-
-Cela produit le signe Janus sans wrong-sign matter kinetic term.
-
-## 9. Nonlinear reconstruction / DOF
-
-Le common 2PM contient scalar/longitudinal constraint response, forced TT pseudodifferential response et soft/charge completion. Aucun de ces morceaux n'est un second graviton s'il ne porte aucune donnée homogène indépendante.
-
-Le pattern hard perturbatif actuellement établi est compatible avec odd 1PM, even common 2PM, odd effective 3PM source. Il ne doit pas être promu à une symmetry stationnaire all-order du parent.
-
-## 10. JSG grading et orientation
-
-Le JSG donne
-
-\[
-P^\mu\;\text{odd},\qquad J^{\mu\nu}\;\text{even}.
-\]
-
-Pour le deck/PT asymptotique :
-
-\[
-\boxed{\tau_*P_\mu=-P_\mu,\qquad \tau_*J_{\mu\nu}=+J_{\mu\nu}.}
-\]
-
-Sur le reduced radiative phase space, le PT/deck lift est anti-symplectique et le fiber odd est symplectique. Avec l'orientation opposée de la feuille minus, le moment map orienté reproduit le grading JSG tout en gardant un Hamiltonien quadratique positif dans le futur propre de chaque feuille.
-
-Charge grading, local bulk grading, gauge grading et soft grading sont distincts.
-
-## 11. Bondi/BMS
-
-Le hard null-infinity fold conserve une norme de news positive et est anti-symplectique. Le Bondi mass aspect ne peut pas être odd coefficient par coefficient à tous les ordres à cause du flux `N^2`.
-
-Le soft BMS impose un split : hard shear odd, Goldstone/memory even. Le minimal extended BMS phase space n'admet donc pas une seule PT/JSG map globalement canonical ou anti-canonical. Le Poincare translation grading survit ; son extension uniforme à toutes les supertranslations est réfutée.
-
-## 12. Physical K-dependence : symplectic correction obligatoire
-
-Si les hatted physical readouts dépendent de `K`, alors
-
-\[
-\boxed{P^{ij}=\pi_G^{ij}+\mathcal A_+^{ij}+\mathcal A_-^{ij}.}
-\]
-
-En variables géométriques :
-
-\[
-\boxed{\Omega_{mix}=\delta\int(\mathcal A_++\mathcal A_-)\delta q.}
-\]
-
-En variables canoniques `P`, le gravitational scalar devient
-
-\[
-\boxed{H_G[N;q,P-\mathcal A]}
-\]
-
-et force au premier ordre
+Puis construire la reaction candidate `Khat_N` sans présupposer le deck intégré et tester la Maurer-Cartan/HDA curvature
 
 \[
 \boxed{
-H_{mix}^{(1)}[N]
-=-\left\langle\frac{\delta H_G[N]}{\delta P},\mathcal A_++\mathcal A_-\right\rangle.
+\widehat{\mathfrak F}_{N,M}
+=\delta_N\widehat K_M
+-\delta_M\widehat K_N
++\{\widehat K_N,\widehat K_M\}
+-\widehat K_\beta.
 }
 \]
 
-Ces cross terms ne constituent pas un second spin-2.
-
-## 13. Scalar constraint = moment-map problem
-
-La frontière classique est reformulée ainsi : construire une action Hamiltonienne de la **diagonal Diff** sur le phase space corrigé
+Un compact-support
 
 \[
-(\mathcal P,\Omega_{BJ}),
+\boxed{P_{phys}\widehat{\mathfrak F}_{N,M}\neq0}
 \]
 
-avec un moment map équivariant `mu_xi`.
+est un no-go décisif du candidat.
 
-Si
+## 16. Frontière actuelle
 
-\[
-\iota_{X_\xi}\Omega_{BJ}=d\mu_\xi,
-\]
+Construire ou réfuter un `F_X` qui possède simultanément :
 
-alors la fermeture suit :
+1. `D_PF_X=0` sur le hard physical bulk;
+2. physical tangent `-I` au common background;
+3. gauge/Diff equivariance;
+4. two-sector chain-rule source;
+5. normal-equivariance;
+6. zero physical Maurer-Cartan curvature;
+7. no new physical gravitational pair;
+8. compatibility avec Schwarzschild/Kerr benchmark submanifolds;
+9. une cosmologie re-dérivée et falsifiable.
 
-\[
-\{\mu_\xi,\mu_\eta\}
-=\mu_{[\xi,\eta]}+K_{\partial}.
-\]
+Une solution serait la première completion classical localement cohérente réellement survivante. Un no-go sur ces conditions resserrerait encore l'hypothèse minimale à modifier.
 
-Le test prioritaire est donc l'intégrabilité du normal generator :
+## 17. QFT
 
-\[
-\boxed{\alpha_N:=\iota_{X_N^{diag}}\Omega_{BJ}.}
-\]
-
-Une scalar constraint existe localement seulement si
-
-\[
-\boxed{\delta\alpha_N=0}
-\]
-
-modulo Gauss/Diff et termes de bord contrôlés.
-
-Le calcul doit inclure **à la fois** :
-
-1. descriptor/frame reaction via `Phi_sigma` ;
-2. symplectic/Legendre reaction via `Omega_mix` et `H_mix`.
-
-Un résidu compact-support physique non nul après ces corrections est le no-go classique décisif.
-
-## 14. Cartan/Holst target
-
-La paire cinétique parentale doit rester standard tetrad/connection (ou triad/Ashtekar-Barbero). Les deux coframe/metric readouts sont reconstruits du même état. Ne pas ajouter une seconde action Holst/EH.
-
-Ordre de calcul :
-
-1. exprimer `Theta_mix` en variables first-order ;
-2. calculer `Omega_mix=delta Theta_mix` ;
-3. construire le diagonal normal-deformation vector field avec pull-over ;
-4. tester `delta(i_X Omega)` ;
-5. seulement si fermé, intégrer le scalar generator et calculer son bracket.
-
-## 15. Causal nonlocality
-
-Une reconstruction retarded ordinary same-orientation insérée dans une single-history action produit un adjoint advanced. Une construction orientée two-boundary peut contourner ce blanket no-go au niveau solution/Green, mais elle n'est pas actuellement la route prioritaire pour le parent classique.
-
-Préférer d'abord nonlocalité spatiale/elliptique + boundary zero modes.
-
-## 16. Quantum boundary — pause
-
-Les quantifications minimales suivantes sont désormais réfutées sous leurs hypothèses :
-
-- common-time Fock avec backward-energy minus kets et vacuum stable ;
-- positive-energy species avec manual opposite spin-2 coupling ;
-- ordinary ket-bra/CTP quantization du readout odd ;
-- minimal positive state/channel process sur seulement `H_+,H_-` ;
-- hidden finite smooth Stinespring edge, flat-unitary et traced, comme réparation linéaire.
-
-Une complétion quantique demanderait une vraie structure de bord/process nonstandard ou une modification d'hypothèse. Ne pas poursuivre cette branche avant la fermeture classique.
-
-## 17. Frontière actuelle
-
-Construire ou réfuter un **first-order Cartan/Holst parent on quotient/cover** avec :
-
-1. une seule paire kinetic tetrad/connection ;
-2. deck `tau` sur la base ;
-3. deux coframe/metric physical readouts du même canonical state ;
-4. deux matières indépendantes co-transportées ;
-5. nontrivial fiber twist ;
-6. corrected symplectic form ;
-7. une seule scalar moment map ;
-8. closure du scalar-scalar bracket ;
-9. exactement 2 gravitational local DOF.
-
-C'est le test classique décisif.
+Pause jusqu'à fermeture ou no-go de la structure classique ci-dessus.
