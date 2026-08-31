@@ -529,3 +529,277 @@ Cette équation ne fixe que la projection scalaire de `c`; `c^{TT}` reste dans l
 \]
 
 alors que le mode DC requiert des données globales/charges/bord.
+
+## D-048 — Embedding-groupoid deck
+
+La relation globale correcte est une famille entre fibres d'embeddings,
+
+\[
+\boxed{R_{\tau i}R_i=I},
+\qquad
+\boxed{R_jU_{j\leftarrow i}=U_{\tau j\leftarrow\tau i}R_i}.
+\]
+
+Le représentant `t<->-t` n'est qu'un chart particulier de cette naturalité.
+
+## D-049 — Parametrized clock autonomization
+
+Pour une famille anti-symplectique `J_t`, sur `T*R x P` :
+
+\[
+\mathcal C=p_t+H_t(z),
+\]
+
+\[
+\boxed{\widetilde J(t,p_t,z)=(-t,p_t+H_t(z)-H_{-t}(J_tz),J_tz)}.
+\]
+
+Alors `C o J~=C`, `J~*Omega~=-Omega~`, `J~^2=I`; une paire clock + une contrainte first-class n'ajoute aucun DOF physique.
+
+## D-050 — Holst normal-equivariance defect
+
+Pour un coframe readout `E_sigma[E,K]` :
+
+\[
+\boxed{
+\mathfrak E_{\sigma,N}
+=D\mathcal E_\sigma[X_N]
+-\mathcal L_{\rho_{\sigma,z}(\Phi_\sigma N)}\mathcal E_\sigma
+-\lambda_{\sigma,N}\cdot\mathcal E_\sigma.
+}
+\]
+
+Une physical compact-support component non absorbable par Gauss/Diff est un no-go.
+
+## D-051 — Maurer-Cartan reaction identity
+
+Pour une deck family intégrée, le reaction Hamiltonian `K_u` satisfait
+
+\[
+\boxed{
+\delta_uK_v-\delta_vK_u+\{K_u,K_v\}=K_{[u,v]}+c_\partial.
+}
+\]
+
+Pour deux normals, `[N,M]` produit le tangential HDA shift `beta`.
+
+## D-052 — Raw curvature falsifier
+
+Pour un candidat non présupposé intégrable :
+
+\[
+\boxed{
+\widehat{\mathfrak F}_{N,M}
+=\delta_N\widehat K_M-\delta_M\widehat K_N
++\{\widehat K_N,\widehat K_M\}-\widehat K_\beta.
+}
+\]
+
+`P_phys Fhat != 0` en compact support est un no-go local décisif.
+
+## D-053 — Matter-stress York drift
+
+Pour un clock York gravity-only au fond flat time-symmetric avec deux KG :
+
+\[
+\boxed{
+\delta_NT_Y
+=N-\frac\kappa2\Delta^{-1}[N(S_+{}^i{}_i+S_-{}^i{}_i)]+\cdots.
+}
+\]
+
+Le clock gauge reçoit le stress spatial en somme même si la source physique odd est `T_+-T_-`.
+
+## D-054 — Stress-degeneracy clock no-go
+
+A `(rho,j)` fixes, des données KG font varier `S_ij` sur le full local symmetric tensor space. Pour gravity-only `T`,
+
+\[
+\{T,H_m[N]\}
+=\frac12\int N\sqrt q\,\frac{\delta T}{\delta\pi^{ij}}S^{ij}.
+\]
+
+Universal unit-clock force `delta T/delta pi=0`, incompatible avec `{T,H_G[N]}=N` au background `pi=0`.
+
+## D-055 — Induced readout Poisson kernel
+
+\[
+\boxed{\Pi_{\sigma\tau}:=\{q_\sigma,q_\tau\}_G.}
+\]
+
+Pour minimal matter,
+
+\[
+\boxed{
+\mathcal A_{+-}[N,M]
+=\langle\mathcal E_+,(N\Pi_{+-}M-M\Pi_{+-}N)\mathcal E_-\rangle.
+}
+\]
+
+Stress polarization à `(rho,j)` fixes isole ce terme de toute gravity-only descriptor reaction.
+
+## D-056 — Common `C_2` mixed/self brackets
+
+Pour
+
+\[
+q_\pm=q_0\pm Q+C_2[Q,P]+\cdots,
+\qquad A=D_PC_2,
+\]
+
+\[
+\boxed{\Pi_{+-}=A+A^T},
+\]
+
+alors que les self brackets voient `A-A^T` à signe près selon la feuille. HDA separable force les parties stress-visible nonlocales à disparaître.
+
+## D-057 — Principal-symbol 2PM contradiction
+
+La vacuum scalar relation
+
+\[
+R^{(1)}[C_2]=P^2-R^{(2)}[Q,Q]
+\]
+
+donne après variation en `P`
+
+\[
+\boxed{R^{(1)}[D_PC_2\,\delta P]=2P:\delta P.}
+\]
+
+Un `D_PC_2` order-zero ne peut transformer sous l'opérateur second-order `R^(1)` en une multiplication order-zero pour tout high-frequency `delta P`; le principal symbol force `D_PC_2=0`, contradiction pour `P!=0`.
+
+## D-058 — Regular auxiliary Dirac invariant
+
+Pour une reduced Poisson tensor régulière
+
+\[
+\Pi_D=\Pi_0+\Pi_1+\cdots,
+\]
+
+la first correction `Pi_1` entre deux linear configuration readouts contribue antisymétriquement. Donc
+
+\[
+\boxed{\operatorname{Sym}\Pi_{+-}^{(1)}=EA^*+AE^*}
+\]
+
+est invariant sous le regular pure-gravity auxiliary Dirac repair à cet ordre. La symétrie du quadratic momentum kernel empêche une nonlocalité purement skew.
+
+## D-059 — One-parent configuration-only escape
+
+Si la deuxième generic vacuum Einstein readout equation est abandonnée et
+
+\[
+\boxed{D_Pq_+=D_Pq_-=0},
+\]
+
+alors
+
+\[
+\boxed{\{H_+[N],H_-[M]\}_G=0}
+\]
+
+et les gravity-induced self matter brackets vanish. Le mixed stress obstruction disparaît dans le hard bulk.
+
+## D-060 — Benchmark-submanifold lemma
+
+Pour une parent solution family `g_+(lambda)` et une involution `iota` des paramètres :
+
+\[
+\boxed{g_-(lambda)=g_+(iota lambda)}.
+\]
+
+Aucune donnée de Cauchy minus indépendante n'est ajoutée. Si les deux membres de la famille sont vacuum GR, les deux readouts sont Einstein vacuum sur cette sous-variété sans que deux equations fondamentales soient imposées.
+
+## D-061 — Inverse-soldering anti-cotangent lift
+
+Pour positive symmetric `s` :
+
+\[
+q_-=s q_+^{-1}s,\qquad A=q_+^{-1}s,
+\]
+
+\[
+\boxed{\pi_-=A^{-1}\pi_+A^{-T}}.
+\]
+
+Alors
+
+\[
+\boxed{R_s^2=I,\qquad R_s^*\Omega=-\Omega}.
+\]
+
+## D-062 — DeWitt kinetic matching
+
+\[
+\boxed{
+\pi_-^{ij}\pi^-_{ij}-\frac12\pi_-^2
+=
+\pi_+^{ij}\pi^+_{ij}-\frac12\pi_+^2.
+}
+\]
+
+Avec
+
+\[
+J_s=\sqrt{\det q_-/\det q_+},
+\]
+
+\[
+\boxed{\mathcal T_-=J_s^{-1}\mathcal T_+},
+\qquad
+\boxed{N_-=J_sN_+}.
+\]
+
+Le défaut GR restant est
+
+\[
+\boxed{\mathcal V_s[q]=J_s^2R[q_-]-R[q_+]}.
+\]
+
+## D-063 — Exact inverse-soldering matter source
+
+Pour spacetime inverse soldering à `s` fixe sur la physical variation :
+
+\[
+\boxed{T_{eff}=T_+-JAT_-A^T}.
+\]
+
+Au common background `A=I,J=1` :
+
+\[
+\boxed{T_{eff}^{(1)}=T_+-T_-}.
+\]
+
+## D-064 — Pure-gauge soldering transport no-go
+
+Après exact kinetic matching le Hamiltonian defect est configuration-only, donc le required deck reaction a `X_Kq=0`. Or varying positive symmetric `s` donne
+
+\[
+Y^q=\dot s q^{-1}s+s q^{-1}\dot s.
+\]
+
+Avec `M=q^{-1/2}s q^{-1/2}>0`, `D=q^{-1/2}\dot s q^{-1/2}` :
+
+\[
+Y^q=0\iff DM+MD=0\iff D=0.
+\]
+
+Donc `dot s=0`, puis naturality exigerait `V_s=0`, fausse génériquement (déjà conformal benchmark).
+
+## D-065 — Dynamic soldering tautology
+
+Pour toute paire positive `(q,qbar)`, l'unique positive symmetric solution de
+
+\[
+qbar=s q^{-1}s
+\]
+
+est
+
+\[
+\boxed{s=q\#qbar
+=q^{1/2}(q^{-1/2}qbar q^{-1/2})^{1/2}q^{1/2}}.
+\]
+
+Donc l'existence d'un `s` dynamique ne sélectionne aucun second readout. Le vrai objet à construire est `q_-=F_X[q_+]`.
