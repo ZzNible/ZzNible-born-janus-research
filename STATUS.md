@@ -1,98 +1,220 @@
 # STATUS — Born–Janus
 
-**Date canonique : 2026-08-29**
+**Date canonique : 2026-08-31**
 
 ## État en une phrase
 
-La piste classique préférée reste **ONE gravitational phase space + TWO physical metric readouts + ONE parent Diff/Lorentz**, sans second graviton. L'exacte bivariation Janus 2015 est fermée comme loi all-order sous les hypothèses testées; la reconstruction corrigée `g_±=gbar±h+B_2+...` passe les tests 2PM gravitationnels hard disponibles. Le verrou P0 n'est plus `Omega_mix` en soi : par Moser/Darboux, la déformation symplectique se canonicalise localement. Le vrai test est désormais la compatibilité entre le **readout géométrique Janus complet** et l'action de Diff/HDA transportée par cette canonicalisation.
+La piste classique reste **ONE gravitational phase space + TWO physical metric readouts + ONE parent Diff/Lorentz**, mais plusieurs classes plus fortes sont maintenant fermées. En particulier, la combinaison `deux matières indépendantes + readouts momentum-dependent + deuxième contrainte Einstein vacuum générique` produit un no-go HDA à 2PM, même après un regular pure-gravity Dirac repair. La branche survivante minimale est désormais :
 
-## Résultats consolidés
+\[
+\boxed{
+\text{ONE parent Holst/GR}
++\text{TWO configuration-only physical readouts}
++\text{relational/embedding structure}
+}
+\]
+
+avec le readout minus **composite** et non soumis à une deuxième équation Einstein fondamentale générique.
+
+## Résultats consolidés récents
 
 ### 1. Exacte Eq.(14) Janus 2015
 
-`SOURCE_JANUS`: `δg_+^{-1}+δg_-^{-1}=0`.
+`SOURCE_JANUS`: la règle variationnelle contravariante est donnée comme `delta g_+^{-1}+delta g_-^{-1}=0`.
 
-`PROVED_HERE`: elle s'intègre en `g_+^{-1}+g_-^{-1}=Q0`. Pour `Q0` fixe non nul, la feuille n'est pas background-free Diff-invariante.
+`PROVED_HERE`: elle s'intègre en `g_+^{-1}+g_-^{-1}=Q0`; pour `Q0` fixe non nul, la feuille n'est pas background-free Diff-invariante.
 
-`REFUTED`: `exact Eq.(14) + deux contraintes Einstein de vide` comme complétion générique; le benchmark TT 2PM donne un résidu non nul.
+`REFUTED`: `exact Eq.(14) + deux contraintes Einstein vacuum génériques` échoue déjà sur un benchmark TT à 2PM.
 
-### 2. Reconstruction one-phase-space corrigée
+### 2. One-parent source sign
 
-Sur le hard/nonzero-mode perturbatif :
+Pour
 
 \[
-\boxed{g_\pm=\bar g\pm h+B_2[z,z]+O(\epsilon^3)}
+S=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-],
+\]
+
+la variation parentale est
+
+\[
+(Dg_+)^\dagger\Pi_++(Dg_-)^\dagger\Pi_-.
+\]
+
+Sur le tangent physique odd, `Dg_-=-Dg_+` donne
+
+\[
+\boxed{T_+-T_-}
+\]
+
+avec les deux actions matière de même signe. `PROVED_HERE`.
+
+### 3. Matter-stress clock no-go
+
+`PROVED_HERE`: un clock intrinsèque gravity-only de type York/CMC reçoit une dérive dépendant du stress spatial des deux matières. Des états KG avec mêmes `(rho,j)` peuvent avoir des stresses spatiaux différents couvrant localement tout `Sym^2`.
+
+Sous les hypothèses documentées :
+
+\[
+\boxed{
+\text{no universal gravity-only intrinsic unit normal clock}
+}
+\]
+
+pour arbitraire matière KG indépendante. La bonne échappatoire propre est le **pure-gauge parametrized embedding clock**, qui ajoute une paire + une contrainte first-class mais aucun DOF physique.
+
+### 4. Mixed two-matter Poisson obstruction
+
+Pour des readouts dépendant du momentum, définir
+
+\[
+\Pi_{+-}:=\{q_+,q_-\}_G.
+\]
+
+La stress-polarization à `(rho_\pm,j_\pm)` fixes donne comme condition nécessaire HDA
+
+\[
+\boxed{N\Pi_{+-}M-M\Pi_{+-}N=0}
+\]
+
+sur le full physical stress space. Donc la partie nonlocale stress-visible de `Pi_+-` doit disparaître.
+
+Pour
+
+\[
+q_\pm=q_0\pm Q+C_2[Q,P]+\cdots,
+\]
+
+la partie mixed voit `Sym(D_PC_2)`, les self-brackets voient `Alt(D_PC_2)`.
+
+### 5. 2PM separable two-matter no-go
+
+La contrainte vacuum 2PM précédemment obtenue
+
+\[
+R^{(1)}[C_2]=P^2-R^{(2)}[Q,Q]
+\]
+
+force une réponse momentum-quadratique inverse-différentielle. Mais HDA avec deux matières indépendantes force `D_PC_2` order-zero/ultralocal dans la classe séparable gravity-only-descriptor.
+
+Donc :
+
+\[
+\boxed{
+\text{one standard gravity pair}
++\text{two separable matters}
++\text{gravity-only pull-over}
++\text{both generic vacuum Einstein readout constraints}
+}
+\]
+
+est `REFUTED` sous les hypothèses du théorème.
+
+### 6. Regular pure-gravity Dirac rescue
+
+Un auxiliary second-class pure-gravity peut modifier la symplectic form réduite sans ajouter de DOF. Mais dans un regular perturbative reduction avec le standard local GR/Holst linear limit, sa première correction du Poisson tensor est antisymétrique et ne peut annuler la partie symétrique nonlocale du mixed readout bracket.
+
+Le kernel quadratique momentum ne peut pas non plus cacher sa nonlocalité dans un skew operator.
+
+Donc le **regular pure-gravity auxiliary Dirac repair** de la classe ci-dessus est lui aussi `REFUTED`.
+
+### 7. Changement minimal d'hypothèse
+
+Nouvelle branche `CONJECTURE` : garder une seule équation Einstein/Holst parentale et deux readouts physiques, mais ne plus imposer `G[g_-]=0` comme deuxième équation fondamentale générique.
+
+Les exacts Schwarzschild `M -> -M` et Kerr `(M,a)->(-M,-a)` peuvent alors survivre comme **benchmark solution submanifolds** sans seconde donnée de Cauchy.
+
+Le FLRW publié doit être **re-dérivé** dans cette nouvelle classe, pas importé automatiquement.
+
+### 8. Configuration-only readouts
+
+Si
+
+\[
+D_Pq_+=D_Pq_-=0,
+\]
+
+alors les gravity-induced mixed/self matter Poisson brackets disparaissent identiquement. `PROVED_HERE`.
+
+Cela évite le no-go `T_+T_-` qui frappait les common readouts momentum-dependent.
+
+Mais un local metric-only natural map avec physical tangent `-I` reste `REFUTED`; il faut donc structure relationnelle/embedding/nonlocale/bord.
+
+### 9. Inverse soldering exact
+
+Pour
+
+\[
+q_-=s^Tq_+^{-1}s,
+\qquad A=q_+^{-1}s,
+\]
+
+à `s` fixe sur la variation physique :
+
+\[
+\delta q_-=-A^T\delta q_+A.
+\]
+
+La lift anti-cotangent exacte est
+
+\[
+\boxed{\pi_-=A^{-1}\pi_+A^{-T}},
 \]
 
 avec
 
 \[
-\boxed{B_2=B_{constraint}+B_{TT}+B_{gauge/soft}.}
+R_s^2=I,\qquad R_s^*\Omega=-\Omega.
 \]
 
-`PROVED_HERE` sous les hypothèses d'inversibilité/bord déjà documentées :
-
-- la projection scalaire est fixée par la contrainte ADM;
-- le common TT forcé est pseudodifférentiel et ne porte pas de nouvelle paire homogène;
-- le gauge/frame block est reconstruit par le lift relationnel/York;
-- le 3-wave hard réel n'introduit pas d'obstruction résonante 2PM.
-
-Le zero-mode/charges/bord reste ouvert.
-
-### 3. Signe Janus matière — correction importante
-
-Avec
+Le numérateur cinétique DeWitt est invariant exactement. Avec
 
 \[
-Dg_-=-Dg_+
+J_s=\sqrt{\det q_-/\det q_+},
 \]
 
-sur le tangent physique odd, les deux actions matière bulk doivent entrer avec le **même signe effectif** dans le parent. Alors la chain rule donne
+la kinetic density scale comme `J_s^{-1}` et le pull-over
 
 \[
-\boxed{T_+-T_-}.
+\boxed{N_-=J_sN_+}
 \]
 
-Ajouter aussi un signe `H_- -> -H_-` fait annuler les deux moins et donne `T_++T_-`.
+fait coïncider exactement les kinetic Hamiltonian blocks.
 
-Donc l'antichronie/JSG ne doit pas être codée comme un second signe bulk dans la scalar constraint. Elle reste portée par deck/orientation/charges/readout.
-
-`PROVED_HERE` pour le bookkeeping de signe; l'interprétation globale JSG reste une question de complétion.
-
-### 4. HDA / pull-over
-
-Le geometric pull-over
+Le défaut GR restant est purement configurational :
 
 \[
-\Phi_{-,z}=\rho_{-,z}^{-1}\circ\tau_*\circ\rho_{+,z}
+\boxed{\mathcal V_s[q]=J_s^2R[q_-]-R[q_+].}
 \]
 
-est le bon transport d'une même déformation spacetime vers les deux readouts. `PROVED_HERE`: il satisfait le morphisme HDA avec les termes de réaction état-dépendants. Le benchmark York/TT vérifie explicitement l'annulation du premier mismatch non trivial.
-
-Ainsi le mismatch de structure functions pour `q_+ != q_-` n'est pas, à lui seul, un no-go.
-
-### 5. Symplectic / Legendre
-
-Si un readout dépend de `K`, alors
+Le source chain-rule exact vaut
 
 \[
-P=\pi_G+\mathcal A_++\mathcal A_-,
+\boxed{T_{eff}=T_+-JAT_-A^T},
 \]
 
-et `Omega_mix` apparaît.
+et redonne `T_+-T_-` au common background.
 
-`KNOWN_THEOREM`: une petite déformation symplectique exacte et non dégénérée est localement Moser/Darboux-canonicalisable.
+### 10. Fixed/pure-gauge soldering fermé
 
-`PROVED_HERE`: la même transformation transporte les contraintes first-class. Le terme
+`REFUTED`: un positive symmetric `s` pure-gauge/state-independent transporté indépendamment du physical momentum ne peut être un generic normal-natural GR deck. Après kinetic matching, le Hamiltonian reaction est vertical; cela force `dot s=0`, puis exigerait
 
 \[
-H_{mix}^{(1)}
-=-\left\langle\frac{\delta H_G}{\delta P},\mathcal A_++\mathcal A_-\right\rangle
+J_s^2R[sq^{-1}s]=R[q],
 \]
 
-est précisément la réaction Legendre/Moser du générateur normal; ce n'est pas une rustine indépendante.
+ce qui échoue déjà pour un benchmark conformal.
 
-## Architecture survivante
+`REFUTED`: fixed homogeneous soldering ne reproduit pas la generic published Janus FLRW opposite-acceleration pair.
+
+`PROVED_HERE`: si `s` est laissé totalement libre, inverse soldering devient tautologique car
+
+\[
+\boxed{s=q_+\#q_-}
+\]
+
+est l'unique positive symmetric solution. Donc **dynamic soldering existence n'est pas une sélection dynamique**.
+
+## Architecture survivante actuelle
 
 \[
 \boxed{
@@ -100,55 +222,58 @@ S_{BJ}=S_G[z]+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-]
 }
 \]
 
-avec un seul état gravitationnel `z`, deux matières indépendantes, deux readouts physiques, et une seule Diff/Lorentz parentale.
+avec :
 
-Le chain-rule exact common/relative reste
+- une seule paire gravitationnelle physique;
+- deux matières indépendantes;
+- une seule Diff/Lorentz parentale;
+- pure-gauge parametrized embedding clocks autorisés sans DOF physique;
+- physical readouts de préférence configuration-only dans le hard bulk;
+- `q_-=F_X[q_+]` avec `F_X` relationnel/embedding/nonlocal, pas metric-only local;
+- physical tangent odd, gauge tangent even;
+- pas de seconde generic vacuum Einstein equation pour `g_-` dans la branche actuelle.
 
-\[
-\mathcal J_z
-=\frac12(DC)^\dagger(\Pi_++\Pi_-)
-+\frac12(DR)^\dagger(\Pi_+-\Pi_-).
-\]
+## Verrou P0 actuel
 
-Sur le tangent physique odd, le relative Jacobian donne la différence de sources; sur les directions de jauge, les deux readouts portent la même Diff parentale.
-
-## Nouveau verrou P0
-
-Après canonicalisation Moser, noter `X_u^M` l'action HDA transportée et `X_u^{geom}` l'action imposée par les deux readouts physiques. Définir
-
-\[
-\boxed{\Delta X_u=X_u^{geom}-X_u^M.}
-\]
-
-Le falsificateur local est
+Construire ou réfuter un vrai
 
 \[
-\boxed{\mathfrak O_u=\mathcal L_{\Delta X_u}\Omega_{BJ}.}
+\boxed{q_-=F_X[q_+]}
 \]
 
-- si une composante physique compact-support non nulle subsiste : **no-go du readout candidat**;
-- si `mathfrak O_u=0` modulo Gauss/Diff/bord : le scalar moment map existe localement et l'on passe au résidu de déformation cohérente 2PM
+configuration-only et Diff/embedding-equivariant, avec
 
 \[
-\boxed{
-\mathcal R_2[N,M]
-=\{H_1[N],H_1[M]\}
-+\{H_0[N],H_2[M]\}
--\{H_0[M],H_2[N]\}
--\text{Diff/Gauss pull-over}.
-}
+P_{phys}DF_XP_{phys}=-I,
 \]
 
-Le but immédiat est donc de **construire ou réfuter le readout nonlinear time-local Diff/Lorentz-equivariant** qui réalise le grading Janus, plutôt que d'inventer une seconde scalar constraint.
+et tester les deux falsificateurs géométriques :
+
+\[
+\boxed{\mathfrak E_{-,N}[F_X]=0}
+\]
+
+et
+
+\[
+\boxed{P_{phys}\widehat{\mathfrak F}_{N,M}[F_X]=0}
+\]
+
+pour tous lapses compact-support.
+
+Un résidu physique non nul ferme cette branche. Une solution donnerait la première construction locale nonlinear réellement viable atteinte par le projet.
 
 ## QFT
 
-Toujours en pause. Les no-go quantiques standards déjà enregistrés ne doivent pas être réouverts avant fermeture ou no-go du parent classique.
+Toujours en pause jusqu'à fermeture/no-go du parent classique.
 
 ## Dernières notes détaillées
 
-- `research/derivations/2026-08-29_exact_bivariation_integrability_and_tt_constraint.md`
-- `research/derivations/2026-08-29_opposite_normal_orientation_matter_hda.md` — contient une interprétation de signe ensuite corrigée
-- `research/derivations/2026-08-29_sign_lock_and_symplectic_legendre_test.md`
-- `research/derivations/2026-08-29_moser_transport_and_2pm_closure_reduction.md`
-- `docs/claim_deltas/2026-08-29_scalar_moser_delta.md`
+- `research/derivations/2026-08-30_matter_stress_clock_no_go.md`
+- `research/derivations/2026-08-30_two_matter_mixed_poisson_obstruction.md`
+- `research/derivations/2026-08-30_separable_two_matter_2pm_no_go.md`
+- `research/derivations/2026-08-30_regular_auxiliary_dirac_no_go.md`
+- `research/derivations/2026-08-31_one_parent_composite_benchmark_survival.md`
+- `research/derivations/2026-08-31_inverse_soldering_anticotangent_dewitt_lapse.md`
+- `research/derivations/2026-08-31_inverse_soldering_pure_gauge_transport_no_go.md`
+- `docs/claim_deltas/2026-08-31_matter_dirac_one_parent_soldering_delta.md`
