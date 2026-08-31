@@ -137,3 +137,42 @@
 
 ## NG-046 — Exacte Eq.(14) + deux contraintes Einstein de vide à 2PM
 **Statut : REFUTED** — Sur le benchmark TT time-symmetric `h_xx=H(z), h_yy=-H(z)`, Eq.(14) impose `C^(2)=h^2`, mais les deux contraintes scalaires exigeraient `R^(1)[h^2]+R^(2)[h,h]=0`; le résidu `-2HH''-(5/2)(H')^2` est génériquement non nul.
+
+## NG-047 — CMC/York midpoint universel fondamental
+**Statut : REFUTED** — Des spacetimes GR globalement hyperboliques n'admettent pas de Cauchy CMC; CMC/York ne peut donc être le midpoint fondamental universel. Il reste un chart réduit local lorsqu'il existe.
+
+## NG-048 — Affine soft offset comme modulus physique inequivalent
+**Statut : REFUTED** — Pour `R_b(C)=AC+b`, `A^2=I`, l'offset admissible `b` est supprimé par translation d'origine `c=-b/2`; il ne définit pas un nouveau modulus de théorie.
+
+## NG-049 — Une map intrinsèque anti-symplectique uniforme sur hard + Coulomb
+**Statut : REFUTED** — Le hard radiatif et le bloc Coulomb/charge n'admettent pas le même caractère symplectique intrinsèque tout en reproduisant les charges Janus déjà portées par les métriques physiques.
+
+## NG-050 — Blanket orientation minus ajouté aux charges intrinsèques negative-M/+J
+**Statut : REFUTED** — Ajouter un second signe uniforme d'orientation à des charges métriques qui portent déjà `(M,J)->(-M,+J)` double-compte le grading; l'orientation doit être appliquée au générateur/description propre de feuille, pas comme signe universel sur toutes les charges intrinsèques.
+
+## NG-051 — Raw Bondi `N_A` universellement even sur full hard+soft
+**Statut : REFUTED** — Son évolution contient des bilinéaires soft-hard de parité incompatible; seules des charges améliorées/combinaisons adaptées passent les benchmarks testés.
+
+## NG-052 — Embedding/time-dependence interdit toute réalisation autonome first-class
+**Statut : REFUTED** — Le théorème de parametrized-clock autonomise exactement toute famille anti-symplectique one-parameter régulière sur `T*R x P` sans DOF physique supplémentaire.
+
+## NG-053 — `K`-dependent readout crée nécessairement une nouvelle paire gravitationnelle
+**Statut : REFUTED** — En Holst/Ashtekar-Barbero, un readout algébrique en `(E,K)` sans dérivée normale de connexion utilise la paire existante; `K`-dependence seule n'ajoute pas de pair.
+
+## NG-054 — Universal gravity-only intrinsic unit normal clock avec matière KG arbitraire
+**Statut : REFUTED** — Sous les hypothèses ADM/KG documentées, des états de mêmes `(rho,j)` mais stresses spatiaux différents rendent le clock drift matter-dependent; stress polarization force `δT/δpi=0`, incompatible avec `{T,H[N]}=N` au fond time-symmetric.
+
+## NG-055 — Bare additive two-matter scalar avec common readout momentum-nonlocal
+**Statut : REFUTED** — Dans la classe séparable à descriptor gravity-only, le mixed stress bracket force la partie stress-visible de `{q_+,q_-}` à être ultralocale, incompatible avec le common `P^2` inverse-différentiel requis par la contrainte vacuum 2PM.
+
+## NG-056 — Regular pure-gravity auxiliary Dirac repair du no-go NG-055
+**Statut : REFUTED** — Une réduction second-class pure-gravity régulière peut modifier le Poisson tensor mais sa correction de premier ordre ne supprime pas la partie symétrique nonlocale du mixed readout bracket; la symétrie du kernel quadratique empêche de cacher la réponse `P^2` dans un opérateur skew.
+
+## NG-057 — Fixed homogeneous inverse-soldering reproduit le FLRW Janus publié
+**Statut : REFUTED** — `q_+=a^2γ`, `s=ell^2γ` impose `a_-=ell^2/a`; la dérivée seconde contient un terme supplémentaire `2(a')^2` et ne satisfait pas génériquement l'opposite-acceleration ODE avec coefficient constant.
+
+## NG-058 — Pure-gauge/state-independent positive inverse-soldering comme generic normal-natural GR deck
+**Statut : REFUTED** — Après exact kinetic matching `N_-=J_sN_+`, le Hamiltonian defect est purely configurational et exige une deck velocity sans configuration motion; positivité de `s` force alors `dot s=0`, puis la naturalité imposerait `J_s^2R[sq^-1s]=R[q]`, fausse déjà sur un benchmark conformal.
+
+## NG-059 — Existence d'un dynamic soldering libre comme sélection de la completion
+**Statut : REFUTED** — Pour toute paire positive `(q_+,q_-)`, l'unique positive symmetric `s=q_+#q_-` satisfait `q_-=s q_+^-1 s`; sans loi indépendante pour `s`, inverse soldering ne sélectionne aucune dynamique.
