@@ -133,7 +133,7 @@
 **Statut : REFUTED** — Les process matrices à ordre causal indéfini fournissent une classe positive normalisée plus générale. Elles exigent toutefois une structure input/output de bord élargie et ne constituent pas encore une solution Born-Janus.
 
 ## NG-045 — Exacte bivariation 2015 comme feuille Diff-invariante background-free
-**Statut : REFUTED** — `δg_+^{-1}+δg_-^{-1}=0` s'intègre en `g_+^{-1}+g_-^{-1}=Q_0`. Pour `Q_0` fixe non nul, cette feuille n'est pas préservée par la Diff diagonale complète. Faire transformer `Q_0` le rend spurion/background; le rendre `Q_0[z]` abandonne la bivariation exacte sur toutes directions.
+**Statut : REFUTED** — `δg_+^{-1}+δg_-^{-1}=Q_0`. Pour `Q_0` fixe non nul, cette feuille n'est pas préservée par la Diff diagonale complète. Faire transformer `Q_0` le rend spurion/background; le rendre `Q_0[z]` abandonne la bivariation exacte sur toutes directions.
 
 ## NG-046 — Exacte Eq.(14) + deux contraintes Einstein de vide à 2PM
 **Statut : REFUTED** — Sur le benchmark TT time-symmetric `h_xx=H(z), h_yy=-H(z)`, Eq.(14) impose `C^(2)=h^2`, mais les deux contraintes scalaires exigeraient `R^(1)[h^2]+R^(2)[h,h]=0`; le résidu `-2HH''-(5/2)(H')^2` est génériquement non nul.
@@ -176,3 +176,6 @@
 
 ## NG-059 — Existence d'un dynamic soldering libre comme sélection de la completion
 **Statut : REFUTED** — Pour toute paire positive `(q_+,q_-)`, l'unique positive symmetric `s=q_+#q_-` satisfait `q_-=s q_+^-1 s`; sans loi indépendante pour `s`, inverse soldering ne sélectionne aucune dynamique.
+
+## NG-060 — Connexion horizontale pure-métrique Euclidienne scale-free comme rescue configuration-only
+**Statut : REFUTED** — Autour du fond plat, toute connexion linéaire translation-invariante, rotation-covariante, scale-free, parity-even et right-inverse des Diff appartient à la famille `omega^(t)`. Deux certificats Fourier quadratiques indépendants imposent des polynômes en `t` premiers entre eux; aucun `t` ne satisfait la normal-equivariance, même avec Hessien nonlinear arbitraire, lapse reaction régulière et shift arbitraire.
