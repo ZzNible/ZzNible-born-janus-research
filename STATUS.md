@@ -4,7 +4,7 @@
 
 ## État en une phrase
 
-La piste classique survivante la plus robuste est désormais **ONE gravitational phase space + TWO physical metric readouts + ONE parent Diff/Lorentz**, avec le readout minus comme **history/two-boundary Moller reconstruction** plutôt qu'un second champ Einstein indépendant. Les classes instantaneous/same-slice testées ont accumulé plusieurs no-go précis. La branche Moller passe maintenant : signe linéaire `T_+-T_-`, premier kernel mixte KG, sélection off-shell modulo Diff par residual intertwining + boundary data, comptage sans doublement des DOF hard, et premier test de Hessien gravitationnel sur paire matière neutre. Le verrou P0 est devenu un problème **global/spectral et hard-soft**, pas un simple problème de signe ou de nombre de champs.
+La piste classique survivante la plus robuste est **ONE gravitational phase space + TWO physical metric readouts + ONE parent Diff/Lorentz**, avec le readout minus comme **history/two-boundary Møller reconstruction** plutôt qu'un second champ Einstein indépendant. Les classes instantaneous/same-slice testées ont accumulé plusieurs no-go précis. La branche Møller passe désormais le signe linéaire `T_+-T_-`, le comptage hard sans second graviton, un premier benchmark tensoriel neutre, le Schur complement KG complet, et un premier observable Bogoliubov hard symplectiquement normalisé. Le nouveau verrou P0 est global : **hard-soft/Coulomb/BMS gluing + nonlinear two-boundary uniqueness + finite-amplitude/strong-field spectrum**.
 
 ## Architecture survivante
 
@@ -37,9 +37,9 @@ Cette construction est une **completion candidate dérivée ici**, pas `SOURCE_J
 
 Le point commun est que les corrections nonlocales/positive-order requises par GR réapparaissent dans le mixed two-matter bracket ou dans le défaut de normal integrability.
 
-### 2. Cross-Moller deck exact sur scattering space
+### 2. Cross-Møller deck exact sur scattering space
 
-Avec Moller maps symplectiques `W_in/W_out`,
+Avec Møller maps symplectiques `W_in/W_out`,
 
 \[
 \boxed{
@@ -71,15 +71,9 @@ Au common vacuum, avec `D Jhat|_0=-I` sur le physical odd block,
 
 `PROVED_HERE` : le signe Janus vient du Jacobien du readout, pas d'un wrong-sign matter action ni d'un second kinetic graviton.
 
-### 4. Off-shell Moller selection
+### 4. Off-shell Møller selection
 
-Le Moller defining property est
-
-\[
-\bar E(W_Ra)=Da,\qquad \bar E(W_Aa)=Da.
-\]
-
-Il implique exactement
+Le defining residual intertwining est
 
 \[
 \boxed{
@@ -93,44 +87,23 @@ Sur le physical odd hard block,
 \boxed{\bar E(\bar Jq)=-\bar E(q).}
 \]
 
-`PROVED_HERE`.
+`REFUTED` : Diff-equivariance seule sélectionne un unique off-shell extension.
 
-`REFUTED` : Diff-equivariance seule sélectionne un unique off-shell extension. Des additions `A E_G` peuvent rester covariantes.
+`PROVED_HERE` sous local Møller uniqueness : **residual intertwining + same cross-boundary data** sélectionnent l'off-shell deck unique modulo Diff.
 
-`PROVED_HERE` sous local Moller uniqueness : **residual intertwining + same cross-boundary data** sélectionnent l'off-shell deck unique modulo Diff. L'équivariant quotient map suit alors de naturality + uniqueness.
-
-### 5. Premier kernel mixte two-KG
+### 5. Premier kernel mixte two-KG et coût causal
 
 Avec
 
 \[
-E_G[h]=Dh+\frac12B(h,h)+\cdots,
-\qquad
 G_S=\frac12(G_R+G_A),
 \]
 
-le Moller deck commence par
+le Møller deck commence par
 
 \[
 \boxed{\widehat J(h)=-h-G_SB(h,h)+O(h^3).}
 \]
-
-Pour sources gelées,
-
-\[
-\boxed{h_2^{+-}=-G_SB(G_Sj_+,G_Sj_-).}
-\]
-
-Pour KG minimal,
-
-\[
-\boxed{
-Dh_{2,KG}^{+-}
-=-B(A,C)-U_+C+U_-A,
-}
-\]
-
-avec `A=G_Sj_+`, `C=G_Sj_-`.
 
 Le cross kernel effectif quadratique est
 
@@ -138,33 +111,11 @@ Le cross kernel effectif quadratique est
 \boxed{S_{eff,+-}^{(2)}=\langle j_+,G_Sj_-\rangle.}
 \]
 
-`PROVED_HERE` : il est réciproque/variational et provient du graviton parent, sans primitive direct `phi_+ phi_-` action.
+`PROVED_HERE` : il est réciproque/variationnel et provient du graviton parent, sans primitive direct `phi_+phi_-`.
 
-### 6. Coût causal : intrinsèquement two-boundary
+Pour une ordinary real single-history quadratic action, un `G_R` variationnel se symétrise en `G_S`. Donc le raw Møller action est naturellement **time-symmetric/two-boundary**, pas une ordinary purely-retarded one-slice dynamics.
 
-Pour une ordinary real single-history quadratic action,
-
-\[
-I[J]=\frac12\langle J,KJ\rangle,
-\]
-
-la variation ne voit que
-
-\[
-\frac12(K+K^\dagger).
-\]
-
-Donc un `K=G_R` donne
-
-\[
-\boxed{G_S=\frac12(G_R+G_A),}
-\]
-
-pas une réponse purement retarded.
-
-`PROVED_HERE` : le raw Moller action est naturellement time-symmetric/two-boundary. Un ordinary retarded one-slice Cauchy formulation exigerait une structure supplémentaire.
-
-### 7. Data count : pas de second graviton caché par les deux frontières
+### 6. Data count : pas de second graviton caché par les deux frontières
 
 Le boundary space doublé porte
 
@@ -178,93 +129,196 @@ Le scattering graph
 \Lambda_S=\{(a,Sa)\}
 \]
 
-est Lagrangien car `S` est symplectique. Ainsi
+est Lagrangien, donc
 
 \[
 \boxed{\dim\Lambda_S=\dim\mathcal P_{GR}.}
 \]
 
-`PROVED_HERE` : le two-boundary bookkeeping ne double pas les données gravitationnelles hard. Le Janus exchange préserve ce graph et ajoute seulement un `Z2`, pas une nouvelle paire canonique.
+`PROVED_HERE` : le two-boundary bookkeeping ne double pas les données gravitationnelles hard.
 
-### 8. Neutral-pair Hessian : nouvelle prédiction/falsificateur
+### 7. Neutral-pair Hessian : background difference, propagation sum
 
-Pour le benchmark
-
-\[
-\boxed{j_+=j_-=j,}
-\]
-
-la source parentale linéaire s'annule, donc `h_1=0`. Mais le quadratic graviton operator ne revient pas à vide.
-
-Avec
+Pour
 
 \[
-C=G_Sj,
+\boxed{j_+=j_-=j},
 \]
 
-le frozen-source Hessian est
+la source parentale linéaire s'annule, mais
 
 \[
-\boxed{P_{neutral}^{frozen}=D-2B(C,\cdot).}
+\boxed{P_{neutral}=D+U_++U_- -2B(C,\cdot),\qquad C=G_Sj.}
 \]
 
-Pour KG minimal,
-
-\[
-\boxed{P_{neutral}=D+U_++U_- -2B(C,\cdot).}
-\]
-
-`PROVED_HERE` à premier ordre en la source :
+À premier ordre source,
 
 \[
 \boxed{D-2B(C,\cdot)=P_{GR}[\eta-2C]+O(C^2).}
 \]
 
-Donc une paire matière source-neutral peut être **background-invisible mais propagation-active** : la background response dépend de `j_+-j_-`, tandis que la première correction du graviton propagator dépend de `j_++j_-` dans le frozen benchmark.
+`PROVED_HERE` : une paire matière source-neutral peut être **background-invisible mais propagation-active**. La réponse de fond dépend de `j_+-j_-`, la première correction hard de propagation de `j_++j_-`.
 
 Pour faible source gardant `eta-2C` Lorentzien, le principal symbol reste celui d'un Jacobi operator GR : pas de nouvelle high-frequency spin-2 polarization à cet ordre.
 
-### 9. Stability falsifier
+### 8. Premier benchmark tensoriel sphérique
 
-Le danger restant n'est plus un data doubling automatique mais un zero-boundary spectral mode. Schématiquement,
+Un exact static localized free-KG lump sur Minkowski n'existe pas (`KNOWN_THEOREM`), donc le benchmark statique a été remplacé proprement par une source sphérique conservée frozen.
 
-\[
-P=P_0+K,
-\]
-
-et un hidden hard mode vérifie
+Pour masse `M` par secteur, l'opérateur effectif extérieur correspond à un weak Schwarzschild avec
 
 \[
-\boxed{Ph=0,\qquad h|_{Moller\ boundary}=0.}
+\boxed{M_{eff}=2M.}
 \]
 
-Le static/Fredholm analogue est un Birman-Schwinger threshold. Dans un scalar square-well proxy
+`PROVED_HERE` : dans le régime faible, le Regge-Wheeler axial potential est positif et le Zerilli exterior potential aussi. Pas de growing/zero-boundary hard axial mode ni d'instabilité polaire supportée uniquement par l'extérieur à cet ordre.
+
+### 9. KG exact : Schur complement complet et amplitude hard corrigée
+
+Pour deux backgrounds KG identiques neutres,
 
 \[
-H=-\Delta-V_0\Theta(R-r),
+\boxed{
+P_{N,eff}-D=2(P_{1,eff}-D)
+}
 \]
 
-le premier zero-mode threshold est
+après inclusion de la réponse scalaire `VL^{-1}V^dagger`.
+
+Le facteur 2 est donc structurel au **background par secteur fixé**, pas un artefact de frozen matter.
+
+La formule primaire massive-scalar/two-graviton a été revérifiée : le bon prefactor est
 
 \[
-\boxed{V_0R^2=\frac{\pi^2}{4}.}
+\boxed{\kappa^2/16},
 \]
 
-`PROVED_HERE` pour le proxy seulement. Ce n'est pas encore une instability GR.
+et l'ancienne normalisation `kappa^2/4` est `REFUTED`.
+
+Au seuil non relativiste,
+
+\[
+\boxed{|\mathcal M_N^{++}|=\kappa^2m^2=32\pi Gm^2},
+\qquad
+\boxed{|\mathcal M_N^{-+}|=0.}
+\]
+
+Le ratio exact est
+
+\[
+\boxed{
+\frac{|\mathcal M_N^{-+}|}{|\mathcal M_N^{++}|}
+=\left(\frac pm\right)^4\sin^4\theta.
+}
+\]
+
+### 10. Premier Bogoliubov hard classiquement normalisé
+
+Sur le hard TT canonique, pour
+
+\[
+S^{(2)}=\frac12\langle h,Dh\rangle+\frac12\langle h,\mathcal Vh\rangle,
+\]
+
+le premier Born pair kernel est
+
+\[
+\boxed{
+\beta_{\lambda'\lambda}(k',k)
+=-i\int d^4x\,u_{k'\lambda'}\,\mathcal V u_{k\lambda}.
+}
+\]
+
+Pour Hessien réel symétrique,
+
+\[
+\boxed{\beta_{12}=\beta_{21}}
+\]
+
+modulo phases d'hélicité : c'est un falsificateur variationnel direct.
+
+L'observable optimisé naturel est
+
+\[
+\boxed{s_{max}(\beta)},
+\]
+
+la plus grande valeur singulière du kernel packet-restricted.
+
+### 11. Gaussian KG packet : le weak-pump resonance falsifier passe
+
+Pour un pump isotrope gaussien non relativiste de largeur `sigma << m`, norme KG positive-frequency `A^2` par secteur,
+
+\[
+\boxed{
+s_{max}^{++}
+=\frac{\kappa^2A^2\sigma^2}{4\pi}[1+o(1)]
+=8GA^2\sigma^2[1+o(1)].
+}
+\]
+
+À énergie totale neutre fixée,
+
+\[
+E_{tot}=2mA^2[1+O((\sigma/m)^2)],
+\]
+
+\[
+\boxed{
+s_{max}^{++}
+=\frac{4GE_{tot}\sigma^2}{m}[1+o(1)].
+}
+\]
+
+Sous amplitude scaling `a->eta a`,
+
+\[
+\boxed{s_{max}=O(\eta^2).}
+\]
+
+Donc le scénario dangereux
+
+\[
+\boxed{s_{max}=O(1)\quad\text{quand}\quad\eta\to0}
+\]
+
+est `REFUTED` dans le hard first-Born Gaussian regime.
+
+Le reduced operator tend vers
+
+\[
+\boxed{(KF)(u)=e^{-u^2/2}F(-u),}
+\]
+
+de norme 1. La discrétisation Nyström confirme `lambda_max -> 1` (`NUMERICAL_EVIDENCE`).
+
+### 12. Nuance énergie totale
+
+Le factor-two neutral kernel disparaît à **énergie totale pump fixée**. Il ne faut donc pas annoncer « deux fois plus fort » comme signature physique universelle.
+
+La signature candidate réellement robuste à cet ordre est :
+
+\[
+\boxed{
+\text{linear parent background}\sim j_+-j_-=0,
+\qquad
+\text{hard fluctuation kernel}\sim j_++j_-\neq0.
+}
+\]
 
 ## Verrou P0 actuel
 
-Le P0 n'est plus de sauver un same-slice local readout à tout prix. Il est maintenant de tester la branche Moller sur trois fronts :
+Le P0 se déplace maintenant vers trois tests plus globaux :
 
-1. **full tensor neutral-pair spectrum** : construire le reduced Lichnerowicz/Jacobi operator pour une source KG compacte et chercher un physical zero-boundary TT mode;
-2. **soft/Coulomb/BMS gluing** : définir `R_0/Gamma_E` et les Moller boundary conditions à travers charges, memory et zero modes;
-3. **two-boundary nonlinear well-posedness** : prouver existence/uniqueness du boundary problem avec exactement les deux hard GR polarizations.
+1. **soft/Coulomb/BMS gluing** : définir `R_0/Gamma_E`, charges, memory, zero modes et Møller boundary conditions dans un même quotient ;
+2. **two-boundary nonlinear existence/uniqueness** : démontrer qu'un seul hard datum gravitationnel plus les deux matter data détermine une unique history modulo Diff ;
+3. **finite-amplitude / strong-field spectrum** : chercher le premier zero-boundary physical mode au-delà du first-Born weak Gaussian regime, puis Schwarzschild/Kerr/compact sources.
 
-Un zero mode physique à arbitrairement faible source serait un no-go sévère. Une finite threshold hors régime perturbatif soutiendrait la viability locale tout en laissant la stabilité strong-field ouverte.
+Un physical zero mode à arbitrairement faible source serait toujours un no-go sévère ; le benchmark gaussien montre seulement que ce danger **n'apparaît pas** dans le canal hard perturbatif contrôlé testé.
 
 ## QFT
 
-Toujours en pause. Les no-go quantiques standards restent valables sous leurs hypothèses, mais ils ne doivent pas être transposés automatiquement au present two-boundary scattering-space completion.
+Toujours en pause. Les no-go quantiques standards restent valables sous leurs hypothèses, mais ils ne doivent pas être transposés automatiquement à la présente completion two-boundary/scattering-space. Le `beta` calculé ici est un coefficient **classique symplectique** ; aucune interprétation de particle production quantique n'est promue avant une quantification cohérente.
 
 ## Dernières notes détaillées
 
@@ -274,3 +328,8 @@ Toujours en pause. Les no-go quantiques standards restent valables sous leurs hy
 - `research/derivations/2026-08-31_moller_residual_intertwining_diff_quotient.md`
 - `research/derivations/2026-08-31_two_boundary_lagrangian_graph_dof_count.md`
 - `research/derivations/2026-09-01_neutral_pair_graviton_hessian_birman_schwinger.md`
+- `research/derivations/2026-09-01_neutral_spherical_axial_stability_and_kg_benchmark_no_go.md`
+- `research/derivations/2026-09-01_exact_kg_wavepacket_transient_resonance.md`
+- `research/derivations/2026-09-01_kg_full_schur_complement_and_threshold_kernel.md`
+- `research/derivations/2026-09-01_classical_symplectic_bogoliubov_normalization.md`
+- `research/derivations/2026-09-01_gaussian_kg_beta_operator_singular_value_asymptotics.md`
