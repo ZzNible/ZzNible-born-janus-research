@@ -1,192 +1,266 @@
 # Open questions
 
-## P0 — Verrou central classique
+## P0 — Frontière classique actuelle
 
-### OQ-001 — Configuration-only relational readout
+### OQ-001 — Full tensor neutral-pair spectrum
 
-Construire explicitement un readout physique
-
-\[
-\boxed{q_-=F_X[q_+]}
-\]
-
-avec `X` relationnel/embedding/nonlocal, tel que :
+Pour une configuration KG compacte avec
 
 \[
-D_PF_X=0,
+\boxed{j_+=j_-=j}
 \]
+
+après identification de feuille/frame, construire
 
 \[
-P_{phys}DF_XP_{phys}=-I
+C=G_Sj
 \]
 
-au background commun, tandis que sur les directions de jauge
-
-\[
-DF_X[\mathcal L_\xi q]
-=\mathcal L_{\tau_*\xi}F_X(q).
-\]
-
-**Falsificateur :** impossibilité de satisfaire simultanément physical-odd, gauge-even et `D_PF_X=0` sans nouvelle donnée physique.
-
-### OQ-002 — Normal-equivariance
-
-Pour un candidat `F_X`, calculer le défaut de normal transport
+et le reduced hard graviton Hessian
 
 \[
 \boxed{
-\mathfrak E_{-,N}
-=D F_X[X_N]
--\mathcal L_{\rho_-(\Phi_-N)}F_X(q)
--\lambda_{-,N}\cdot F_X(q).
+P_{neutral}
+=P_{GR}[\eta-2C]+U_++U_-+O(j^2).
 }
 \]
 
-Tester son physical compact-support projection.
+Tester :
 
-**Falsificateur :** composante physique non absorbable par Gauss/Diff/bord.
+- strong/normally hyperbolic principal symbol tant que `eta-2C` reste Lorentzien;
+- absence ou présence d'un physical zero-boundary TT mode;
+- static/low-frequency Lichnerowicz/Birman-Schwinger threshold.
 
-### OQ-003 — Maurer-Cartan / HDA curvature
+**Falsificateur majeur :** un mode TT physique non nul avec zéro Moller boundary datum à amplitude matière arbitrairement faible.
 
-Construire le candidate normal reaction `Khat_N[F_X]` sans supposer qu'un deck intégré existe déjà et tester
+### OQ-002 — Two-boundary nonlinear existence/uniqueness
+
+Définir rigoureusement le nonlinear boundary/scattering problem pour
+
+\[
+S_{BJ}=S_G+S_m^+[g,\psi_+]+S_m^-[\widehat J[g],\psi_-]
+\]
+
+avec
+
+\[
+\widehat J=W_AR_0W_R^{-1}.
+\]
+
+Montrer qu'un unique hard asymptotic gravitational datum plus les deux independent matter data déterminent une unique history modulo Diff.
+
+**Falsificateur :** bifurcation/nonuniqueness physique à faible champ ou nécessité d'une nouvelle donnée gravitationnelle indépendante.
+
+### OQ-003 — Soft/Coulomb/BMS gluing
+
+Étendre le hard Moller deck à :
+
+- ADM/Bondi four-momentum;
+- angular momentum;
+- Coulomb/zero modes;
+- Goldstone soft variables;
+- memory/news.
+
+Respecter le grading déjà établi : hard physical radiative odd, gauge even, translations/Poincare `P` odd et `J` even, sans imposer un caractère symplectique uniforme au full BMS phase space.
+
+**Falsificateur :** impossibilité de définir une boundary grading/naturality compatible avec les charges et le Moller residual transport sans ajouter une nouvelle paire physique.
+
+### OQ-004 — Covariant Moller quotient beyond fixed gauge
+
+Le hard perturbative theorem donne
 
 \[
 \boxed{
-\widehat{\mathfrak F}_{N,M}
-=\delta_N\widehat K_M
--\delta_M\widehat K_N
-+\{\widehat K_N,\widehat K_M\}
--\widehat K_\beta.
+\bar E\circ\bar J=\Gamma_E\circ\bar E
 }
 \]
 
-Le test décisif est
+et, sous local boundary uniqueness, sélectionne `J` modulo Diff.
+
+Construire cette structure directement sur un covariant Peierls/BV/covariant-phase-space quotient plutôt que par choix d'un hyperbolic gauge particulier.
+
+**Question précise :** les Moller maps de deux gauges admissibles donnent-elles le même quotient readout sur le domaine hard+soft complet ?
+
+### OQ-005 — Cauchy versus intrinsically two-boundary
+
+`PROVED_HERE` : une ordinary real single-history quadratic variation symétrise `G_R` en
 
 \[
-\boxed{P_{phys}\widehat{\mathfrak F}_{N,M}=0}
+G_S=\frac12(G_R+G_A).
 \]
 
-pour tous lapses compact-support.
+Déterminer si le candidate peut être reformulé comme ordinary causal initial-value theory sans nouvelle variable physique, ou s'il doit être accepté comme intrinsèquement two-boundary/time-symmetric.
 
-### OQ-004 — Une seule scalar constraint parentale
+**Falsificateur pour une Cauchy reformulation minimale :** toute localisation first-order exige une nouvelle paire physique ou une future-boundary datum indépendante.
 
-Si OQ-001..003 passent, construire explicitement la scalar constraint `H_BJ[N]` en Cartan/Holst avec une seule structure function parentale et exactement 2 DOF gravitationnels.
+### OQ-006 — Full KG Ward benchmark
 
-**Falsificateur :** résidu physique non combinaison des contraintes restantes ou contrainte secondaire reliant `psi_+` et `psi_-`.
+Le formal parent Noether identity est assuré si le quotient deck est Diff-equivariant. Faire néanmoins le component benchmark :
 
-### OQ-005 — Origine de la structure relationnelle `X`
+- explicit `U_sigma` pour KG minimal;
+- induced first gravitational correction to `phi_sigma`;
+- connection variation in `nabla_mu T^{mu nu}`;
+- mixed `+/-` terms through first nonlinear order.
 
-Déterminer si `X` vient d'un parametrized embedding pure-gauge, d'un associated Born/deck bundle, d'une donnée de bord ou d'une autre structure sans paire gravitationnelle propagative supplémentaire.
+Ne pas tester `U_sigma` isolément : la Ward identity lie seagull, KG response et connection variation.
 
-Un simple fixed/pure-gauge positive soldering state-independent est maintenant `REFUTED` comme generic normal-natural deck.
+### OQ-007 — Neutral but propagation-active prediction
 
-### OQ-006 — Soldering comme représentation, pas comme loi
-
-Si
+Dans le frozen hard benchmark,
 
 \[
-F_X(q)=s_X(q)q^{-1}s_X(q),
+\bar h_1=-G_S(j_+-j_-)
 \]
 
-ne pas considérer l'existence de `s_X` comme résultat dynamique : pour tout couple positif `(q,qbar)`, `s=q#qbar` existe. Il faut dériver une loi indépendante sélectionnant `F_X` ou `s_X`.
-
-### OQ-007 — Cosmologie dans la branche one-parent
-
-Re-dériver FLRW depuis le parent unique et le readout composite. Ne pas importer les deux ODE Janus publiées comme deux equations fondamentales.
-
-Questions précises :
-
-- existe-t-il un `F_X` homogeneous/configuration-only qui reproduit une sous-famille Janus non triviale ?
-- quels observables cosmologiques survivent si `g_-` n'obéit pas génériquement à une seconde Einstein equation ?
-- peut-on retrouver l'opposite acceleration sans `s(t)` libre/non-prédictif ?
-
-### OQ-008 — Benchmark stationary submanifolds
-
-Déterminer si Schwarzschild `M->-M` et Kerr `(M,a)->(-M,-a)` peuvent être réalisés par le **même** `F_X` qui passe OQ-001..003, et non par des prescriptions séparées famille par famille.
-
-## P1 — Matière / source / symplectic structure
-
-### OQ-009 — Matières autres que KG
-
-Étendre le stress-polarization et le readout closure test à Dirac, Yang-Mills et fluides. Vérifier si le full symmetric-stress span utilisé dans les no-go KG reste disponible ou doit être reformulé.
-
-### OQ-010 — Configuration-only robustness
-
-Vérifier que le readout candidate reste réellement `D_PF_X=0` après passage aux variables first-order Holst, gauge fixing et réduction des contraintes. Une dépendance cachée à `K`/connection réactive le mixed two-matter obstruction.
-
-### OQ-011 — Exact nonlinear source intertwiner
-
-Pour le `F_X` retenu, vérifier l'identité matière-indépendante nécessaire
+alors que
 
 \[
-DR_i\frac{\partial X_g}{\partial m_+}[\delta m]
-=-\frac{\partial X_g}{\partial m_-}[R_i z;\Theta\delta m]
+\delta P_{grav}
+=-B(G_S(j_++j_-),\cdot)+O(j^2).
 \]
 
-pour variations matière arbitraires.
+Pour `j_+=j_-`, background linear response nulle mais graviton propagation modifiée.
 
-### OQ-012 — Hamiltoniens propres/orientés
+Déterminer si cet effet survit après :
 
-Définir les générateurs d'énergie des deux secteurs avec leurs futurs propres, le parent orientation/deck et vérifier stabilité classique au-delà du quadratique.
+- full KG Ward completion;
+- Coulomb/soft inclusion;
+- stationary limit;
+- gauge-invariant observable extraction.
 
-## P2 — Global / boundary / charges
+S'il survit, rechercher un observable de phase delay/lensing/scattering gravitationnel. Ceci est une prediction de la completion candidate, pas `SOURCE_JANUS`.
 
-### OQ-013 — ADM/Bondi/JSG matching
+## P1 — Relation au corpus Janus et benchmarks géométriques
 
-Raccorder le readout hard configuration-only aux zero modes, charges ADM/Bondi et memory sans réintroduire un uniform symplectic grading déjà réfuté.
+### OQ-008 — Schwarzschild/Kerr via Moller/stationary deck
 
-### OQ-014 — Full BMS soft sector
-
-Déterminer si la structure hard anti-Poisson / soft Poisson est uniquement un readout noncanonique du parent BMS ou exige une structure de bord supplémentaire.
-
-### OQ-015 — Global two-sheet geometry
-
-Construire le bundle global associé au deck et vérifier points fixes, orientation, causal structure et raccord du fiber twist avec le `F_X` local.
-
-## P3 — Relation au corpus Janus
-
-### OQ-016 — Deux équations publiées vs une parentale
-
-Documenter précisément le changement d'hypothèse : le corpus Janus publié écrit deux equations métriques; la branche actuelle n'en garde qu'une comme equation fondamentale générique.
-
-Chercher si les deux equations publiées peuvent réapparaître comme projections/reconstructions sur certaines sous-variétés de solutions. Sinon l'indiquer explicitement comme nouvelle completion.
-
-### OQ-017 — Pull-over publié vs deck/frame map
-
-Comparer les pull-over publiés à
+Construire l'analogue stationary/Coulomb du Moller residual deck et tester si le même objet donne
 
 \[
-\Phi_- = \rho_-^{-1}\tau_*\rho_+.
+M\to-M
 \]
 
-Ne pas appeler cette identification `SOURCE_JANUS` avant vérification equation par equation.
+pour Schwarzschild et
 
-### OQ-018 — Exact benchmarks publiés
+\[
+(M,a)\to(-M,-a),\qquad J=Ma\to J
+\]
 
-Séparer soigneusement :
+pour Kerr.
 
-- exact Schwarzschild/Kerr pairs réellement supportés par sources;
-- constructions que nous définissons comme benchmark submanifolds;
-- FLRW published dynamics qui n'est pas automatiquement conservée dans la branche one-parent.
+Ne pas définir des prescriptions ad hoc famille par famille.
 
-## P4 — QFT — PAUSE jusqu'à fermeture classique
+### OQ-009 — Published Janus two equations versus one parent equation
 
-Les classes standards déjà fermées restent fermées sous leurs hypothèses : common-time backward-energy Fock, manual opposite spin-2 coupling, ordinary ket-bra/CTP, minimal state/channel process, hidden smooth finite Stinespring repair.
+Comparer équation par équation le corpus Janus avec la présente architecture.
 
-### OQ-019 — Quantum boundary structure nonstandard
+La completion actuelle impose une seule parent Euler equation; la relation minus est une reconstruction/residual-intertwining identity, pas une deuxième Euler-Lagrange equation indépendante.
 
-Seulement si le parent classique ferme : déterminer si une structure process/two-boundary nonstandard peut préserver positivité, composition et le chain-rule classique.
+Déterminer dans quelles sous-variétés les deux readouts satisfont simultanément les equations publiées. Sinon documenter précisément le changement d'hypothèse.
 
-### OQ-020 — GNS / vacuum / unitarité
+### OQ-010 — Cosmologie re-dérivée
 
-Seulement après fermeture de la scalar parentale : construire une représentation où le JSG grading est un oriented charge/readout plutôt qu'un backward-energy spectrum.
+Re-dériver FLRW depuis la Moller/two-boundary one-parent architecture. Ne pas importer les deux ODE Janus publiées comme deux equations fondamentales.
+
+Questions :
+
+- le branch homogeneous possède-t-il une well-defined two-boundary prescription ?
+- le zero mode cosmologique peut-il être traité sans l'inverse hard `G_S` ?
+- l'opposite acceleration est-elle reproduite ou faut-il modifier une hypothèse ?
+
+### OQ-011 — Pull-over publié versus quotient/frame transport
+
+Comparer les pull-over maps publiés par Petit/Souriau/collaborateurs avec le transport de Diff/frame nécessaire au quotient Moller deck.
+
+Ne pas appeler l'identification `SOURCE_JANUS` avant vérification primaire.
+
+## P2 — Stabilité classique
+
+### OQ-012 — Finite-amplitude spectral threshold
+
+Pour backgrounds compact-support contrôlés, étudier
+
+\[
+P=P_0+K
+\]
+
+avec le boundary prescription Moller. Le criterion physique est un nonzero zero-boundary mode.
+
+Le scalar square-well proxy donne le premier threshold
+
+\[
+V_0R^2=\frac{\pi^2}{4}.
+\]
+
+Ce résultat est seulement un proxy. Construire le vrai tensor/Lichnerowicz analogue.
+
+### OQ-013 — Hamiltonian/energy interpretation
+
+La théorie est time-nonlocal/two-boundary. Définir ce que signifie stabilité classique :
+
+- positivity/local energy of hard perturbations;
+- conserved scattering symplectic form;
+- absence of exponentially growing boundary-value modes;
+- role of own-time orientations/JSG charges.
+
+Ne pas utiliser sans preuve le Hamiltonian one-slice standard pour juger la branche history-dependent.
+
+### OQ-014 — Strong-field branch
+
+Si le perturbative spectral test passe, étudier :
+
+- stationary compact sources;
+- Schwarzschild/Kerr neighborhoods;
+- possible caustics/noninvertibility of `W_R/W_A`;
+- failure of local Moller uniqueness.
+
+## P3 — Matter generality
+
+### OQ-015 — Dirac/Yang-Mills/fluides
+
+Étendre les source, Hessian et Ward tests à d'autres matières. Vérifier que la sector independence fondamentale est préservée et que les induced cross interactions restent purement gravitationnelles.
+
+### OQ-016 — Matter-sector stability
+
+Le deck agit sur la métrique lue par la matière minus, pas comme wrong-sign kinetic matter term. Vérifier néanmoins le spectrum des fluctuations matière sur les reconstructed backgrounds et les potential parametric/two-boundary instabilities.
+
+## P4 — Historical same-slice branch
+
+Les questions suivantes ne sont plus P0 mais restent documentées pour préciser le no-go minimal :
+
+- configuration-only relational `F_X[q]`;
+- normal-equivariance defect;
+- Maurer-Cartan/HDA curvature;
+- Cartan/Holst scalar closure;
+- inverse/dynamic soldering selection.
+
+Les classes testées ont échoué sous des hypothèses successivement précisées : fixed positive soldering, pure-metric scale-free horizontal connection, forced `K` continuation + regular pure-gravity Dirac auxiliary, regular zero-DOF auxiliary under strict matter independence, pure-gauge embedding as same-slice rescue.
+
+Ne pas rouvrir ces sous-classes sans modifier explicitement une hypothèse du no-go concerné.
+
+## P5 — QFT — PAUSE jusqu'à fermeture classique
+
+Les no-go standards déjà enregistrés restent valables sous leurs hypothèses : backward-common-energy Fock, manual opposite spin-2 coupling, ordinary ket-bra/CTP, minimal state/channel process, hidden smooth finite Stinespring repair.
+
+### OQ-017 — Quantum boundary structure
+
+Seulement si la classical two-boundary branch passe P0/P2 : construire une quantification adaptée au scattering/boundary structure plutôt que forcer un common-time Fock interpretation.
+
+### OQ-018 — Soft graviton / positivity / unitarity
+
+Tester alors la completion contre soft-graviton universality, positivity, vacuum stability, composition et BMS charges dans son propre boundary framework.
 
 ## Questions résolues négativement / historique récent
 
-- exact Eq.(14) + deux generic vacuum Einstein scalar constraints : `REFUTED` ;
-- universal gravity-only York/CMC unit clock avec matière KG arbitraire : `REFUTED` ;
-- bare separable two-matter scalar avec common momentum-nonlocal Einstein readout : `REFUTED` ;
-- regular pure-gravity auxiliary Dirac repair de cette classe : `REFUTED` ;
-- fixed homogeneous inverse soldering comme generic published FLRW dynamics : `REFUTED` ;
-- state-independent/pure-gauge positive inverse-soldering transport comme generic normal-natural GR deck : `REFUTED` ;
-- arbitrary dynamic soldering existence comme sélection dynamique : `REFUTED`.
+- deux EH/GR indépendants : `REFUTED` ;
+- metric-only local natural map : `REFUTED` ;
+- pure topology/double-cover alone : `REFUTED` ;
+- exact Eq.(14) + two generic vacuum Einstein equations : `REFUTED` ;
+- universal gravity-only intrinsic clock with arbitrary KG matter : `REFUTED` ;
+- bare separable two-matter same-slice scalar with momentum-nonlocal common readout : `REFUTED` ;
+- regular pure-gravity auxiliary Dirac repair of that class : `REFUTED` ;
+- fixed/pure-gauge inverse soldering as generic normal-natural deck : `REFUTED` ;
+- free dynamic soldering existence as completion selection : `REFUTED` ;
+- pure-gauge parametrized embedding as rescue of an instantaneous obstruction after gauge fixing : `REFUTED` under the tested assumptions ;
+- Diff-equivariance alone as unique selector of the Moller off-shell extension : `REFUTED` ;
+- ordinary purely retarded real single-history variational kernel : `REFUTED`.
