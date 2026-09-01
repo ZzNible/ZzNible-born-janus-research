@@ -633,7 +633,6 @@ Pour minimal matter,
 \boxed{
 \mathcal A_{+-}[N,M]
 =\langle\mathcal E_+,(N\Pi_{+-}M-M\Pi_{+-}N)\mathcal E_-\rangle.
-}
 \]
 
 Stress polarization à `(rho,j)` fixes isole ce terme de toute gravity-only descriptor reaction.
@@ -736,7 +735,6 @@ Alors
 \pi_-^{ij}\pi^-_{ij}-\frac12\pi_-^2
 =
 \pi_+^{ij}\pi^+_{ij}-\frac12\pi_+^2.
-}
 \]
 
 Avec
@@ -803,3 +801,337 @@ est
 \]
 
 Donc l'existence d'un `s` dynamique ne sélectionne aucun second readout. Le vrai objet à construire est `q_-=F_X[q_+]`.
+
+## D-066 — Same-parameter inverse-soldering reversing lapse
+
+Pour l'anti-symplectic deck `R_s`, la conjugaison same-parameter du flow impose
+
+\[
+\boxed{N_-=-J_sN_+}
+\]
+
+et non `+J_sN_+`. Le defect résiduel est purement configurational :
+
+\[
+\boxed{\mathcal D_s[N;q]=\frac1{2\kappa}\int N\sqrt q\,[J_s^2R[q_-]-R[q]].}
+\]
+
+Un witness TT montre qu'il est génériquement non nul.
+
+## D-067 — Cross-Moller deck
+
+Avec Møller maps symplectiques `W_in,W_out` et grading libre anti-symplectique `R_0` :
+
+\[
+\boxed{\mathscr J_{+-}=W_{out}R_0W_{in}^{-1}},
+\qquad
+\boxed{\mathscr J_{-+}=W_{in}R_0W_{out}^{-1}}.
+\]
+
+Alors
+
+\[
+\boxed{\mathscr J_{-+}\mathscr J_{+-}=I}
+\]
+
+et le doubled-sheet exchange est une involution exacte sans demander `R_0SR_0=S^{-1}`.
+
+## D-068 — Moller action and off-shell ambiguity
+
+Pour
+
+\[
+S_{BJ}=S_G[g]+S_m^+[g,\psi_+]+S_m^-[\widehat J[g],\psi_-],
+\]
+
+\[
+\boxed{\frac{\delta S}{\delta g}=E_G+\Pi_++(D\widehat J)^\dagger\Pi_-.}
+\]
+
+Au hard vacuum, `D Jhat=-I` donne `T_+-T_-`. Mais
+
+\[
+\widehat J_A=\widehat J_0+A E_G
+\]
+
+partage le même deck on-shell : la donnée scattering seule ne fixe pas l'extension off-shell.
+
+## D-069 — Residual intertwining selection
+
+Sur quotient réduit :
+
+\[
+\boxed{\bar E\circ\bar J=\Gamma_E\circ\bar E.}
+\]
+
+Sur hard odd :
+
+\[
+\boxed{\bar E(\bar Jq)=-\bar E(q).}
+\]
+
+Même residual intertwining + mêmes cross-boundary data + unicité Møller locale sélectionnent `J` modulo Diff.
+
+## D-070 — First Moller nonlinear term and KG cross kernel
+
+Avec
+
+\[
+E_G[h]=Dh+\frac12B(h,h)+\cdots,
+\qquad G_S=\frac12(G_R+G_A),
+\]
+
+\[
+\boxed{\widehat J(h)=-h-G_SB(h,h)+O(h^3).}
+\]
+
+Pour deux sources gelées :
+
+\[
+\boxed{h_2^{+-}=-G_SB(G_Sj_+,G_Sj_-).}
+\]
+
+Pour KG minimal :
+
+\[
+\boxed{Dh_{2,KG}^{+-}=-B(A,C)-U_+C+U_-A.}
+\]
+
+Le cross effective action est
+
+\[
+\boxed{S_{eff,+-}^{(2)}=\langle j_+,G_Sj_-\rangle.}
+\]
+
+## D-071 — Two-boundary variational cost
+
+Pour une action réelle quadratique `I[J]=1/2<J,KJ>`, seule la partie symétrique intervient :
+
+\[
+\boxed{K\mapsto\frac12(K+K^\dagger).}
+\]
+
+Donc `K=G_R` donne
+
+\[
+\boxed{G_S=\frac12(G_R+G_A)}.
+\]
+
+Le raw Møller action est intrinsèquement time-symmetric/two-boundary à ce niveau.
+
+## D-072 — Lagrangian scattering graph and DOF
+
+Boundary phase space :
+
+\[
+\Omega_\partial=-\Omega_{in}+\Omega_{out}.
+\]
+
+Pour scattering symplectique `S` :
+
+\[
+\boxed{\Lambda_S=\{(a,Sa)\}}
+\]
+
+est Lagrangien, donc
+
+\[
+\boxed{\dim\Lambda_S=\dim\mathcal P_{GR}}.
+\]
+
+Pas de second graviton hard caché par les deux frontières.
+
+## D-073 — Neutral-pair graviton Hessian
+
+Pour
+
+\[
+\boxed{j_+=j_-=j},\qquad C=G_Sj,
+\]
+
+le background parent linéaire s'annule mais
+
+\[
+\boxed{P_{neutral}=D+U_++U_- -2B(C,\cdot).}
+\]
+
+Frozen source :
+
+\[
+\boxed{P_{neutral}^{frozen}=D-2B(C,\cdot).}
+\]
+
+et
+
+\[
+\boxed{D-2B(C,\cdot)=P_{GR}[\eta-2C]+O(C^2).}
+\]
+
+## D-074 — Neutral spherical tensor benchmark
+
+Pour un weak compact spherical source de masse `M` par secteur, le Hessien effectif extérieur correspond à un weak Schwarzschild de
+
+\[
+\boxed{M_{eff}=2M}.
+\]
+
+Le Regge-Wheeler axial potential et le Zerilli exterior potential sont positifs dans le régime faible contrôlé ; aucun growing/zero-boundary hard axial mode ni exterior-only polar instability n'apparaît à cet ordre.
+
+## D-075 — Exact KG packet versus Floquet
+
+Un finite-energy free KG packet est non périodique génériquement. Si les coefficients hard du pump satisfont `c(t)->0`, alors
+
+\[
+\lambda_+\le\limsup_{t\to\infty}\frac1t\int_0^tc(s)ds=0.
+\]
+
+Le bon objet est une finite Bogoliubov/scattering map, pas un eternal Floquet exponent.
+
+## D-076 — Full KG Schur complement
+
+Pour un secteur :
+
+\[
+P_{1,eff}=D+K-VL^{-1}V^\dagger.
+\]
+
+Pour deux backgrounds KG identiques neutres :
+
+\[
+\boxed{P_{N,eff}=D+2K-2VL^{-1}V^\dagger}
+\]
+
+et donc
+
+\[
+\boxed{P_{N,eff}-D=2(P_{1,eff}-D).}
+\]
+
+## D-077 — Corrected scalar-graviton threshold kernel
+
+La formule primaire vérifiée porte `kappa^2/16`. Au seuil non relativiste :
+
+\[
+\boxed{|\mathcal M_{GR}^{++}|=\frac{\kappa^2m^2}{2}},
+\qquad
+\boxed{|\mathcal M_N^{++}|=\kappa^2m^2=32\pi Gm^2}.
+\]
+
+L'ancienne valeur `128 pi G m^2` est réfutée.
+
+Le ratio d'hélicités reste
+
+\[
+\boxed{\frac{|\mathcal M_N^{-+}|}{|\mathcal M_N^{++}|}=\left(\frac p m\right)^4\sin^4\theta.}
+\]
+
+## D-078 — Classical symplectic Bogoliubov normalization
+
+Pour hard TT canonique :
+
+\[
+u_{k\lambda}=\frac{\epsilon^{(\lambda)}}{\sqrt{2\omega(2\pi)^3}}e^{-i\omega t+i\mathbf k\cdot\mathbf x}.
+\]
+
+Pour `S^(2)=1/2<h,Dh>+1/2<h,Vh>` :
+
+\[
+\boxed{\beta_{\lambda'\lambda}(k',k)=-i\int d^4x\,u_{k'\lambda'}Vu_{k\lambda}.}
+\]
+
+Pour Fourier-normalisation locale :
+
+\[
+\boxed{\beta=-\frac{i}{2\sqrt{\omega\omega'}}\widetilde V^{norm}(\omega+\omega',\mathbf k+\mathbf k').}
+\]
+
+## D-079 — Reciprocity and matched packets
+
+Pour Hessien réel symétrique :
+
+\[
+\boxed{\beta_{12}=\beta_{21}}
+\]
+
+modulo phases d'hélicité. Pour kernel compact packet-restricted :
+
+\[
+\boxed{\max_{\|f\|=\|g\|=1}|\beta[g,f]|=s_{max}(\beta).}
+\]
+
+Les singular vectors donnent les matched packets optimaux.
+
+## D-080 — Gaussian KG beta operator
+
+Pour
+
+\[
+a_\sigma(\mathbf p)=N_\sigma e^{-p^2/(4\sigma^2)},
+\qquad
+N_\sigma^2=\frac{A^2}{(2\pi)^{3/2}\sigma^3},
+\]
+
+le leading equal-helicity beta kernel nonrelativiste est
+
+\[
+\boxed{
+\beta_{++}(\mathbf k,\mathbf k')
+=-i\frac{\kappa^2N_\sigma^2m}{16\pi}\rho\,
+\exp\left[-\frac{m(\omega+\omega'-2m)}{2\sigma^2}\right]
+\Theta(\rho^2)
+}
+\]
+
+avec
+
+\[
+\boxed{\rho^2=m(\omega+\omega'-2m)-\frac{|\mathbf k+\mathbf k'|^2}{4}.}
+\]
+
+## D-081 — Reduced singular-value asymptotics
+
+Après angular reduction et scaling `k=m+sigma u`, `epsilon=sigma/m`, le radial operator se factorise :
+
+\[
+\boxed{\mathcal B_0=s_0K_\epsilon},
+\qquad
+\boxed{s_0=\frac{\kappa^2A^2\sigma^2}{4\pi}.}
+\]
+
+Sur smooth compact tests :
+
+\[
+\boxed{(K_\epsilon F)(u)\to e^{-u^2/2}F(-u).}
+\]
+
+Donc
+
+\[
+\boxed{\|K_\epsilon\|_{op}\to1}
+\]
+
+et
+
+\[
+\boxed{s_{max}^{++}=\frac{\kappa^2A^2\sigma^2}{4\pi}[1+o(1)]}.
+\]
+
+## D-082 — Energy form and weak-pump falsifier
+
+Avec énergie totale neutre
+
+\[
+E_{tot}=2mA^2[1+O((\sigma/m)^2)],
+\]
+
+\[
+\boxed{s_{max}^{++}=\frac{4GE_{tot}\sigma^2}{m}[1+o(1)].}
+\]
+
+Sous `a->eta a` :
+
+\[
+\boxed{s_{max}=O(\eta^2).}
+\]
+
+Le scénario `s_max=O(1)` à amplitude matière arbitrairement faible est donc réfuté dans le hard first-Born Gaussian regime.
