@@ -179,3 +179,33 @@
 
 ## NG-060 — Connexion horizontale pure-métrique Euclidienne scale-free comme rescue configuration-only
 **Statut : REFUTED** — Autour du fond plat, toute connexion linéaire translation-invariante, rotation-covariante, scale-free, parity-even et right-inverse des Diff appartient à la famille `omega^(t)`. Deux certificats Fourier quadratiques indépendants imposent des polynômes en `t` premiers entre eux; aucun `t` ne satisfait la normal-equivariance, même avec Hessien nonlinear arbitraire, lapse reaction régulière et shift arbitraire.
+
+## NG-061 — Relaxer seulement les historical nonlinear Janus source laws
+**Statut : REFUTED** — Le mixed-stress/HDA contradiction set local est déjà présent sous A1–A6 de la classe regular same-slice ; retirer seulement A7 ne restaure pas la fermeture.
+
+## NG-062 — Universal reciprocal/time-local FLRW readout across exact dust+radiation
+**Statut : REFUTED** — Physical-state saturation et le rank-loss `Omega=1/2` empêchent une universal regular same-slice reciprocal readout reproduisant simultanément les sources exactes dust/radiation sur l'open physical family.
+
+## NG-063 — Synchronized radiation cross-phase comme ordinary local composite action
+**Statut : REFUTED** — Le full Legendre condition `1+K partial_K ln B=B/a` n'est pas satisfaite par le exact boundary-matched radiation fold ; le local continuation donne asymptotiquement `3=1`.
+
+## NG-064 — Finite-dimensional Moller/boundary labels comme origine de l'exact local Janus source
+**Statut : REFUTED** — Le derivative d'une reconstruction dépendant d'un nombre fini de labels a rang fini ; il ne peut reproduire un opérateur de multiplication locale sur un source-rich history space.
+
+## NG-065 — Regular local anti-symplectic re-extension du radiation fold répare `V=b/a`
+**Statut : REFUTED** — Coisotropic first-jet rigidity fixe le physical first jet modulo gauge une fois le pointwise boundary representative fixé ; le Legendre mismatch ne peut pas être changé par une autre extension régulière de la même classe.
+
+## NG-066 — FLRW scalar-constraint closure détermine le nonlinear Born-Janus coefficient
+**Statut : REFUTED** — En minisuperspace homogène il n'existe qu'une scalar constraint et `{C,C}=0` identiquement ; la HDA structure-function information est absente.
+
+## NG-067 — Configuration-only one-HDA readout avec nonzero odd TT
+**Statut : REFUTED** — Deux independent minimal scalar sectors imposent `ell_+^2 q_+^{ij}=ell_-^2 q_-^{ij}=s^{ij}` dans la classe ultralocal configuration-only ; le relative tangent est conformal/pure trace et son TT part vanish.
+
+## NG-068 — History-dependent metric readout implique nécessairement une probe fifth force
+**Statut : REFUTED** — À gravitational history fixé, la variation matière est exactement minimale dans `g_-`; le problème apparaît dans la backreaction, pas dans la probe geodesic equation.
+
+## NG-069 — Le radiation reduced pair `(D,tau)` est une nouvelle pure-gravity canonical pair
+**Statut : REFUTED** — `D` est lié au fluid momentum dans le canonical benchmark et `tau` est son relational matter-clock phase ; le pure-gravity homogeneous FLRW block est trivial modulo time-origin gauge.
+
+## NG-070 — Le D-independent radiation TT deck est universel pour toutes les EOS
+**Statut : REFUTED** — Pour dust, `a''/a=1+sigma A/(2a)` ; le TT map devient background-dependent et doit être construit comme cross-Moller rather than the exact constant radiation involution.
