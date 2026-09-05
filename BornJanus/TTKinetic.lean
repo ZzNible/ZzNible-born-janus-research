@@ -8,55 +8,71 @@ def K0 (A B : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
      0, -B]
 
 /-- The rank-one relative-mode target kinetic block. -/
-def Krel (λ : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
-  !![λ, -λ;
-     -λ, λ]
+def Krel (lam : ℝ) : Matrix (Fin 2) (Fin 2) ℝ :=
+  !![lam, -lam;
+     -lam, lam]
 
 /-- Common and relative sheet vectors. -/
 def vCommon : Fin 2 → ℝ := ![1, 1]
 def vRelative : Fin 2 → ℝ := ![1, -1]
+def vPlus : Fin 2 → ℝ := ![1, 0]
+def vMinus : Fin 2 → ℝ := ![0, 1]
 
 theorem det_K0 (A B : ℝ) : Matrix.det (K0 A B) = -(A * B) := by
+  rw [Matrix.det_fin_two]
   simp [K0]
-  ring
 
 theorem det_K0_ne_zero {A B : ℝ} (hA : 0 < A) (hB : 0 < B) :
     Matrix.det (K0 A B) ≠ 0 := by
   rw [det_K0]
-  positivity
+  exact neg_ne_zero.mpr (mul_ne_zero (ne_of_gt hA) (ne_of_gt hB))
+
+theorem K0_mulVec_plus (A B : ℝ) :
+    (K0 A B).mulVec vPlus = ![A, 0] := by
+  ext i
+  fin_cases i <;> simp [K0, vPlus, Matrix.mulVec]
+
+theorem K0_mulVec_minus (A B : ℝ) :
+    (K0 A B).mulVec vMinus = ![0, -B] := by
+  ext i
+  fin_cases i <;> simp [K0, vMinus, Matrix.mulVec]
 
 theorem K0_positive_on_plus {A B : ℝ} (hA : 0 < A) :
-    dotProduct (![1, 0] : Fin 2 → ℝ) (K0 A B *ᵥ (![1, 0] : Fin 2 → ℝ)) = A ∧ 0 < A := by
+    dotProduct vPlus ((K0 A B).mulVec vPlus) = A ∧ 0 < A := by
   constructor
-  · simp [K0, dotProduct]
+  · rw [K0_mulVec_plus]
+    simp [vPlus, dotProduct]
   · exact hA
 
 theorem K0_negative_on_minus {A B : ℝ} (hB : 0 < B) :
-    dotProduct (![0, 1] : Fin 2 → ℝ) (K0 A B *ᵥ (![0, 1] : Fin 2 → ℝ)) = -B ∧ -B < 0 := by
+    dotProduct vMinus ((K0 A B).mulVec vMinus) = -B ∧ -B < 0 := by
   constructor
-  · simp [K0, dotProduct]
+  · rw [K0_mulVec_minus]
+    simp [vMinus, dotProduct]
   · linarith
 
-theorem det_Krel (λ : ℝ) : Matrix.det (Krel λ) = 0 := by
+theorem det_Krel (lam : ℝ) : Matrix.det (Krel lam) = 0 := by
+  rw [Matrix.det_fin_two]
   simp [Krel]
   ring
 
-theorem Krel_common_kernel (λ : ℝ) :
-    Krel λ *ᵥ vCommon = (0 : Fin 2 → ℝ) := by
+theorem Krel_common_kernel (lam : ℝ) :
+    (Krel lam).mulVec vCommon = (0 : Fin 2 → ℝ) := by
   ext i
-  fin_cases i <;> simp [Krel, vCommon]
+  fin_cases i <;> simp [Krel, vCommon, Matrix.mulVec]
 
-theorem Krel_relative_eigen (λ : ℝ) :
-    Krel λ *ᵥ vRelative = (2 * λ) • vRelative := by
+theorem Krel_relative_eigen (lam : ℝ) :
+    (Krel lam).mulVec vRelative = (2 * lam) • vRelative := by
   ext i
-  fin_cases i <;> simp [Krel, vRelative] <;> ring
+  fin_cases i <;> simp [Krel, vRelative, Matrix.mulVec] <;> ring
 
-theorem Krel_relative_positive {λ : ℝ} (hλ : 0 < λ) :
-    dotProduct vRelative (Krel λ *ᵥ vRelative) = 4 * λ ∧ 0 < 4 * λ := by
+theorem Krel_relative_positive {lam : ℝ} (hlam : 0 < lam) :
+    dotProduct vRelative ((Krel lam).mulVec vRelative) = 4 * lam ∧ 0 < 4 * lam := by
   constructor
-  · simp [Krel, vRelative, dotProduct]
+  · rw [Krel_relative_eigen]
+    simp [vRelative, dotProduct]
     ring
-  · positivity
+  · linarith
 
 /-- Purely algebraic source decomposition into common and relative pieces. -/
 theorem source_decomposition (hplus hminus Tplus Tminus : ℝ) :
