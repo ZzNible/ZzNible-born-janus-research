@@ -54,7 +54,6 @@ theorem K0_negative_on_minus {A B : ℝ} (hB : 0 < B) :
 theorem det_Krel (lam : ℝ) : Matrix.det (Krel lam) = 0 := by
   rw [Matrix.det_fin_two]
   simp [Krel]
-  ring
 
 theorem Krel_common_kernel (lam : ℝ) :
     (Krel lam).mulVec vCommon = (0 : Fin 2 → ℝ) := by
