@@ -3,6 +3,7 @@ import Mathlib
 namespace BornJanus
 
 open Filter
+open scoped Topology
 
 /-- A generic continuity lemma used to pass a punctured/sequence identity to zero.
 The sequence is supplied explicitly so the statement does not hide any assumption
