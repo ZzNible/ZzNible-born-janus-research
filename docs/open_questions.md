@@ -1,6 +1,6 @@
 # Open questions
 
-**Mise à jour : 2026-09-04**
+**Mise à jour : 2026-09-06**
 
 ## P0 — Layer II : reduced-to-local lift
 
@@ -29,7 +29,8 @@ Les regular same-slice local classes explicitement testées sont maintenant ferm
 - configuration-only matter-independent ;
 - regular momentum-dependent additive ;
 - generic local non-additive matter scalar density sous exact independent minimality ;
-- generic local matter-dependent metric readout sous exact independent minimality.
+- generic local matter-dependent metric readout sous exact independent minimality ;
+- regular finite-jet same-slice readouts with exact gauge-even / TT-odd grading.
 
 Construire un parent genuinely nonlocal/history-dependent, ou prouver qu'un tel générateur ne peut conserver une algebra de contraintes/coherent Cauchy problem.
 
@@ -65,6 +66,46 @@ avec
 Construire `s[z]` comme readout équivariant du même parent state, sans champ indépendant ni momentum `pi_s`.
 
 **Falsificateur :** montrer que tout lift local produisant `Ds_0=0` mais le required quadratic `D^2s` retombe sur les mixed-stress/HDA obstructions déjà prouvées.
+
+---
+
+## P0 — 2024 action: interaction integrability and DOF closure
+
+### OQ-018 — Explicit nonlinear interaction functional
+
+The 2024 EPJC action defines interaction tensors through local variational derivatives but does not provide a complete explicit nonlinear `mathcal S, bar mathcal S` outside the Newtonian regime.
+
+Construct an explicit interaction functional satisfying simultaneously:
+
+- the intended cross-source structure;
+- the required Bianchi/Noether identities;
+- Helmholtz / inverse-variational integrability;
+- own-sheet matter minimality;
+- no additional propagating spin-2 pair.
+
+**Falsificateur :** prove that no local functional in a clearly stated class can satisfy all five requirements.
+
+### OQ-019 — Rank-one TT repair of the 2024 two-EH principal sector
+
+Under the audited assumption that no hidden pure-gravity two-derivative term in the unspecified interaction sector changes the principal TT Hessian, the displayed `kappa=-1` two-EH block is nondegenerate and indefinite.
+
+A one-graviton repair must therefore exhibit an actual degeneracy/constraint/gauge mechanism. Test the minimal target
+
+\[
+\boxed{K_{TT}=\lambda\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad \lambda>0,}
+\]
+
+or derive a no-go for realizing it covariantly without spoiling matter minimality.
+
+**Falsificateur :** a Dirac analysis showing that every local repair retaining the desired source structure either leaves two TT pairs, introduces a negative-energy direction, or constrains `T_+ + T_-` nonphysically.
+
+### OQ-020 — Source-rich selector for the nonlinear readout second jet
+
+The earlier broad claim that on-shell ambiguity can arbitrarily shift the matter-independent second jet across the full coupled theory is too strong. If the projection of the full coupled solution space onto gravitational configurations is locally open, equality on all source-rich solutions may fix the readout jets.
+
+Determine whether the two independent matter sectors make this projection locally submersive/open strongly enough to select `mu` (or another nonlinear invariant).
+
+Status of this possibility: `CONJECTURE`.
 
 ---
 
@@ -178,17 +219,20 @@ Identifier précisément dans les sources primaires quels pull-overs sont effect
 
 Déjà `REFUTED` dans leurs classes documentées :
 
-- two independent EH/GR kinetic sectors ;
+- two independent EH/GR kinetic sectors as a one-graviton completion without an explicit degeneracy/constraint mechanism ;
 - metric-only local natural antipode ;
 - fixed/state-independent inverse soldering as generic dynamics ;
 - strict midpoint reciprocity as healthy scalar dynamics ;
 - free dynamic soldering as an independent dynamics selector ;
 - exact bivariation + two generic vacuum Einstein constraints ;
 - configuration-only odd-TT one-HDA lift ;
+- regular finite-jet same-slice gauge-even / TT-odd one-state lift ;
 - regular momentum-dependent additive two-matter repair ;
 - pure-gravity regular auxiliary repair ;
 - generic local non-additive `F(C_+,C_-)` under exact independent minimality ;
 - generic local matter-dependent readouts under exact independent minimality ;
+- generic direct local cross-matter action that leaves own-sheet canonical KG dynamics unchanged while sourcing the opposite metric ;
+- Bianchi/zero-divergence alone as a unique selector of the missing nonlinear interaction tensor ;
 - exact historical radiation `V=b/a` repaired only by regular local anti-symplectic re-extension ;
 - FLRW closure as a nonlinear coefficient selector ;
 - direct hard `G_S` substitution into the cosmological zero mode.
