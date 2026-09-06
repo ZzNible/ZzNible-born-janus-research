@@ -31,6 +31,7 @@ theorem gaugeReflection_on_gauge
     gaugeReflection K Q (K xi) = K xi := by
   have hqi : Q (K xi) = xi := leftInverse_apply K Q hQK xi
   simp [gaugeReflection, gaugeProjector, hqi]
+  module
 
 /-- The reflection is minus the identity on the horizontal kernel of `Q`. -/
 theorem gaugeReflection_on_horizontal
