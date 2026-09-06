@@ -42,8 +42,7 @@ theorem fourierDiv_XTT_zero (kt kz a : ℝ) :
 theorem fourierDiv_add
     (k : Fin 4 → ℝ) (X Y : Matrix (Fin 4) (Fin 4) ℝ) :
     fourierDiv k (X + Y) = fourierDiv k X + fourierDiv k Y := by
-  funext nu
-  simp [fourierDiv, Matrix.vecMul, Finset.sum_add_distrib, mul_add]
+  simpa [fourierDiv] using Matrix.vecMul_add X Y k
 
 /-- Adding the explicit transverse witness leaves the divergence unchanged. -/
 theorem add_XTT_preserves_divergence
@@ -61,8 +60,8 @@ theorem flat_divergence_equation_not_unique
       fourierDiv (kTZ kt kz) (X + XTT a) = fourierDiv (kTZ kt kz) X := by
   constructor
   · intro h
-    have hzero : XTT a = 0 := by
-      exact add_left_cancel (by simpa using h)
+    have h' : X + XTT a = X + 0 := by simpa using h
+    have hzero : XTT a = 0 := add_left_cancel h'
     exact XTT_ne_zero ha hzero
   · exact add_XTT_preserves_divergence kt kz a X
 
