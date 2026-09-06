@@ -29,4 +29,12 @@ theorem anti_diagonal_linear_variation
   change Lx v + Ly (-v) = Lx v - Ly v
   simp [sub_eq_add_neg]
 
+/-- A projected stationarity equation does not imply two independent Euler
+components vanish.  The scalar witness `Eplus = Eminus = 1` has zero
+anti-diagonal projection but neither component is zero. -/
+theorem anti_diagonal_stationary_counterexample :
+    ∃ Eplus Eminus : ℝ,
+      Eplus - Eminus = 0 ∧ Eplus ≠ 0 ∧ Eminus ≠ 0 := by
+  exact ⟨1, 1, by norm_num⟩
+
 end BornJanus
