@@ -51,6 +51,22 @@ theorem K0_negative_on_minus {A B : ℝ} (hB : 0 < B) :
     simp [vMinus, dotProduct]
   · linarith
 
+/-- Having both positive and negative directions is preserved under any
+surjective change of variables.  In particular an invertible reparametrization
+cannot remove indefiniteness of a quadratic form. -/
+theorem indefinite_preserved_by_surjective
+    {α β : Type*} (q : α → ℝ) (f : β → α)
+    (hf : Function.Surjective f)
+    (hpos : ∃ x, 0 < q x) (hneg : ∃ x, q x < 0) :
+    (∃ y, 0 < q (f y)) ∧ ∃ y, q (f y) < 0 := by
+  constructor
+  · rcases hpos with ⟨x, hx⟩
+    rcases hf x with ⟨y, rfl⟩
+    exact ⟨y, hx⟩
+  · rcases hneg with ⟨x, hx⟩
+    rcases hf x with ⟨y, rfl⟩
+    exact ⟨y, hx⟩
+
 theorem det_Krel (lam : ℝ) : Matrix.det (Krel lam) = 0 := by
   rw [Matrix.det_fin_two]
   simp [Krel]
