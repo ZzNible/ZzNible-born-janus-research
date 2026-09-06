@@ -1,8 +1,8 @@
 # Architecture canonique candidate
 
-**Mise à jour : 2026-09-04**
+**Mise à jour : 2026-09-06**
 
-## 1. Principe fondamental
+## 1. Principe fondamental de la completion candidate
 
 Le programme minimal conserve :
 
@@ -34,7 +34,45 @@ Cette architecture est une completion candidate dérivée ici, pas `SOURCE_JANUS
 
 ---
 
-## 2. Deux couches désormais nettement séparées
+## 2. Fork source désormais explicite : 2015 versus 2024
+
+Le corpus Janus audité contient deux architectures variationnelles distinctes qu'il ne faut plus confondre.
+
+### 2015 constrained bivariation
+
+La règle anti-diagonale sur les variations des métriques inverses appartient à la source historique. Si elle est interprétée comme une vraie restriction holonome `g_-=F[g_+]`, la variation restreinte produit une seule équation projetée par chain rule :
+
+\[
+\boxed{E_+ + DF^\dagger E_-=0.}
+\]
+
+Pour le tangent anti-diagonal, cela devient schématiquement
+
+\[
+\boxed{E_+-E_-=0.}
+\]
+
+et ne donne pas deux équations d'Euler indépendantes.
+
+Status : structure `PROVED_HERE`; chain rule kernel-checked in Lean.
+
+### 2024 EPJC action
+
+L'action 2024 contient deux secteurs Einstein–Hilbert et varie explicitement `g` et `\bar g` indépendamment. Elle choisit `\kappa=-1` pour obtenir les signes d'interaction newtoniens visés.
+
+Status : `SOURCE_JANUS`.
+
+Donc :
+
+\[
+\boxed{\text{latest published 2024 architecture} \neq \text{our one-parent completion}.}
+\]
+
+Toute réduction 2024 vers un seul graviton exige un mécanisme supplémentaire explicite de dégénérescence/contrainte/gauge. Ce mécanisme n'est pas identifié dans la source auditée.
+
+---
+
+## 3. Deux couches de la completion candidate
 
 ### Layer I — reduced/fibered Born-Janus geometry
 
@@ -66,7 +104,7 @@ Les classes locales régulières testées sont maintenant très fortement contra
 
 ---
 
-## 3. Hard TT fibre
+## 4. Hard TT fibre
 
 Sur le hard TT reduced phase space,
 
@@ -94,7 +132,7 @@ Le momentum canonique ne porte pas le même signe que sa configuration : ne jama
 
 ---
 
-## 4. Hard nonlinear reconstruction
+## 5. Hard nonlinear reconstruction
 
 Sur un perturbative two-boundary patch :
 
@@ -126,7 +164,7 @@ Status : `PROVED_HERE` sur le patch hard testé.
 
 ---
 
-## 5. Cosmological scalar fibre : coupled gravity+matter reduced object
+## 6. Cosmological scalar fibre : coupled gravity+matter reduced object
 
 Le scalar cosmological fibre ne doit pas être traité comme une pure-gravity fibre.
 
@@ -156,7 +194,7 @@ Status : `PROVED_HERE` sur le benchmark neutre.
 
 ---
 
-## 6. Healthy scalar common second jet
+## 7. Healthy scalar common second jet
 
 Le family benchmark est
 
@@ -192,7 +230,7 @@ No uniqueness of `mu` is claimed.
 
 ---
 
-## 7. Preferred explicit readout chart
+## 8. Preferred explicit readout chart
 
 Le représentant actuel le plus propre est le dressed exponential :
 
@@ -232,7 +270,7 @@ Preferred full nonlinear status : `CONJECTURE`.
 
 ---
 
-## 8. Reconstructed dynamic soldering
+## 9. Reconstructed dynamic soldering
 
 Strict midpoint reciprocity
 
@@ -282,7 +320,7 @@ Ainsi la bonne distinction est :
 
 ---
 
-## 9. FLRW radiation / dust relation
+## 10. FLRW radiation / dust relation
 
 La published radiation branch reste un benchmark fort :
 
@@ -304,28 +342,6 @@ Le dust active scalar possède un long-range logarithmic/Dollard asymptotic et p
 
 ---
 
-## 10. Inverse-soldering actuel
-
-L'identité algébrique générale
-
-\[
-\boxed{g_-=s^Tg_+^{-1}s}
-\]
-
-reste utile et peut même être exacte dans le preferred reduced chart.
-
-Ce qui est abandonné :
-
-- `s` fixed/state-independent comme loi dynamique universelle ;
-- `s` free independent comme dynamics selector ;
-- strict midpoint reciprocity comme scalar dynamics.
-
-Ce qui survit :
-
-- `s[z]` reconstruit, even, no-new-pair.
-
----
-
 ## 11. Une seule Diff/Lorentz parentale
 
 Layer II doit toujours avoir une seule Diff/Lorentz parentale.
@@ -340,7 +356,27 @@ Le JSG reste benchmark source :
 
 ---
 
-## 12. Local HDA obstruction — configuration-only
+## 12. Regular finite-jet same-slice grading no-go
+
+Autour d'un fond ADM plat time-symmetric, un readout régulier same-slice a un symbole continu à `k=0`.
+
+Une seule Diff parentale force les deux readouts à reproduire le même tangent de jauge. La continuité force donc le même opérateur identité sur les directions de jauge à `k=0`.
+
+Un exact TT-odd tangent exige simultanément l'opposition des deux readouts sur un témoin TT non nul pour `k != 0`. En prenant `k -> 0`, on obtient la contradiction.
+
+Le coeur explicite diagonal de cette preuve est kernel-checked in Lean (`BornJanus/GaugeGradingWitness.lean`).
+
+Verdict :
+
+\[
+\boxed{\texttt{REFUTED: regular finite-jet same-slice one-ADM-pair realization with one Diff and exact TT-odd tangent}.}
+\]
+
+La dépendance régulière à `p/K` ne sauve pas cette classe car le témoin peut être pris à `p=0`.
+
+---
+
+## 13. Local HDA obstruction — configuration-only
 
 Deux independent minimally coupled matter metrics with configuration-only ADM readouts under one HDA donnent :
 
@@ -354,7 +390,7 @@ Status : `REFUTED` pour la desired completion dans cette classe.
 
 ---
 
-## 13. Local HDA obstruction — momentum-dependent
+## 14. Local HDA obstruction — momentum-dependent
 
 Une momentum/extrinsic-curvature dependence évite le premier cone theorem, mais le 2PM common response impose un symmetric nonlocal mixed-stress kernel.
 
@@ -364,7 +400,7 @@ Status : `REFUTED` dans la regular additive class testée.
 
 ---
 
-## 14. Non-additive matter ne fournit pas une nouvelle route
+## 15. Non-additive matter ne fournit pas une nouvelle route
 
 Pour un local parent scalar matter density
 
@@ -392,7 +428,7 @@ Status : `REFUTED` comme generic new HDA repair sous ces hypothèses.
 
 ---
 
-## 15. Matter-dependent metric readout ne fournit pas une nouvelle route générique
+## 16. Matter-dependent metric readout ne fournit pas une nouvelle route générique
 
 Si
 
@@ -414,7 +450,101 @@ Status : `REFUTED` comme generic local repair.
 
 ---
 
-## 16. Current local Layer-II frontier
+## 17. Direct cross-matter action obstruction
+
+Le secteur d'interaction 2024 ne peut pas être complété arbitrairement par un terme local dépendant directement de la matière opposée sans re-tester ses équations de mouvement.
+
+Pour un KG canonique, si le terme d'interaction conserve le même espace de solutions via
+
+\[
+E_{int}=A(x)E_{KG},
+\]
+
+avec `A` zeroth-order, Helmholtz impose
+
+\[
+[A,E_{KG}]=0,
+\]
+
+et donc `\nabla A=0` sur un patch connexe. La dépendance matière survivante est alors un multiple constant de l'action minimale et ne peut fournir une source vers la métrique indépendante opposée.
+
+Verdict : `REFUTED` pour cette classe locale directe.
+
+La chain rule du one-parent system ne rencontre pas cette obstruction :
+
+\[
+\boxed{\delta_z S_m^-=(Dg_-)^\dagger T_-}. 
+\]
+
+---
+
+## 18. Bianchi n'est pas un sélecteur unique d'interaction
+
+Le 2024 EPJC affirme que le tenseur d'interaction manquant est imposé/déterminé par les identités de Bianchi.
+
+Or l'équation de divergence possède un noyau non trivial. Sur Minkowski, pour `k` dans le plan `t-z`, le tenseur
+
+\[
+X_{xx}=a,\qquad X_{yy}=-a
+\]
+
+est non nul pour `a\neq0` et satisfait
+
+\[
+k_\mu X^{\mu\nu}=0.
+\]
+
+Donc si `X_0` a la divergence requise, `X_0+X` a exactement la même divergence.
+
+Verdict :
+
+\[
+\boxed{\texttt{REFUTED: Bianchi alone uniquely determines the full interaction tensor}.}
+\]
+
+Une origine actionnelle exige en plus les conditions de Helmholtz / inverse-variational integrability.
+
+---
+
+## 19. Two-EH `kappa=-1` TT fork and minimal repair
+
+Sous l'hypothèse auditée que les interactions non spécifiées ne contiennent pas de terme pure-gravity two-derivative modifiant le principal TT block, le 2024 displayed kinetic Hessian se réduit abstraitement à
+
+\[
+\boxed{K_0=\operatorname{diag}(A,-B),\qquad A,B>0.}
+\]
+
+Ce bloc est non dégénéré et indéfini. Cette algèbre est Lean kernel-checked.
+
+Une interaction sans dérivées ne change pas cette Hessienne de vitesses.
+
+Pour n'avoir qu'un seul TT kinetic pair, il faut une dégénérescence réelle. Le benchmark minimal est
+
+\[
+\boxed{K_{rel}=\lambda\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad \lambda>0.}
+\]
+
+Le common mode `(1,1)` est alors dans le noyau et le relative `(1,-1)` est le mode sain propagatif.
+
+Le source split est
+
+\[
+\boxed{
+ h_+T_+ + h_-T_-
+=\frac{h_C}{\sqrt2}(T_++T_-)
++\frac{h_R}{\sqrt2}(T_+-T_-)
+}
+\]
+
+à normalisation conventionnelle. Le relative porte le signe Janus souhaité.
+
+Mais supprimer simplement le common impose `T_++T_-=0`; il faut le reconstruire, le rendre auxiliaire, ou fournir une contrainte/gauge cohérente.
+
+Cette réparation n'est pas `SOURCE_JANUS`; c'est une completion candidate.
+
+---
+
+## 20. Current local Layer-II frontier
 
 Aucune des regular local classes explicitement testées ne réalise simultanément :
 
@@ -429,11 +559,12 @@ Routes réellement ouvertes :
 - singular/irregular constraint conversion avec nouveau DOF count ;
 - genuinely nonlocal/history-dependent parent scalar generator ;
 - BV/Peierls/boundary-defined lift ;
+- explicit rank-one derivative/constraint repair of the 2024 two-EH sector ;
 - relaxation explicite d'une hypothèse centrale.
 
 ---
 
-## 17. Fully reduced variational possibility
+## 21. Fully reduced variational possibility
 
 Une action reduced reste une possibility cohérente :
 
@@ -452,7 +583,25 @@ Un local parent n'est pas garanti.
 
 ---
 
-## 18. Historical Janus source laws
+## 22. Formal verification layer
+
+The project status taxonomy remains unchanged. Machine checking is supporting evidence, not a new status.
+
+Lean kernel-checked structural subclaims currently include:
+
+- constrained graph variation / anti-diagonal projected variation;
+- abstract `diag(A,-B)` TT determinant and sign witnesses;
+- rank-one relative target and common kernel;
+- common/relative source decomposition;
+- explicit regular gauge-even / TT-odd witness contradiction.
+
+The flat Bianchi nonuniqueness witness is also formalized; only a green CI for the current file version licenses the phrase `Lean kernel-checked` for that subclaim.
+
+Lean does not certify the mapping from the full published action to all physical assumptions; that remains a source/tensor/Hamiltonian audit.
+
+---
+
+## 23. Historical Janus source laws
 
 Les facteurs historiques `V,W` restent `SOURCE_JANUS` quand ils sont publiés.
 
@@ -462,14 +611,14 @@ Plusieurs local rescue attempts correspondants sont déjà `REFUTED`.
 
 ---
 
-## 19. P0 actuel
+## 24. P0 actuel
 
 La priorité n'est plus de chercher encore un nouveau scalar coordinate au hasard.
 
 Elle est :
 
 \[
-\boxed{\text{construct or refute the reduced-to-local parent lift}.}
+\boxed{\text{construct or refute the one-parent scalar/Hamiltonian lift}.}
 \]
 
 Benchmark à reproduire :
@@ -486,8 +635,10 @@ avec reconstructed
 
 TT odd tangent, one gravitational phase space, two independent minimal matters, et une unique gauge/Diff structure.
 
+Equivalent fork if one starts from the 2024 two-metric action: exhibit explicitly the rank-one/constraint mechanism that reduces the two principal metric directions to one physical gravitational pair without spoiling source-rich matter minimality.
+
 ---
 
-## 20. QFT
+## 25. QFT
 
 Paused. Aucun résultat quantique n'est déduit des PASS classiques réduits.
