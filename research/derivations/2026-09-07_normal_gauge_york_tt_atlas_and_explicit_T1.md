@@ -2,29 +2,62 @@
 
 **Date:** 2026-09-07
 
+## Correction audit
+
+A post-commit sign audit found that the first version mixed two opposite conventions for extrinsic curvature: it stated `K_ij=-1/2 L_n q_ij` while simultaneously using the canonical ADM Hamiltonian convention that gives `M_0=-2 Delta`.  The present version is corrected to one internally consistent convention:
+
+\[
+\boxed{K_{ij}=+\frac12\mathcal L_n q_{ij}},
+\qquad
+\boxed{\pi^{ij}=\sqrt q\,(K^{ij}-q^{ij}K)},
+\qquad
+\boxed{p=-2\sqrt q\,K}.
+\]
+
+With this convention the nearby slicing `t=t'+epsilon tau(x)` gives
+
+\[
+\boxed{p'=-2\epsilon\Delta\tau+O(\epsilon^2)},
+\]
+
+so the normalized York displacement is `tau=T_0[rho]`, not `-T_0[rho]`.  The central mixed and pure-gauge Hamiltonian-constraint cancellations, the `T_1` formula, and the normal-gauge-generated TT projection are unchanged.
+
+Status: `PROVED_HERE` correction by direct canonical/sign audit.
+
+---
+
 ## Purpose
 
 The preceding atlas benchmark changed only the **spatial** gauge and showed explicitly that a raw second-order common-TT coefficient is chart dependent.  The next required test is harder: change the **normal/time slicing** itself, because this probes the scalar gauge anchor rather than merely spatial Diff covariance.
 
 This note performs the first explicit normal-gauge overlap calculation on a flat hard-TT patch.  It also computes the first hard-TT correction `T_1` to the normalized York/Faddeev--Popov normal coordinate, which was one of the missing ingredients in the second descriptor coefficient `phi_2`.
 
-The main results are:
+The corrected main results are:
 
-1. in the stated ADM convention, the linear York FP operator is `M_0=-2 Delta`, hence `T_0=-1/2 Delta^{-1}p`, consistently with the earlier benchmark;
-2. on a TT metric perturbation, the first FP-operator correction is
+1. in the canonical ADM convention used here, the linear York FP operator is
    \[
-   M_1[N]=2h^{ij}\partial_i\partial_jN,
+   \mathcal M_0=-2\Delta,
    \]
-   so
+   hence
    \[
+   T_0=-\frac12\Delta^{-1}p;
+   \]
+2. on a TT metric perturbation,
+   \[
+   \mathcal M_1[N]=2h^{ij}\partial_i\partial_jN,
+   \qquad
    T_1=\Delta^{-1}(h^{ij}\partial_i\partial_jT_0);
    \]
-3. a normal slice deformation `t=t'+epsilon tau(x)` changes the trace momentum by `p'=2 epsilon Delta tau+...`, so it is an explicit nearby York/trace-momentum atlas transition;
-4. at mixed order `h x tau`, the scalar-curvature contribution of the induced metric correction `tau dot h` cancels **exactly** against the mixed extrinsic-curvature term in the Hamiltonian constraint;
-5. the pure `tau^2` normal-gauge terms also cancel exactly in the vacuum Hamiltonian constraint;
-6. the normal gauge transition generically creates a nonzero raw second-order TT coefficient, fixed completely by first-order data and the slicing function, without any new homogeneous TT datum.
+3. a normal slice deformation `t=t'+epsilon tau(x)` changes the trace momentum by
+   \[
+   p'=-2\epsilon\Delta\tau+\cdots,
+   \]
+   so it is an explicit nearby York/trace-momentum atlas transition;
+4. at mixed order `h x tau`, the scalar-curvature contribution of `tau dot h` cancels exactly against the mixed extrinsic-curvature term in the Hamiltonian constraint;
+5. the pure `tau^2` normal-gauge terms also cancel exactly;
+6. the normal gauge transition generically creates a nonzero raw second-order TT coefficient fixed completely by first-order data and the slicing function, without a new homogeneous TT datum.
 
-This is a genuine normal-atlas PASS for the vacuum constraint geometry on the controlled local benchmark.  It is **not** yet a proof of the Born--Janus parent scalar/HDA closure.
+This is a normal-atlas PASS for the vacuum constraint geometry on the controlled local benchmark.  It is **not** a proof of the Born--Janus parent scalar/HDA closure.
 
 ---
 
@@ -36,31 +69,31 @@ Use spacetime signature
 (-,+,+,+)
 \]
 
-and define the extrinsic curvature by
+and the canonical ADM convention
 
 \[
-\boxed{K_{ij}=-\frac12\mathcal L_n q_{ij}.}
+\boxed{K_{ij}=+\frac12\mathcal L_n q_{ij}.}
 \]
 
 The vacuum ADM Hamiltonian constraint is
 
 \[
-\boxed{\mathcal H=R[q]+K^2-K_{ij}K^{ij}=0.}
+\boxed{R[q]+K^2-K_{ij}K^{ij}=0.}
 \]
 
-For the canonical momentum use
+Use
 
 \[
 \pi^{ij}=\sqrt q\,(K^{ij}-q^{ij}K),
 \]
 
-so its trace is
+so
 
 \[
 \boxed{p:=q_{ij}\pi^{ij}=-2\sqrt q\,K.}
 \]
 
-Status: `KNOWN_THEOREM` / standard ADM formulas in the displayed sign convention.
+Status: `KNOWN_THEOREM` / standard ADM formulas in the displayed convention.
 
 The local York/maximal gauge is
 
@@ -82,20 +115,20 @@ q_{ij}=\delta_{ij},
 \pi^{ij}=0,
 \]
 
-the normal ADM evolution of the trace momentum has the form
+the contraction of the canonical ADM momentum equation gives
 
 \[
 \boxed{
 X_Np
-=-2\Delta N+\frac12NR+O(\pi^2,R\,h,\text{matter})
+=-2\Delta N+\frac12NR+O(\pi^2,Rh,\text{matter})
 }
 \]
 
 in the normalization used throughout this local benchmark.
 
-Status: `KNOWN_THEOREM` / contraction of the ADM momentum evolution equation, with the overall normalization fixed to the previous York-clock convention.
+Status: `KNOWN_THEOREM` / standard ADM canonical evolution in the displayed convention.
 
-At the flat background `R=0`, therefore
+At the flat background `R=0`,
 
 \[
 \boxed{\mathcal M_0[N]=\{p,H[N]\}=-2\Delta N.}
@@ -106,22 +139,22 @@ Status: `PROVED_HERE` from the displayed ADM evolution equation.
 The normalized FP coordinate is
 
 \[
-Y^0=\mathcal M^{-1}p.
+Y^0=\mathcal M^{-1}p,
 \]
 
-Hence at zeroth order
+hence
 
 \[
 \boxed{T_0=-\frac12\Delta^{-1}p.}
 \]
 
-Status: `PROVED_HERE`; this reproduces the earlier D-021 York benchmark.
+Status: `PROVED_HERE`; this reproduces the earlier York-clock benchmark.
 
 ---
 
 ## 3. First hard-TT correction to the FP operator
 
-Perturb the spatial metric by a TT field
+Perturb
 
 \[
 q_{ij}=\delta_{ij}+\epsilon h_{ij},
@@ -133,7 +166,7 @@ h^i{}_i=0,
 
 while staying at the time-symmetric momentum point for the operator linearization.
 
-For a scalar lapse `N`, the first metric variation of the Laplacian is
+For a scalar lapse `N`,
 
 \[
 \delta_h(\Delta N)
@@ -156,9 +189,7 @@ Also
 \delta_h\sqrt q=0
 \]
 
-at first order.
-
-Therefore the first correction to the York FP operator is
+at first order.  Therefore
 
 \[
 \boxed{\mathcal M_1[N]=2h^{ij}\partial_i\partial_jN.}
@@ -170,19 +201,19 @@ Status: `PROVED_HERE`.
 
 ## 4. Explicit `T_1`
 
-Use the general inverse-FP expansion already derived,
+The inverse-FP expansion gives
 
 \[
 Y_1=-\mathcal M_0^{-1}\mathcal M_1Y_0.
 \]
 
-With
+Since
 
 \[
-\mathcal M_0^{-1}=-\frac12\Delta^{-1}
+\mathcal M_0^{-1}=-\frac12\Delta^{-1},
 \]
 
-and the result above,
+we get
 
 \[
 \boxed{
@@ -201,7 +232,7 @@ h_{ij}=T_{ij}e^{ikz},
 T_{zi}=0,
 \]
 
-and a scalar/clock Fourier component
+and
 
 \[
 T_0(\ell)e^{i\ell\cdot x},
@@ -218,7 +249,8 @@ P:=k\hat z+\ell.
 Then
 
 \[
-h^{ij}\partial_i\partial_jT_0=-Q\,T_0(\ell)e^{iP\cdot x},
+h^{ij}\partial_i\partial_jT_0
+=-Q\,T_0(\ell)e^{iP\cdot x},
 \]
 
 so
@@ -238,7 +270,7 @@ The correction is spatially pseudodifferential of order zero after the two deriv
 
 ## 5. Consequence for the previously derived `phi_2`
 
-On the hard-TT benchmark the second pure-normal descriptor coefficient was
+On the hard-TT benchmark,
 
 \[
 \phi_2(N,0)
@@ -257,27 +289,25 @@ d_2^{ij}=2\ell_2\delta^{ij}+4h^i{}_kh^{kj}-f_2^{ij}.
 
 Status: previous `PROVED_HERE`.
 
-The `T_1` term is therefore no longer merely formal:
+The previously formal clock correction is now explicit:
 
 \[
 \boxed{
 2Nh^{ij}\partial_jT_1
 =2Nh^{ij}\partial_j
-\Delta^{-1}(h^{ab}\partial_a\partial_bT_0)
+\Delta^{-1}(h^{ab}\partial_a\partial_bT_0).
 }
 \]
 
-on this hard-TT York sub-benchmark.
+Status: `PROVED_HERE` on this sub-benchmark.
 
-Status: `PROVED_HERE`.
-
-This fills one explicit part of OQ-025.  The source-dressed `ell_2` and the fully coupled `f_2` remain open.
+The source-dressed `ell_2` and fully coupled `f_2` remain open.
 
 ---
 
 ## 6. A nearby normal-gauge chart
 
-Now use a linear TT spacetime representative in synchronous TT coordinates,
+Use a linear TT spacetime representative
 
 \[
 \boxed{
@@ -295,19 +325,17 @@ with
 h^i{}_i=0.
 \]
 
-Change the slicing by
+Change slicing by
 
 \[
 \boxed{t=t'+\epsilon\tau(x),}
 \]
 
-keeping the spatial coordinates fixed.
-
-This is a pure normal/time gauge transformation near the flat slice.
+with spatial coordinates fixed.
 
 Status: construction.
 
-On `t'=0`, direct pullback gives the induced spatial metric
+On `t'=0`, direct pullback gives
 
 \[
 \boxed{
@@ -323,47 +351,47 @@ q'_{ij}
 }
 \]
 
-Status: `PROVED_HERE` by direct coordinate pullback.
+Status: `PROVED_HERE`.
 
 The transformed shift is
 
 \[
-N'_i=-\epsilon\partial_i\tau+O(\epsilon^2),
+N'_i=-\epsilon\partial_i\tau+O(\epsilon^2).
 \]
 
-and the extrinsic curvature is
+With `K_ij=+1/2 L_n q_ij`,
 
 \[
 \boxed{
 K'_{ij}
-=-\frac\epsilon2\dot h_{ij}
--\epsilon\partial_i\partial_j\tau
+=+\frac\epsilon2\dot h_{ij}
++\epsilon\partial_i\partial_j\tau
 +O(\epsilon^2).
 }
 \]
 
-Status: `PROVED_HERE` in the convention of Section 1.
+Status: `PROVED_HERE` by direct ADM decomposition.
 
 ---
 
-## 7. The slicing change is an explicit York/trace-momentum atlas transition
+## 7. Explicit York/trace-momentum atlas transition
 
-Because `dot h` is traceless,
+Since `dot h` is traceless,
 
 \[
-K'=-\epsilon\Delta\tau+O(\epsilon^2).
+K'=\epsilon\Delta\tau+O(\epsilon^2).
 \]
 
-Hence
+Therefore
 
 \[
 \boxed{
-p'=2\epsilon\Delta\tau+O(\epsilon^2).}
+p'=-2\epsilon\Delta\tau+O(\epsilon^2).}
 \]
 
 Status: `PROVED_HERE`.
 
-Thus, to move from the maximal slice `p=0` to a nearby prescribed trace-momentum slice
+For a nearby trace-momentum slice
 
 \[
 p'=\epsilon\rho(x),
@@ -373,31 +401,31 @@ choose
 
 \[
 \boxed{
-\tau=\frac12\Delta^{-1}\rho.
+\tau=-\frac12\Delta^{-1}\rho.
 }
 \]
 
-Since the York FP clock applied to the gauge displacement is
+But
 
 \[
-T_0[\rho]=-\frac12\Delta^{-1}\rho,
+T_0[\rho]= -\frac12\Delta^{-1}\rho,
 \]
 
-this reads
+so
 
 \[
-\boxed{\tau=-T_0[\rho].}
+\boxed{\tau=T_0[\rho].}
 \]
 
 Status: `PROVED_HERE`.
 
-So the coordinate slicing transformation is exactly the expected nearby normal FP transition between two regular trace-momentum charts, modulo the declared nonzero-mode boundary prescription.
+Thus the explicit coordinate refoliation agrees with the normalized York FP coordinate in the same canonical sign convention.
 
 ---
 
 ## 8. Mixed `h x tau` Hamiltonian-constraint cancellation
 
-The mixed second-order metric term generated by the slicing change is
+The mixed second-order metric term is
 
 \[
 \boxed{c_{h\tau,ij}=\tau\dot h_{ij}.}
@@ -412,24 +440,20 @@ R^{(1)}[c_{h\tau}]
 }
 \]
 
-Status: `PROVED_HERE` by the linear scalar-curvature operator
+Status: `PROVED_HERE`.
+
+Split
 
 \[
-R^{(1)}[c]=\partial_i\partial_jc_{ij}-\Delta c.
-\]
-
-Split the first extrinsic curvature as
-
-\[
-K'_{ij}=K^{TT}_{ij}+K^{\tau}_{ij},
+K'_{ij}=K^{TT}_{ij}+K^\tau_{ij},
 \]
 
 with
 
 \[
-K^{TT}_{ij}=-\frac12\dot h_{ij},
+K^{TT}_{ij}=+\frac12\dot h_{ij},
 \qquad
-K^\tau_{ij}=-\partial_i\partial_j\tau.
+K^\tau_{ij}=+\partial_i\partial_j\tau.
 \]
 
 Since `tr K^TT=0`, the mixed coefficient of
@@ -449,7 +473,7 @@ is
 
 Status: `PROVED_HERE`.
 
-Therefore
+Hence
 
 \[
 \boxed{
@@ -461,21 +485,19 @@ R^{(1)}[c_{h\tau}]
 
 Status: `PROVED_HERE`.
 
-This is the first explicit **normal-gauge mixed atlas cancellation** in the project.
-
-It shows directly why a metric-only second-order residual is incomplete under a slicing change: the extrinsic-curvature/momentum part is essential.
+This is an explicit normal-gauge mixed atlas cancellation.  A metric-only second-order residual is incomplete under refoliation; the momentum/extrinsic-curvature transport is essential.
 
 ---
 
 ## 9. Pure `tau^2` gauge cancellation
 
-The pure slicing-generated quadratic spatial metric term is
+The pure slicing-generated quadratic metric term is
 
 \[
 \boxed{c_{\tau\tau,ij}=-\partial_i\tau\partial_j\tau.}
 \]
 
-A direct differentiation gives
+Direct differentiation gives
 
 \[
 \boxed{
@@ -489,10 +511,8 @@ Status: `PROVED_HERE`.
 For
 
 \[
-K^\tau_{ij}=-\partial_i\partial_j\tau,
+K^\tau_{ij}=+\partial_i\partial_j\tau,
 \]
-
-one has
 
 \[
 \boxed{
@@ -515,8 +535,6 @@ R^{(1)}[c_{\tau\tau}]
 
 Status: `PROVED_HERE`.
 
-This provides an independent nonlinear sanity check of the normal atlas transition.
-
 ---
 
 ## 10. Normal-gauge-generated common TT coefficient
@@ -527,9 +545,9 @@ The mixed normal-gauge metric term
 c_{h\tau}=\tau\dot h
 \]
 
-is not generally TT with respect to its **total** spatial momentum, even when `dot h` is TT with respect to the original hard momentum.  Its TT projection is therefore chart dependent.
+is not generally TT with respect to its **total** spatial momentum even when `dot h` is TT with respect to the original hard momentum.
 
-Take the orthogonal Fourier witness
+Take
 
 \[
 \dot h_{ij}
@@ -550,13 +568,13 @@ K_*^2:=k^2+\ell^2,
 v:=\frac{k}{K_*}.
 \]
 
-The total unit wavevector is
+The total unit momentum is
 
 \[
-n=(\nu,0,v),
+n=(\nu,0,v)
 \]
 
-with transverse orthonormal basis
+with transverse basis
 
 \[
 e_1=(v,0,-\nu),
@@ -564,13 +582,13 @@ e_1=(v,0,-\nu),
 e_2=(0,1,0).
 \]
 
-The mixed tensor is
+Then
 
 \[
-c_{h\tau}=F\,\operatorname{diag}(1,-1,0).
+c_{h\tau}=F\,\operatorname{diag}(1,-1,0)
 \]
 
-Its TT projection relative to the total momentum is
+and
 
 \[
 \boxed{
@@ -580,25 +598,17 @@ P_{TT}^{(P)}c_{h\tau}
 }
 \]
 
-Status: `PROVED_HERE` by explicit transverse-traceless projection.
+Status: `PROVED_HERE` by explicit TT projection.
 
-For
-
-\[
-k=\ell,
-\]
-
-one has `v^2=1/2`, hence the induced TT amplitude is
+For `k=ell`, `v^2=1/2`, so
 
 \[
-\boxed{\frac34F.}
+\boxed{\text{TT amplitude}=\frac34F.}
 \]
 
 Status: `PROVED_HERE`.
 
-This is sizeable, but it is fixed entirely by `dot h` and the slicing function `tau`.  No new homogeneous TT solution was supplied.
-
-Therefore
+This coefficient is fixed entirely by `dot h` and `tau`; no homogeneous TT solution is added. Therefore
 
 \[
 \boxed{
@@ -612,11 +622,11 @@ Status: `PROVED_HERE` on the benchmark.
 
 ---
 
-## 11. Second atlas lesson for the common TT sector
+## 11. Full local atlas lesson
 
-The preceding spatial-gauge benchmark already showed that a raw second-order TT coefficient changes under nonlinear spatial gauge transport.
+The earlier spatial-gauge benchmark showed that a raw second-order TT coefficient changes under nonlinear spatial Diff transport.  The present corrected calculation shows the same under normal/refoliation transport.
 
-The present calculation shows the same phenomenon under a **normal/refoliation gauge transition**:
+Therefore
 
 \[
 \boxed{
@@ -624,29 +634,27 @@ The present calculation shows the same phenomenon under a **normal/refoliation g
 }
 \]
 
-Status: `REFUTED`, now with explicit spatial and normal gauge witnesses.
+Status: `REFUTED`, with explicit spatial and normal witnesses.
 
-Any future use of a common TT coefficient as a physical Born--Janus datum must therefore be phrased through a gauge-invariant observable, reduced phase-space class, curvature quantity, or boundary/scattering datum.
+Any physical use of the common TT sector must be phrased through a gauge-invariant observable, reduced phase-space class, curvature quantity or boundary/scattering datum.
 
 ---
 
 ## 12. Relation to vertical momentum dependence
 
-The normal gauge transition changes the extrinsic curvature and hence the canonical momentum even when the reduced physical spatial readout is chosen configuration-only.
+The normal gauge transition changes `K` and hence the canonical momentum even when the reduced physical spatial readout is configuration-only.  This momentum dependence is generated by the gauge orbit and is precisely the type captured by the FP connection.
 
-The dependence is not an additional physical momentum degree of freedom; it is generated by the normal gauge orbit and is captured by the FP connection.
-
-This provides an explicit spacetime realization of the earlier differential statement
+This realizes explicitly
 
 \[
 D\mathscr E_-=DF_SH+K_-Q,
 \]
 
-for which momentum dependence in the `K_-Q` piece is vertical.
+where the momentum dependence in `K_-Q` is vertical.
 
 Status: `PROVED_HERE` on this benchmark.
 
-Thus the design rule survives:
+Thus the design rule
 
 \[
 \boxed{
@@ -655,32 +663,31 @@ Thus the design rule survives:
 }
 \]
 
-is internally consistent on the tested normal atlas overlap.
+remains internally consistent on the tested normal overlap.
 
 ---
 
-## 13. What this PASS does and does not establish
+## 13. Scope
 
 ### Established here
 
-- the linear York FP operator and the explicit hard-TT correction `T_1`;
-- an explicit nearby normal/trace-momentum gauge transition;
-- exact mixed `h x tau` cancellation in the vacuum Hamiltonian constraint;
-- exact pure `tau^2` gauge cancellation;
-- explicit normal-gauge generation of a forced TT coefficient with no new homogeneous TT datum.
+- `M_0=-2 Delta` and `T_0=-1/2 Delta^{-1}p` in one consistent canonical ADM convention;
+- `M_1[N]=2h^{ij}partial_i partial_jN` for hard TT `h`;
+- explicit `T_1`;
+- explicit nearby York/trace-momentum normal transition with `tau=T_0[rho]`;
+- exact mixed `h x tau` and pure `tau^2` vacuum scalar-constraint cancellations;
+- normal-gauge generation of a forced TT coefficient without an independent TT datum.
 
-Statuses: `PROVED_HERE` in the declared local perturbative class.
+Statuses: `PROVED_HERE` in the declared perturbative class.
 
 ### Not established
 
-This note does **not** prove:
-
 - existence of the Born--Janus parent scalar constraint;
-- closure of its normal-normal bracket beyond the already derived descriptor identity;
-- vanishing of the strict gravity--FP residual `R_2^strict`;
-- a fully source-dressed normal atlas with arbitrary KG stress;
-- global treatment of zero/boundary modes;
-- Hamiltonian boundedness or QFT consistency.
+- full normal-normal HDA closure;
+- vanishing of the strict gravity--FP residual;
+- a fully source-dressed KG normal atlas;
+- global zero/boundary-mode control;
+- bounded Hamiltonian, classical stability or QFT consistency.
 
 Statuses: `OPEN`.
 
@@ -688,35 +695,32 @@ Statuses: `OPEN`.
 
 ## 14. Revised strict residual requirement
 
-The normal-atlas calculation sharpens the definition of the remaining residual.
+A candidate second-order obstruction cannot be built from `f_2` / spatial metric coefficients alone. It must include the canonical momentum/extrinsic-curvature transport induced by the same normal FP transition.
 
-A candidate second-order obstruction cannot be formed from `f_2` / spatial metric coefficients alone.  It must include the canonical momentum/extrinsic-curvature transport induced by the same normal FP transition.
-
-Hence the meaningful strict object is a **phase-space** atlas class
+The meaningful object is therefore a phase-space atlas class
 
 \[
 \boxed{
 [\mathcal R_2^{strict}]_{atlas}^{phase}
 }
+\]
 
 rather than a configuration-only metric residual.
 
 Status: `PROVED_HERE` as a methodological consequence of the explicit cancellation.
 
-A compact-support nonzero representative in this phase-space atlas quotient would be a genuine Layer-II no-go.  A residual that disappears after adding the `K`/momentum transition is only a gauge-chart artifact.
+A compact-support nonzero representative in this phase-space quotient would be a genuine Layer-II no-go.  A residual that disappears after the `K`/momentum transition is a gauge-chart artifact.
 
 ---
 
 ## 15. Next calculation
 
-The next source-rich benchmark should retain the same nonparallel hard-TT mode but add canonical KG data whose spatial stress has a component independent of `(rho,j)`.  Then:
+The next source-rich benchmark should retain a nonparallel hard-TT mode but add canonical KG data. Then:
 
-1. use the **full matter-dressed** York FP operator rather than the vacuum `M_0+M_1` above;
-2. compute the induced `T_1`, `ell_2` and normal transition in two nearby gauges;
-3. insert the already explicit own-sheet KG `C_2` coefficient and `phi_2`;
+1. derive the full matter-dressed York FP operator;
+2. compute the induced clock correction and normal transition;
+3. include the already explicit own-sheet KG second Taylor coefficient and `phi_2`;
 4. evaluate the remaining gravity--FP phase-space residual after quotienting by the normal atlas transition.
-
-A surviving stress-polarized compact-support remainder would finally test the strict parent-scalar architecture rather than a frozen gauge representative.
 
 Status: `OPEN` / current P0 target.
 
@@ -724,14 +728,14 @@ Status: `OPEN` / current P0 target.
 
 ## Claim-status summary
 
-- `KNOWN_THEOREM`: ADM formulas and the trace-momentum normal evolution used in the stated convention.
-- `PROVED_HERE`: `M_0=-2 Delta` and `T_0=-1/2 Delta^{-1}p` on the flat York patch.
-- `PROVED_HERE`: `M_1[N]=2h^{ij} partial_i partial_j N` for TT `h`.
-- `PROVED_HERE`: `T_1=Delta^{-1}(h^{ij} partial_i partial_jT_0)` and its Fourier symbol `Q/|k zhat+ell|^2`.
-- `PROVED_HERE`: `t=t'+epsilon tau(x)` gives `p'=2epsilon Delta tau+...` and therefore realizes a nearby trace-momentum gauge transition.
-- `PROVED_HERE`: exact cancellation of the mixed `h x tau` metric-curvature and extrinsic-curvature contributions to the vacuum scalar constraint.
-- `PROVED_HERE`: exact cancellation of the pure `tau^2` slicing contributions.
+- `KNOWN_THEOREM`: ADM formulas and trace-momentum evolution in the stated canonical convention.
+- `PROVED_HERE`: `M_0=-2 Delta`, `T_0=-1/2 Delta^{-1}p`.
+- `PROVED_HERE`: `M_1[N]=2h^{ij} partial_i partial_jN` for TT `h`.
+- `PROVED_HERE`: `T_1=Delta^{-1}(h^{ij}partial_i partial_jT_0)` and its Fourier symbol `Q/|k zhat+ell|^2`.
+- `PROVED_HERE`: `t=t'+epsilon tau(x)` gives `p'=-2epsilon Delta tau+...`, hence `tau=T_0[rho]` for a prescribed trace-momentum displacement `rho`.
+- `PROVED_HERE`: exact cancellation of mixed `h x tau` metric-curvature and extrinsic-curvature contributions.
+- `PROVED_HERE`: exact cancellation of pure `tau^2` slicing contributions.
 - `PROVED_HERE`: normal gauge transport generates a nonzero TT coefficient `[(1+v^2)/2]F`, equal to `3F/4` for `k=ell`, with no new homogeneous TT datum.
-- `REFUTED`: a raw second-order common-TT coefficient is invariant under the full local gauge atlas.
-- `PROVED_HERE`: the remaining second-order no-go test must be formulated on the full phase-space atlas, not on configuration metric coefficients alone.
+- `REFUTED`: raw second-order common-TT coefficient is invariant under the full local gauge atlas.
+- `PROVED_HERE`: remaining second-order no-go tests must use the full phase-space atlas, not configuration metric coefficients alone.
 - `OPEN`: source-dressed KG normal-atlas residual in the strict Born--Janus class.
