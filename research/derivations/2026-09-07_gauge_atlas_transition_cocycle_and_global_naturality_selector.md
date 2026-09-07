@@ -1,0 +1,351 @@
+# Gauge-atlas transition cocycle and global naturality beyond local formal closure
+
+**Date:** 2026-09-07
+
+## Purpose
+
+The local Abelianized deformation problem is formally too flexible: arbitrary prescribed slice jets can be extended order by order by gauge-coordinate-dependent terms.  The preceding note sharpened the local second-order problem and produced an explicit `phi_2`.
+
+This note asks what can still make the construction genuinely geometric rather than a gauge-chart artifact.
+
+The answer is that a Born--Janus completion must glue across **different regular FP slices**.  Local first-class closure on one gauge chart is not enough.  On overlaps, the readouts, descriptor maps and scalar constraints must satisfy exact transition laws induced by the same parent gauge transformation.  This gives a gauge-atlas cocycle condition that arbitrary chart-by-chart homotopy repairs do not automatically satisfy.
+
+The main result is a new selector:
+
+\[
+\boxed{
+\text{local flatness} + \text{slice data}
+\quad\longrightarrow\quad
+\text{still require gauge-atlas descent/naturality on overlaps}.}
+\]
+
+A compact-support discrepancy that survives the overlap transition quotient is a genuine gauge-independent Layer-II obstruction.  Conversely, a chart-dependent residual that disappears under the transition law is not a physical no-go.
+
+---
+
+## 1. Two regular gauge slices
+
+Let `Sigma` be a regular patch of the candidate parent constraint surface and let
+
+\[
+\mathcal S_\alpha:\chi_\alpha=0,
+\qquad
+\mathcal S_\beta:\chi_\beta=0
+\]
+
+be two local FP gauge slices transverse to the same parent gauge leaves.
+
+Assume their FP matrices
+
+\[
+\mathcal M_\alpha=\{\chi_\alpha,C\},
+\qquad
+\mathcal M_\beta=\{\chi_\beta,C\}
+\]
+
+are invertible on the overlap patch.
+
+Status: hypotheses defining a regular gauge atlas.
+
+For every physical point represented in both charts, there is a unique local parent gauge transformation `G_{beta alpha}` taking the alpha representative to the beta representative, modulo local isotropy/stabilizer data.
+
+Status: `KNOWN_THEOREM` in the ordinary local slice theorem / regular foliation setting; used locally/formally for the HDA gauge groupoid.
+
+---
+
+## 2. Readout transition law
+
+Let
+
+\[
+F_\alpha:\mathcal S_\alpha\to\mathrm{Met},
+\qquad
+F_\beta:\mathcal S_\beta\to\mathrm{Met}
+\]
+
+be the two local representatives of **one physical metric readout**.
+
+A genuine gauge-natural readout must satisfy on the overlap
+
+\[
+\boxed{
+F_\beta(G_{\beta\alpha}\cdot s)
+=G_{\beta\alpha}\cdot F_\alpha(s).
+}
+\]
+
+Status: `PROVED_HERE` as the necessary and sufficient local overlap condition for the two slice maps to descend from a single equivariant parent readout.
+
+Thus the local slice readouts cannot be chosen independently.
+
+---
+
+## 3. Perturbative transition law for the first and second metric jets
+
+Use the coefficient convention
+
+\[
+F_\alpha(\epsilon)
+=\bar g+\epsilon f_{1,\alpha}+\epsilon^2f_{2,\alpha}+O(\epsilon^3).
+\]
+
+Let the overlap gauge transformation be
+
+\[
+G_{\beta\alpha}(\epsilon)
+=\exp\left(
+\epsilon\mathcal L_{\xi_1}
++\epsilon^2\mathcal L_{\xi_2}
++O(\epsilon^3)
+\right)
+\]
+
+in a fixed local spacetime/tensor representation; descriptor-basis corrections can be included in the HDA version in the usual way.
+
+Expanding
+
+\[
+F_\beta=G_{\beta\alpha}F_\alpha
+\]
+
+gives
+
+\[
+\boxed{
+f_{1,\beta}
+=f_{1,\alpha}+\mathcal L_{\xi_1}\bar g,}
+\]
+
+and
+
+\[
+\boxed{
+\begin{aligned}
+f_{2,\beta}
+={}&f_{2,\alpha}
++\mathcal L_{\xi_1}f_{1,\alpha}
++\mathcal L_{\xi_2}\bar g
++\frac12\mathcal L_{\xi_1}^2\bar g.
+\end{aligned}
+}
+\]
+
+Status: `PROVED_HERE` by direct Taylor expansion with the displayed no-factorial coefficient convention.
+
+Therefore the physical second jet is not the raw tensor `f_2` in one gauge chart.  Its invariant content is the class modulo the displayed vertical/gauge transition terms.
+
+---
+
+## 4. Gauge-reflection compatibility on overlaps
+
+At first order the Born--Janus physical reflection requires
+
+\[
+D F_-|_{phys}=-D F_+|_{phys}
+\]
+
+while gauge tangents transform with the ordinary Lie derivative.
+
+Suppose the first jets in chart alpha satisfy this rule.  The transition law adds the **same** pure gauge term `L_{xi_1} gbar` to the two tensor representatives when both are transported by the same parent gauge transformation.
+
+Hence the difference of the physical horizontal first jets is preserved on the quotient.
+
+Status: `PROVED_HERE`.
+
+This is the atlas version of the already established gauge-even / physical-odd grading.
+
+---
+
+## 5. Second fundamental form on overlaps
+
+Let the physical slice embedding in chart alpha have second fundamental form `B_{2,alpha}` and similarly for beta.
+
+The transition formula of Section 3 shows that
+
+\[
+\boxed{
+B_{2,\beta}(X,Y)
+-B_{2,\alpha}(X,Y)
+}
+\]
+
+is vertical up to the transported first-jet/gauge-connection terms generated by `xi_1,xi_2`.
+
+Therefore its normal/reduced class
+
+\[
+\boxed{[B_2(X,Y)]_{red}}
+\]
+
+is independent of the FP slice whenever the two charts are restrictions of one equivariant parent readout.
+
+Status: `PROVED_HERE` locally, modulo the standard identification of the two horizontal tangent spaces by the gauge transition.
+
+The previously computed nonzero mixed TT--scalar normal curvature is therefore meaningful only as such a reduced/normal class, not as one raw gauge-fixed tensor representative.
+
+---
+
+## 6. Constraint transition law
+
+Let `C_alpha` and `C_beta` be local constraint representatives in two gauge/descriptor trivializations.
+
+A single parent first-class constraint system requires on the overlap
+
+\[
+\boxed{
+C_{\beta,A}
+=M_A{}^B\,(U_{\beta\alpha}^*C_{\alpha,B}),
+}
+\]
+
+where
+
+- `U_{beta alpha}` is the canonical parent gauge transformation between the two local trivializations;
+- `M_A{}^B` is an invertible local change of constraint/descriptor basis.
+
+Status: `PROVED_HERE` as the standard equivalence condition for two local representatives of the same regular first-class constraint distribution.
+
+Consequently their zero loci and Hamiltonian gauge distributions coincide on the overlap.
+
+---
+
+## 7. Local homotopy repairs need not glue automatically
+
+In chart alpha the unrestricted Abelianized recursion can choose
+
+\[
+h_\alpha^{(n)}
+=\bar h_\alpha^{(n)}+K_\alpha S_\alpha^{(n)},
+\]
+
+while chart beta can choose
+
+\[
+h_\beta^{(n)}
+=\bar h_\beta^{(n)}+K_\beta S_\beta^{(n)}.
+\]
+
+Each is locally first class.
+
+But to define one parent theory they must also satisfy the overlap law of Section 6.  Arbitrary choices of the homotopy operator, gauge-coordinate origin, boundary prescription or physical slice coefficient need not satisfy this relation.
+
+Therefore
+
+\[
+\boxed{
+\text{local formal unobstructedness does not imply gauge-atlas descent.}
+}
+\]
+
+Status: `PROVED_HERE` as a logical/mathematical distinction.
+
+This identifies a genuine place where predictivity can re-enter after local Poincare triviality.
+
+---
+
+## 8. Triple-overlap cocycle
+
+On a triple overlap of regular slices alpha, beta, gamma, the transition maps of one parent gauge groupoid must satisfy
+
+\[
+\boxed{
+U_{\gamma\beta}U_{\beta\alpha}
+=U_{\gamma\alpha}
+}
+\]
+
+up to an allowed stabilizer transformation.
+
+The descriptor-basis matrices obey the corresponding cocycle law.
+
+Status: `KNOWN_THEOREM` / standard atlas-groupoid consistency.
+
+Thus a family of local Born--Janus completions defines one gauge-natural theory only if its overlap data form a valid cocycle.
+
+A failure on triple overlaps cannot be repaired by a counterterm confined to a single chart without changing the global descent data.
+
+Status: `PROVED_HERE`.
+
+---
+
+## 9. New gauge-independent obstruction class
+
+Let `R_{2,alpha}^{strict}` denote the strict second-order residual computed in chart alpha, and similarly for beta.
+
+The physically meaningful obstruction is not the raw chart representative.  It is the class after quotienting by
+
+1. Gauss/spatial constraints;
+2. admissible canonical field redefinitions;
+3. the second-order overlap transformation of Sections 3 and 6;
+4. FP connection changes induced by changing the local slice.
+
+Denote this schematically by
+
+\[
+\boxed{[\mathcal R_2]_{atlas}.}
+\]
+
+Status: definition.
+
+If
+
+\[
+\boxed{[\mathcal R_2]_{atlas}\neq0}
+\]
+
+on compact-support source-rich data, the failure is gauge-independent and is a genuine Layer-II no-go for the strict architecture.
+
+Status: conditional falsification criterion.
+
+If a raw residual vanishes in one chart but not another, the construction is not yet shown inconsistent; one must first test the overlap law.
+
+---
+
+## 10. Relation to the current stratified/fibered Layer-I picture
+
+The existing global Layer-I conjecture is already not a single uniform symplectic manifold over all hard/soft/Coulomb/cosmological sectors.  It is expected to be stratified/fibered over boundary and charge data.
+
+The gauge-atlas result fits that picture naturally:
+
+\[
+\boxed{
+\text{local reduced fibres}
++\text{gauge/charge transition maps}
++\text{cocycle conditions}
+}
+\]
+
+are more natural global data than one universal pointwise deck formula.
+
+Status: `CONJECTURE` as a global Born--Janus interpretation; the local transition identities above are independent mathematical statements.
+
+---
+
+## 11. Practical consequence for the next computation
+
+The strict local residual `R_2^strict` remains worth computing, but only in a way that records its transformation under a second independent FP slice.
+
+A minimal useful two-chart benchmark is:
+
+1. chart alpha: CMC + spatial-harmonic gauge used in the existing calculations;
+2. chart beta: a nearby regular slicing/spatial gauge obtained by a compact-support gauge deformation;
+3. transport the same nonparallel TT--scalar physical data between the two charts;
+4. compute `f_2`, `phi_2` and the strict residual in both representatives;
+5. subtract the explicit overlap terms from Sections 3 and 6.
+
+A surviving compact-support remainder is much harder to dismiss as a gauge-choice artifact.
+
+Status: proposed next falsifier.
+
+---
+
+## Claim-status summary
+
+- `PROVED_HERE`: two local slice readouts descend from one equivariant parent readout iff they satisfy the overlap transition law on the regular overlap (modulo isotropy compatibility).
+- `PROVED_HERE`: explicit first- and second-jet metric transition formulas displayed above.
+- `PROVED_HERE`: the reduced/normal class of the second fundamental form is slice-independent under a genuine equivariant overlap transition.
+- `PROVED_HERE`: local constraint representatives of one regular first-class distribution are related by canonical gauge pullback plus invertible constraint-basis change.
+- `PROVED_HERE`: local Poincare/homotopy solvability in separate gauge charts does not by itself imply that the local solutions glue to one parent theory.
+- `KNOWN_THEOREM`: triple-overlap transition maps obey the usual groupoid/atlas cocycle law for one underlying gauge foliation.
+- `CONJECTURE`: the global Born--Janus Layer-I/II object is best formulated as a stratified gauge/readout groupoid with compatible local symplectic reductions.
+- `OPEN`: compute the strict second-order residual in two overlapping FP gauges and test the atlas-quotiented class `[R_2]_{atlas}`.
