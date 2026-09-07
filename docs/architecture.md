@@ -1,16 +1,16 @@
 # Architecture canonique candidate
 
-**Mise à jour : 2026-09-06**
+**Mise à jour : 2026-09-07**
 
-## 1. Principe fondamental de la completion candidate
+## 1. Principe fondamental
 
-Le programme minimal conserve :
+La completion candidate conserve :
 
 \[
 \boxed{\text{one gravitational phase space / no second independent spin-2 pair}.}
 \]
 
-Deux métriques physiques sont reconstruites à partir du même état :
+Deux métriques physiques sont reconstruites depuis le même état :
 
 \[
 \boxed{g_+[z],\qquad g_-[z].}
@@ -22,623 +22,468 @@ Deux matières indépendantes restent minimales dans leurs propres métriques :
 \boxed{S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].}
 \]
 
-Le signe Janus linéaire vient des Jacobiennes opposées des reconstructions sur le tangent physique :
+Le signe Janus linéaire vient du tangent des readouts sur le **quotient physique** :
 
 \[
-\boxed{Dg_-=-Dg_+}
+\boxed{Dg_-|_{phys}=-Dg_+|_{phys},}
 \]
 
 et non d'un second kinetic spin-2 négatif.
 
-Cette architecture est une completion candidate dérivée ici, pas `SOURCE_JANUS`.
+Les cross-sources viennent exclusivement par chain rule :
+
+\[
+\boxed{(Dg_+)^\dagger T_+ +(Dg_-)^\dagger T_- .}
+\]
+
+Architecture globale : `CONJECTURE`.
 
 ---
 
-## 2. Fork source désormais explicite : 2015 versus 2024
+## 2. Distinction stricte avec Janus publié
 
-Le corpus Janus audité contient deux architectures variationnelles distinctes qu'il ne faut plus confondre.
+### 2015
 
-### 2015 constrained bivariation
-
-La règle anti-diagonale sur les variations des métriques inverses appartient à la source historique. Si elle est interprétée comme une vraie restriction holonome `g_-=F[g_+]`, la variation restreinte produit une seule équation projetée par chain rule :
+La bivariation anti-diagonale est `SOURCE_JANUS`. Interprétée comme vraie restriction holonome, elle donne une seule équation projetée :
 
 \[
-\boxed{E_+ + DF^\dagger E_-=0.}
+\boxed{E_+ +DF^\dagger E_-=0.}
 \]
 
-Pour le tangent anti-diagonal, cela devient schématiquement
+`PROVED_HERE` pour cette chain rule.
 
-\[
-\boxed{E_+-E_-=0.}
-\]
+### 2024 EPJC
 
-et ne donne pas deux équations d'Euler indépendantes.
+Le papier 2024 varie deux métriques indépendamment et contient deux termes Einstein–Hilbert ; il choisit `kappa=-1` pour les lois newtoniennes visées.
 
-Status : structure `PROVED_HERE`; chain rule kernel-checked in Lean.
-
-### 2024 EPJC action
-
-L'action 2024 contient deux secteurs Einstein–Hilbert et varie explicitement `g` et `\bar g` indépendamment. Elle choisit `\kappa=-1` pour obtenir les signes d'interaction newtoniens visés.
-
-Status : `SOURCE_JANUS`.
+`SOURCE_JANUS`.
 
 Donc :
 
 \[
-\boxed{\text{latest published 2024 architecture} \neq \text{our one-parent completion}.}
+\boxed{\text{published 2024 architecture}\neq\text{our one-parent completion}.}
 \]
 
-Toute réduction 2024 vers un seul graviton exige un mécanisme supplémentaire explicite de dégénérescence/contrainte/gauge. Ce mécanisme n'est pas identifié dans la source auditée.
+Aucun mécanisme Hamiltonien audité dans la source ne supprime explicitement une seconde direction TT indépendante.
 
 ---
 
-## 3. Deux couches de la completion candidate
+## 3. Deux couches conceptuelles
 
-### Layer I — reduced/fibered Born-Janus geometry
+### Layer I — reduced/fibered physical geometry
 
-Le candidat global est une famille de reduced phase spaces :
+Le sheet map agit sur les physical/reduced data. Les hard, scalar cosmological, Coulomb/soft et boundary blocks ne portent pas nécessairement le même caractère simple. La structure globale est probablement stratified/fibered.
 
-\[
-\boxed{\pi:\mathfrak P\to\mathcal B.}
-\]
+Existence globale : `CONJECTURE`.
 
-Les fibres portent les physical canonical data appropriées au stratum considéré. Le sheet map est fibered :
+### Layer II — parent gauge/Hamiltonian lift
 
-\[
-\boxed{\mathfrak J(b,x)=(j_Bb,J_bx),}
-\]
+Chercher une seule structure Diff/Lorentz/HDA parentale dont la réduction redonne Layer I, avec source chain-rule et sans seconde paire spin-2.
 
-avec anti-symplecticité lorsque la fibre concernée l'exige :
-
-\[
-\boxed{J_b^*\Omega_{j_Bb}=-\Omega_b.}
-\]
-
-Localement : plusieurs `PASS / PROVED_HERE`. Existence globale : `CONJECTURE`.
-
-### Layer II — parent local/nonlocal covariant lift
-
-Chercher une unique structure Diff/Lorentz/HDA dont la réduction redonne Layer I et les chain-rule backreactions.
-
-Les classes locales régulières testées sont maintenant très fortement contraintes ; aucun candidat local explicite ne survit encore à tous les tests.
+C'est la frontière P0.
 
 ---
 
-## 4. Hard TT fibre
+## 4. Gauge-even / physical-odd splitting
 
-Sur le hard TT reduced phase space,
+Sur un regular gauge patch, définir le full FP operator
 
 \[
-\Omega_h=\langle\delta P\wedge\delta Q\rangle,
+\mathcal M^\alpha{}_A=\{\chi^\alpha,C_A\}
 \]
 
-le map linéaire est
+et
 
 \[
-\boxed{J_h(Q,P)=(-UQ,+UP),}
-\]
-
-avec `U` le relabeling PT/antipodal des modes.
-
-Donc
-
-\[
-\boxed{J_h^*\Omega_h=-\Omega_h.}
-\]
-
-`PROVED_HERE`.
-
-Le momentum canonique ne porte pas le même signe que sa configuration : ne jamais imposer un antipode `-I` sur toute la paire.
-
----
-
-## 5. Hard nonlinear reconstruction
-
-Sur un perturbative two-boundary patch :
-
-\[
-\boxed{\mathscr J_{+-}=W_A R_0W_R^{-1}.}
-\]
-
-Les nonlinear common corrections sont forcées/reconstruites, pas de nouvelles données homogènes.
-
-Avec
-
-\[
-E(h)=Dh+\frac12B(h,h)+\cdots,
-\]
-
-le premier common hard est nonlocal/Møller :
-
-\[
-\boxed{\widehat J(h)=-h-G_SB(h,h)+O(h^3).}
-\]
-
-La chain-rule source prend le pattern :
-
-\[
-\boxed{\text{linear difference} + \text{first nonlinear common reaction sum}.}
-\]
-
-Status : `PROVED_HERE` sur le patch hard testé.
-
----
-
-## 6. Cosmological scalar fibre : coupled gravity+matter reduced object
-
-Le scalar cosmological fibre ne doit pas être traité comme une pure-gravity fibre.
-
-Pour une matière dust+radiation, un seul secteur possède deux paires scalaires matière. Avec deux secteurs indépendants :
-
-\[
-\boxed{4\text{ matter pairs},\qquad 0\text{ scalar graviton pairs}.}
-\]
-
-Sur un exact neutral symmetric background :
-
-\[
-\boxed{\xi_D=(\xi_+-\xi_-)/\sqrt2}
-\]
-
-est le bloc gravitationnellement actif et
-
-\[
-\boxed{\xi_S=(\xi_++\xi_-)/\sqrt2}
-\]
-
-est gravity-neutral au quadratique.
-
-La scalar fibre pertinente est donc une **coupled reduced gravity+matter fibre**.
-
-Status : `PROVED_HERE` sur le benchmark neutre.
-
----
-
-## 7. Healthy scalar common second jet
-
-Le family benchmark est
-
-\[
-\boxed{g_\pm=\bar g\pm h+\mu h\bar g^{-1}h+O(h^3).}
-\]
-
-Le full pure-radiation spectral test et le dust/radiation transition donnent :
-
-\[
-\boxed{\mu>3/2}
-\]
-
-comme explicit healthy region dans la famille testée.
-
-Dans cette région :
-
-- no lapse/shift scalar pole ;
-- positive radiation kinetic coefficient ;
-- positive radiation Sturm-Liouville potential ;
-- regular dust density auxiliary sector ;
-- correct mode count ;
-- smooth finite dust/radiation transfer ;
-- no new scalar gravitational pair.
-
-Verdict :
-
-\[
-\boxed{\texttt{PASS: nontrivial scalar multi-era Layer-I patch.}}
-\]
-
-No uniqueness of `mu` is claimed.
-
----
-
-## 8. Preferred explicit readout chart
-
-Le représentant actuel le plus propre est le dressed exponential :
-
-\[
-\boxed{
-g_\pm
-=\bar g\exp(\pm X+\nu X^2),
+Q=\mathcal M^{-1}D\chi,
 \qquad
-\nu=\mu-1/2>1.
-}
-\]
-
-Benchmark central :
-
-\[
-\boxed{\mu=2,\qquad \nu=3/2.}
-\]
-
-Donc
-
-\[
-\boxed{
-g_\pm
-=\bar g\exp\left(\pm X+\frac32X^2\right).}
-\]
-
-Algebraic properties `PROVED_HERE` :
-
-- exact sheet exchange `X->-X` ;
-- linear odd tangent ;
-- healthy scalar quadratic coefficient ;
-- no finite matrix-exponential pole ;
-- metric nondegeneracy ;
-- Lorentzian signature preservation for real `gbar`-self-adjoint `X`.
-
-Preferred full nonlinear status : `CONJECTURE`.
-
----
-
-## 9. Reconstructed dynamic soldering
-
-Strict midpoint reciprocity
-
-\[
-\boxed{g_-=\bar g g_+^{-1}\bar g}
-\]
-
-forces `mu=1/2` and fails the primitive scalar kinetic test.
-
-Therefore fixed midpoint strict inverse-soldering as scalar dynamics is `REFUTED`.
-
-Mais l'identité plus générale
-
-\[
-\boxed{g_-=s^Tg_+^{-1}s}
-\]
-
-survit exactement avec a reconstructed even soldering.
-
-Pour le dressed exponential :
-
-\[
-\boxed{s=\bar g\exp(\nu X^2).}
+H=I-RQ.
 \]
 
 Alors
 
 \[
-\boxed{Ds_0=0,}
+QR=I,\qquad HR=0.
 \]
 
-et `s` ne modifie pas le Janus odd tangent linéaire.
-
-Il n'a aucune paire canonique indépendante :
+Le linear physical reflection est
 
 \[
-\boxed{s=s[X].}
+\boxed{\Gamma=I-2H=2RQ-I.}
 \]
 
-Status : `PROVED_HERE` kinematically.
+Il fixe les directions de jauge et renverse les tangents physiques horizontaux.
 
-Ainsi la bonne distinction est :
+Le coeur abstrait gauge-reflection/source-difference est `PROVED_HERE` et partiellement Lean kernel-checked.
+
+---
+
+## 5. Pourquoi la nonlocalité spatiale est requise
+
+Le regular finite-jet same-slice route est fermée : continuité régulière au voisinage `k=0`, one-Diff gauge-even requirement et exact TT oddness sont incompatibles.
 
 \[
-\boxed{\text{fixed/free soldering REFUTED; reconstructed even soldering viable in Layer I}.}
+\boxed{\texttt{REFUTED: regular finite-jet same-slice one-ADM exact gauge-even/TT-odd readout}.}
+\]
+
+La sortie minimale est donc un slice projector elliptique/pseudodifférentiel. La dépendance en momenta **physique horizontale** est fortement contrainte par les mixed-source brackets ; la dépendance en momenta survivante doit rester verticale dans le FP/normal pull-over.
+
+---
+
+## 6. Physical slice readout et full FP extension
+
+Le physical spatial readout est défini sur la slice réduite/gauge-fixed, idéalement configuration-only en reduced Darboux coordinates.
+
+Sa first-order equivariant extension est
+
+\[
+\boxed{D\mathscr E=DF_S H+KQ.}
+\]
+
+Ainsi, pour une pure gauge tangent `R[epsilon]`,
+
+\[
+\boxed{D\mathscr E[R[\epsilon]]=K[\epsilon].}
+\]
+
+`PROVED_HERE` sur le regular local patch.
+
+Le nonlocal slice Jacobian n'agit donc pas directement sur les directions verticales ; les frozen-extension commutators ne doivent pas être confondus avec un physical horizontal defect.
+
+---
+
+## 7. Full FP normal coordinate et descriptor map
+
+Définir
+
+\[
+Y^A=(\mathcal M^{-1})^A{}_{\alpha}\chi^\alpha.
+\]
+
+Sur la normalized slice :
+
+\[
+\boxed{Y|_S=0,\qquad \{Y^A,C[\epsilon]\}|_S=\epsilon^A.}
+\]
+
+Le scalar component `T=Y^0` est le full coupled normal FP clock.
+
+Le correct objet de reconstruction est donc
+
+\[
+\boxed{(g_-[z],\Phi_{-,z}),}
+\]
+
+pas `g_-` seul.
+
+Pour un pure-normal descriptor, la structure locale est
+
+\[
+\Phi(N,0)=
+\left(
+\lambda N+T\mathcal L_\lambda[N],
+N\mathcal D_a^{ij}\partial_jT
+\right),
+\]
+
+avec
+
+\[
+\mathcal D_a^{ij}=\lambda^2q_-^{ij}-q_+^{ij}.
+\]
+
+Sur la slice, le lapse et shift reactions réparent exactement le normal-normal descriptor/HDA mismatch.
+
+`PROVED_HERE` au niveau descriptor sur la normalized gauge slice.
+
+---
+
+## 8. Deck straightening et metric embedding
+
+Le deck abstrait peut être localement straightened près d'un fixed point :
+
+\[
+\boxed{JX=-X}
+\]
+
+(`KNOWN_THEOREM` en dimension finie ; usage field-theory local seulement).
+
+La nonlinéarité est portée par l'embedding métrique :
+
+\[
+\boxed{g_\pm=\mathcal E(\pm X).}
+\]
+
+Avec
+
+\[
+\mathcal E(X)=\bar g+LX+\frac12\mathcal B_2(X,X)+\frac16\mathcal B_3(X,X,X)+\cdots,
+\]
+
+les jets pairs produisent le common sector et les impairs le relative sector.
+
+Source parity by chain rule : différence / somme / différence / ...
+
+`PROVED_HERE` perturbativement.
+
+---
+
+## 9. Second fundamental form et mixed TT–scalar block
+
+Le normal second jet du readout est fixé par le nonlinear constraint/gauge manifold :
+
+\[
+\boxed{P_N\mathcal B_2(X,Y)=-A_N^{-1}P_{RanA}F_{gg}^{(2)}[LX,LY].}
+\]
+
+Sur un flat time-symmetric nonparallel TT–scalar benchmark :
+
+\[
+R_{TS}^{(2)}
+=-\Psi_\ell[T_{AB}\ell_A\ell_B]
+\frac{2k^2+k\ell_z+2\ell^2}{\ell^2}
+ e^{i(k\hat z+\ell)\cdot x}.
+\]
+
+Donc
+
+\[
+\boxed{\mathcal B_2^{TT,S,N}\neq0}
+\]
+
+génériquement.
+
+Le common correction est elliptique/pseudodifférentiel order zero, sans nouvelle homogeneous scalar pair lorsque boundary/zero mode est fixé.
+
+`PROVED_HERE` sur le benchmark.
+
+`REFUTED` : universal block-diagonal `B_2^{TT,S}=0`.
+
+---
+
+## 10. DeWitt anchor : sous-classe seulement
+
+L'anti-cotangent lift d'une configuration involution reste un valid reduced anti-symplectic construction.
+
+Mais l'équation
+
+\[
+DF\,\mathbb G\,DF^\dagger=-\lambda\mathbb G_-
+\]
+
+est nécessaire seulement si l'on impose en plus une **autonomous minus ADM kinetic law** avec anti-cotangent momentum et sans FP gauge-return.
+
+`REFUTED` : cette DeWitt anchor condition est universellement nécessaire à toute completion one-parent full-FP.
+
+Les pointwise DeWitt inversion/rigidity theorems restent valides dans leur strong-anchor subclass.
+
+---
+
+## 11. Intrinsic matter HDA
+
+Chaque own-sheet minimally coupled canonical matter sector satisfait son exact own-metric HDA.
+
+Pour physical readouts configuration-only en reduced coordinates, les cross-sheet reduced matter brackets sont nuls par canonical independence et absence de physical `P` dependence.
+
+Le second-order intrinsic matter source `{H_1,H_1}` est `delta_0`-exact modulo spatial Diff : il est le Taylor coefficient de l'exact own-metric HDA.
+
+`PROVED_HERE` dans la classe déclarée.
+
+Donc l'intrinsic matter algebra n'est pas le Layer-II obstruction recherché.
+
+---
+
+## 12. Premier parent deformation cocycle explicite
+
+Prendre
+
+\[
+\boxed{f_1=-2H(q-\bar q).}
+\]
+
+Alors à `epsilon=1`, le tangent du minus spatial readout est
+
+\[
+\boxed{Dq_- =\Gamma=I-2H.}
+\]
+
+Le first descriptor correction est
+
+\[
+\boxed{\phi_1(N,0)=\bigl(\ell_1N+T X_N\ell_1,\;N d_1^{ij}\partial_jT\bigr),}
+\]
+
+avec
+
+\[
+\boxed{d_1^{ij}=2\ell_1q^{ij}-q^{ik}(f_1)_{kl}q^{lj}.}
+\]
+
+Le explicit first constraint deformation est
+
+\[
+\boxed{C_1[u]=\langle D_q\widehat C_-^m[u],f_1\rangle+\widehat C_-^m[\phi_1u].}
+\]
+
+Sur le local regular FP patch, normal-normal, spatial-normal et spatial-spatial first deformation equations close sous les assumptions déclarées :
+
+\[
+\boxed{\delta_0C_1=0}
+\]
+
+modulo parent spatial/structure-function representative.
+
+`PROVED_HERE` dans cette classe locale.
+
+C'est le first explicit parent deformation cocycle du projet.
+
+---
+
+## 13. Pourquoi unrestricted closure ne suffit pas
+
+Dans un regular finite-dimensional Abelianized model,
+
+\[
+C_A^{(0)}=P_A,
+\qquad
+C_A=P_A+h_A(T,Q,P),
+\]
+
+first-class flatness est
+
+\[
+\boxed{\partial_Ah_B-\partial_Bh_A=\{h_A,h_B\}_{phys}.}
+\]
+
+Pour `h^(1)` T-independent, le second-order source
+
+\[
+F_{AB}^{(2)}=\{h_A^{(1)},h_B^{(1)}\}_{phys}
+\]
+
+admet le repair local
+
+\[
+\boxed{h_A^{(2)}=\frac12T^B F_{BA}^{(2)}.}
+\]
+
+`PROVED_HERE` dans le finite-dimensional Abelianized model.
+
+Poincare homotopy + Hamiltonian Jacobi/Bianchi donnent une formal recursive repair sous les regularity assumptions.
+
+Donc :
+
+\[
+\boxed{\texttt{REFUTED: unrestricted local first-class closure alone is a predictive selector}.}
+\]
+
+Cela ne prouve pas une full field-theory completion ; cela montre que le critère est trop faible si l'on autorise arbitrary clock-dependent counterterms.
+
+---
+
+## 14. Geometric relative deformation class
+
+Définir la classe admissible `C_geom` :
+
+- metric readout Taylor jets ;
+- full FP-equivariant extension ;
+- geometric descriptor pull-over ;
+- existing parent gravitational variables ;
+- two own-sheet minimally coupled matters ;
+- no extra canonical pair.
+
+Le second-order equation est
+
+\[
+\boxed{\delta_0C_2=-\frac12[C_1,C_1]_{def}.}
+\]
+
+Le vrai obstruction class est
+
+\[
+\boxed{[S_2]_{geom}=S_2\mod\delta_0(C_{geom}^{(2)}).}
+\]
+
+Un unrestricted homotopy repair n'est acceptable que s'il appartient réellement à cette classe géométrique.
+
+### Minimal geometric `C_2` ansatz
+
+\[
+\begin{aligned}
+C_2^{geom}[u]
+={}&\frac12\langle D_q^2\widehat C_-^m[u][f_1,f_1]\rangle
++\langle D_q\widehat C_-^m[u],f_2\rangle\\
+&+\langle D_q\widehat C_-^m[\phi_1u],f_1\rangle
++\widehat C_-^m[\phi_2u]
++C_{2,G/FP}^{geom}[u].
+\end{aligned}
+\]
+
+`CONJECTURE` as the minimal second-order completion class.
+
+---
+
+## 15. Current P0 falsifier
+
+Calculer explicitement
+
+\[
+\boxed{S_2=-\frac12[C_1,C_1]_{def}}
+\]
+
+sur un source-rich nonparallel TT–scalar benchmark.
+
+Construire :
+
+1. l'unrestricted local homotopy repair `C_2^{hom}` ;
+2. le geometric candidate space `C_2^{geom}` à partir de `f_2`, `phi_2`, chain-rule matter terms et allowed gravity/FP pieces.
+
+Puis tester
+
+\[
+\boxed{C_2^{hom}\stackrel{?}{\sim}C_2^{geom}}
+\]
+
+modulo vertical/spatial constraints et admissible field redefinitions.
+
+Un compact-support witness avec
+
+\[
+\boxed{S_2\notin\delta_0(C_{geom}^{(2)})}
+\]
+
+est le Layer-II no-go décisif actuel.
+
+Un explicit geometric `C_2` qui résout l'équation serait au contraire la première genuine second-order parent-scalar construction.
+
+---
+
+## 16. Historical source laws and strong-field benchmarks
+
+Les dust/radiation `V,W`, Kerr charge grading et autres formules publiées restent `SOURCE_JANUS` lorsqu'elles proviennent des sources primaires. Elles sont des benchmarks, pas des identities imposées a priori à la one-parent completion.
+
+Le JSG grading reste :
+
+\[
+\boxed{P^\mu\ \text{odd sous PT},\qquad J^{\mu\nu}\ \text{even}.}
 \]
 
 ---
 
-## 10. FLRW radiation / dust relation
+## 17. Formal verification
 
-La published radiation branch reste un benchmark fort :
+Lean kernel-checked structural subclaims actuels :
 
-\[
-\boxed{a^2=u^2+D,\qquad b^2=u^2-D.}
-\]
+- constrained variation chain rule ;
+- TT kinetic sign/rank-one algebraic witnesses ;
+- gauge-grading witness ;
+- flat Bianchi nonuniqueness witness ;
+- gauge connection reflection/source-difference theorem.
 
-Dans `q=a^2`, le fold homogène est affine.
-
-Mais l'inhomogeneous constrained scalar sector exige un common second jet nonzero pour la stabilité. Donc :
-
-\[
-\boxed{\text{homogeneous affine fold}\not\Rightarrow\text{zero scalar common Hessian}.}
-\]
-
-Status : `PROVED_HERE`.
-
-Le dust active scalar possède un long-range logarithmic/Dollard asymptotic et peut être fortement amplifié vers le passé. Ce n'est pas un nouveau graviton.
+Les full FP, mixed second fundamental form, explicit `C_1` et relative-cohomology results restent human `PROVED_HERE`.
 
 ---
 
-## 11. Une seule Diff/Lorentz parentale
+## 18. QFT
 
-Layer II doit toujours avoir une seule Diff/Lorentz parentale.
-
-Gauge directions et physical odd directions ne portent pas le même grading. Un global scalar sign sur tout le readout est `REFUTED`.
-
-Le JSG reste benchmark source :
-
-\[
-\boxed{P^\mu\text{ odd sous PT},\qquad J^{\mu\nu}\text{ even}.}
-\]
-
----
-
-## 12. Regular finite-jet same-slice grading no-go
-
-Autour d'un fond ADM plat time-symmetric, un readout régulier same-slice a un symbole continu à `k=0`.
-
-Une seule Diff parentale force les deux readouts à reproduire le même tangent de jauge. La continuité force donc le même opérateur identité sur les directions de jauge à `k=0`.
-
-Un exact TT-odd tangent exige simultanément l'opposition des deux readouts sur un témoin TT non nul pour `k != 0`. En prenant `k -> 0`, on obtient la contradiction.
-
-Le coeur explicite diagonal de cette preuve est kernel-checked in Lean (`BornJanus/GaugeGradingWitness.lean`).
-
-Verdict :
-
-\[
-\boxed{\texttt{REFUTED: regular finite-jet same-slice one-ADM-pair realization with one Diff and exact TT-odd tangent}.}
-\]
-
-La dépendance régulière à `p/K` ne sauve pas cette classe car le témoin peut être pris à `p=0`.
-
----
-
-## 13. Local HDA obstruction — configuration-only
-
-Deux independent minimally coupled matter metrics with configuration-only ADM readouts under one HDA donnent :
-
-\[
-\boxed{\ell_+^2q_+^{ij}=\ell_-^2q_-^{ij}.}
-\]
-
-Le relative tangent devient conformal/pure trace et un odd TT nonzero est impossible.
-
-Status : `REFUTED` pour la desired completion dans cette classe.
-
----
-
-## 14. Local HDA obstruction — momentum-dependent
-
-Une momentum/extrinsic-curvature dependence évite le premier cone theorem, mais le 2PM common response impose un symmetric nonlocal mixed-stress kernel.
-
-Les regular pure-gravity second-class corrections testées sont skew et ne peuvent le supprimer.
-
-Status : `REFUTED` dans la regular additive class testée.
-
----
-
-## 15. Non-additive matter ne fournit pas une nouvelle route
-
-Pour un local parent scalar matter density
-
-\[
-F(z;C_+,C_-),
-\]
-
-l'exact independent minimal flow de `+` est multiplié par
-
-\[
-F_+=\partial F/\partial C_+.
-\]
-
-Source-rich independence exige qu'il ne dépende pas de `C_-` :
-
-\[
-\boxed{F_{+-}=0.}
-\]
-
-Puis exact standard minimality impose affine dependence in each `C_sigma`.
-
-Donc le système retombe dans l'additive/readout-lapse class.
-
-Status : `REFUTED` comme generic new HDA repair sous ces hypothèses.
-
----
-
-## 16. Matter-dependent metric readout ne fournit pas une nouvelle route générique
-
-Si
-
-\[
-g_\sigma=g_\sigma[z,\psi],
-\]
-
-la variation matière contient
-
-\[
-\boxed{(D_\psi g_\sigma)^\dagger T_\sigma}
-\]
-
-et éventuellement des cross-sector force terms.
-
-Exact source-rich independent minimality exige donc que la matter dependence source-visible soit trivial/pure-gauge/EOM-proportional ou seulement global/superselected.
-
-Status : `REFUTED` comme generic local repair.
-
----
-
-## 17. Direct cross-matter action obstruction
-
-Le secteur d'interaction 2024 ne peut pas être complété arbitrairement par un terme local dépendant directement de la matière opposée sans re-tester ses équations de mouvement.
-
-Pour un KG canonique, si le terme d'interaction conserve le même espace de solutions via
-
-\[
-E_{int}=A(x)E_{KG},
-\]
-
-avec `A` zeroth-order, Helmholtz impose
-
-\[
-[A,E_{KG}]=0,
-\]
-
-et donc `\nabla A=0` sur un patch connexe. La dépendance matière survivante est alors un multiple constant de l'action minimale et ne peut fournir une source vers la métrique indépendante opposée.
-
-Verdict : `REFUTED` pour cette classe locale directe.
-
-La chain rule du one-parent system ne rencontre pas cette obstruction :
-
-\[
-\boxed{\delta_z S_m^-=(Dg_-)^\dagger T_-}. 
-\]
-
----
-
-## 18. Bianchi n'est pas un sélecteur unique d'interaction
-
-Le 2024 EPJC affirme que le tenseur d'interaction manquant est imposé/déterminé par les identités de Bianchi.
-
-Or l'équation de divergence possède un noyau non trivial. Sur Minkowski, pour `k` dans le plan `t-z`, le tenseur
-
-\[
-X_{xx}=a,\qquad X_{yy}=-a
-\]
-
-est non nul pour `a\neq0` et satisfait
-
-\[
-k_\mu X^{\mu\nu}=0.
-\]
-
-Donc si `X_0` a la divergence requise, `X_0+X` a exactement la même divergence.
-
-Verdict :
-
-\[
-\boxed{\texttt{REFUTED: Bianchi alone uniquely determines the full interaction tensor}.}
-\]
-
-Une origine actionnelle exige en plus les conditions de Helmholtz / inverse-variational integrability.
-
----
-
-## 19. Two-EH `kappa=-1` TT fork and minimal repair
-
-Sous l'hypothèse auditée que les interactions non spécifiées ne contiennent pas de terme pure-gravity two-derivative modifiant le principal TT block, le 2024 displayed kinetic Hessian se réduit abstraitement à
-
-\[
-\boxed{K_0=\operatorname{diag}(A,-B),\qquad A,B>0.}
-\]
-
-Ce bloc est non dégénéré et indéfini. Cette algèbre est Lean kernel-checked.
-
-Une interaction sans dérivées ne change pas cette Hessienne de vitesses.
-
-Pour n'avoir qu'un seul TT kinetic pair, il faut une dégénérescence réelle. Le benchmark minimal est
-
-\[
-\boxed{K_{rel}=\lambda\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad \lambda>0.}
-\]
-
-Le common mode `(1,1)` est alors dans le noyau et le relative `(1,-1)` est le mode sain propagatif.
-
-Le source split est
-
-\[
-\boxed{
- h_+T_+ + h_-T_-
-=\frac{h_C}{\sqrt2}(T_++T_-)
-+\frac{h_R}{\sqrt2}(T_+-T_-)
-}
-\]
-
-à normalisation conventionnelle. Le relative porte le signe Janus souhaité.
-
-Mais supprimer simplement le common impose `T_++T_-=0`; il faut le reconstruire, le rendre auxiliaire, ou fournir une contrainte/gauge cohérente.
-
-Cette réparation n'est pas `SOURCE_JANUS`; c'est une completion candidate.
-
----
-
-## 20. Current local Layer-II frontier
-
-Aucune des regular local classes explicitement testées ne réalise simultanément :
-
-\[
-\boxed{\text{one graviton + one HDA + odd TT + healthy scalar second jet + two exact-minimal independent matters}.}
-\]
-
-Ce n'est pas encore un theorem universel sur toute local field theory.
-
-Routes réellement ouvertes :
-
-- singular/irregular constraint conversion avec nouveau DOF count ;
-- genuinely nonlocal/history-dependent parent scalar generator ;
-- BV/Peierls/boundary-defined lift ;
-- explicit rank-one derivative/constraint repair of the 2024 two-EH sector ;
-- relaxation explicite d'une hypothèse centrale.
-
----
-
-## 21. Fully reduced variational possibility
-
-Une action reduced reste une possibility cohérente :
-
-\[
-\boxed{
-S_{red}=S_G^{red}[y]
-+S_m^+[\mathscr E_+[y],\psi_+]
-+S_m^-[\mathscr E_-[y],\psi_-].}
-\]
-
-Layer I indique désormais qu'un nontrivial quadratic cosmological realization existe.
-
-Global differentiability/existence : `CONJECTURE`.
-
-Un local parent n'est pas garanti.
-
----
-
-## 22. Formal verification layer
-
-The project status taxonomy remains unchanged. Machine checking is supporting evidence, not a new status.
-
-Lean kernel-checked structural subclaims currently include:
-
-- constrained graph variation / anti-diagonal projected variation;
-- abstract `diag(A,-B)` TT determinant and sign witnesses;
-- rank-one relative target and common kernel;
-- common/relative source decomposition;
-- explicit regular gauge-even / TT-odd witness contradiction.
-
-The flat Bianchi nonuniqueness witness is also formalized; only a green CI for the current file version licenses the phrase `Lean kernel-checked` for that subclaim.
-
-Lean does not certify the mapping from the full published action to all physical assumptions; that remains a source/tensor/Hamiltonian audit.
-
----
-
-## 23. Historical Janus source laws
-
-Les facteurs historiques `V,W` restent `SOURCE_JANUS` quand ils sont publiés.
-
-Ils sont traités comme benchmarks on-shell, pas comme exact nonlinear identities obligatoires de la one-phase-space completion.
-
-Plusieurs local rescue attempts correspondants sont déjà `REFUTED`.
-
----
-
-## 24. P0 actuel
-
-La priorité n'est plus de chercher encore un nouveau scalar coordinate au hasard.
-
-Elle est :
-
-\[
-\boxed{\text{construct or refute the one-parent scalar/Hamiltonian lift}.}
-\]
-
-Benchmark à reproduire :
-
-\[
-\boxed{g_\pm=\bar g\exp(\pm X+\tfrac32X^2)}
-\]
-
-avec reconstructed
-
-\[
-\boxed{s=\bar g e^{\frac32X^2},}
-\]
-
-TT odd tangent, one gravitational phase space, two independent minimal matters, et une unique gauge/Diff structure.
-
-Equivalent fork if one starts from the 2024 two-metric action: exhibit explicitly the rank-one/constraint mechanism that reduces the two principal metric directions to one physical gravitational pair without spoiling source-rich matter minimality.
-
----
-
-## 25. QFT
-
-Paused. Aucun résultat quantique n'est déduit des PASS classiques réduits.
+Paused until the geometric relative classical constraint problem is resolved. Aucun PASS classique réduit n'est promu en conclusion sur vacuum stability, unitarity ou soft-graviton consistency.
