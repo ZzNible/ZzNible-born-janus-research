@@ -1,10 +1,10 @@
 # STATUS — Born–Janus
 
-**Date canonique : 2026-09-07**
+**Date canonique : 2026-09-08**
 
 ## État en une phrase
 
-La piste survivante est désormais beaucoup plus précise : **un seul phase space gravitationnel / deux métriques physiques induites / deux matières own-sheet indépendantes / une seule Diff-Lorentz parentale / readout physique spatialement pseudodifférentiel / dépendance en momenta confinée au retour de jauge FP**. Les classes locales finite-jet simples restent réfutées. Un premier cocycle parent explicite `C_1` a été construit sur un patch FP régulier et passe l’équation de déformation au premier ordre sous ses hypothèses. Mais l’abélianisation locale montre que la fermeture first-class non restreinte est formellement trop flexible : le vrai P0 est maintenant la **cohomologie relative dans la classe géométrique Born–Janus**, c.-à-d. déterminer si le second ordre peut être réalisé par les mêmes readouts/FP/minimal-matter, sans contre-termes arbitraires dépendant du clock et sans nouvelle paire canonique.
+La piste survivante reste **un seul phase space gravitationnel / deux métriques physiques induites / deux matières own-sheet indépendantes / une seule Diff-Lorentz parentale / readout physique spatialement pseudodifférentiel / aucune seconde paire spin-2**. Le premier cocycle `C_1` passe localement. Les derniers calculs ont toutefois montré que « dépendre seulement des coordonnées FP » ne sélectionne pas une extension nonlinear : dans un chart abélianisé `Y=T`, donc l'homotopie arbitraire est déjà FP. Une **section closure-independent explicite** est maintenant disponible localement en transportant le deck réduit anti-symplectique le long des feuilles de jauge du parent de référence `C_0`. Le P0 non circulaire est désormais le calcul du résidu second ordre `O_2^ref` de cette classe fixée.
 
 ---
 
@@ -12,13 +12,11 @@ La piste survivante est désormais beaucoup plus précise : **un seul phase spac
 
 ### `SOURCE_JANUS`
 
-Le papier EPJC 2024 varie deux métriques indépendamment et contient deux blocs Einstein–Hilbert, avec `kappa=-1` choisi pour obtenir les lois newtoniennes voulues. Les sources d’interaction exactes non newtoniennes ne sont pas données explicitement ; le texte invoque la condition de divergence/Bianchi pour les déterminer.
+Le corpus Petit/Souriau/Janus fournit les métriques conjuguées, les deux familles géodésiques, les lois de sources croisées dans plusieurs régimes et le grading JSG/PT. La formulation EPJC 2024 varie deux métriques et contient deux blocs Einstein–Hilbert.
 
 ### `PROVED_HERE`
 
-La dernière architecture publiée n’est donc **pas** notre architecture one-parent. La completion actuellement testée est une modification/complétion mathématique proposée ici, pas « Janus publié ».
-
-`REFUTED` : Bianchi/zero-divergence seul ne sélectionne pas un tenseur symétrique unique et ne garantit pas son origine variationnelle.
+Notre architecture one-parent n'est **pas** « Janus publié ». C'est une completion candidate construite et testée ici pour éviter deux spin-2 indépendants tout en reproduisant le signe Janus par chain rule.
 
 ---
 
@@ -27,7 +25,7 @@ La dernière architecture publiée n’est donc **pas** notre architecture one-p
 Un seul contenu gravitationnel fondamental :
 
 \[
-\boxed{z\in\mathcal P_{grav},\qquad \text{no second independent spin-2 pair}.}
+\boxed{z\in\mathcal P_{grav}.}
 \]
 
 Deux métriques physiques induites :
@@ -36,19 +34,21 @@ Deux métriques physiques induites :
 \boxed{g_+[z],\qquad g_-[z].}
 \]
 
-Deux secteurs matière indépendants :
+Deux matières propres :
 
 \[
 \boxed{S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].}
 \]
 
-Le signe Janus linéaire provient du readout : sur le tangent physique,
+Le signe Janus linéaire vient du tangent des readouts sur le quotient physique :
 
 \[
-\boxed{Dg_-=-Dg_+,}
+\boxed{Dg_-|_{phys}=-Dg_+|_{phys},}
 \]
 
-alors que les directions de jauge parentales sont fixées/transportées équivariamment. Les sources viennent par chain rule :
+alors que les directions de jauge parentales sont even/transportées par la même Diff.
+
+Les sources parentales viennent par chain rule :
 
 \[
 \boxed{(Dg_+)^\dagger T_+ +(Dg_-)^\dagger T_- .}
@@ -58,342 +58,396 @@ Architecture globale : `CONJECTURE`.
 
 ---
 
-## 3. No-go local qui force la nonlocalité spatiale
+## 3. No-go locaux encore structurants
 
-`PROVED_HERE` / coeur linéaire partiellement Lean kernel-checked : une réalisation regular finite-jet same-slice avec un seul ADM pair, une seule Diff, gauge-even sur les directions pures jauge et exactement TT-odd sur un tangent physique non nul est impossible.
+### `REFUTED`
 
-\[
-\boxed{\texttt{REFUTED: regular finite-jet same-slice one-ADM exact gauge-even/TT-odd readout}.}
-\]
+- deux EH/GR indépendants comme one-graviton completion sans mécanisme explicite de dégénérescence ;
+- metric-only local natural antipode ;
+- regular finite-jet same-slice one-ADM readout exactement gauge-even / TT-odd ;
+- configuration-only ultralocal one-HDA readout avec odd TT non nul pour deux matières minimales indépendantes ;
+- generic physical momentum-dependent additive two-matter repair ;
+- pure-gravity regular auxiliary Dirac repair de ce mixed-stress obstruction ;
+- direct local cross-matter action laissant les deux matières exactement minimales ;
+- Bianchi/zero-divergence seul comme sélecteur unique ;
+- fixed/state-independent inverse soldering comme dynamique générique ;
+- exact bivariation + deux generic vacuum Einstein constraints ;
+- pure frozen off-slice commutators (`3/340`, `-3/340`) comme no-go physiques ;
+- DeWitt autonomous-minus-ADM kinetic anchor comme condition universelle ;
+- unrestricted local first-class closure comme critère prédictif.
 
-La sortie minimale encore ouverte est un projector/slice reconstruction elliptique ou pseudodifférentiel. Le momentum/extrinsic-curvature dependence physique horizontal est fortement disfavorisé par les mixed-source kernels ; la dépendance en momenta autorisée doit rester verticale dans la connexion FP/normal pull-over.
-
----
-
-## 4. Full FP : ce qui est maintenant acquis
-
-Sur un patch où
-
-\[
-\mathcal M^\alpha{}_A=\{\chi^\alpha,C_A\}
-\]
-
-est inversible, définir
-
-\[
-Y^A=(\mathcal M^{-1})^A{}_{\alpha}\chi^\alpha
-\]
-
-donne exactement sur la slice :
-
-\[
-\boxed{Y|_{\mathcal S}=0,\qquad \{Y^A,C[\epsilon]\}|_{\mathcal S}=\epsilon^A.}
-\]
-
-`PROVED_HERE`.
-
-Le normal clock complet `T=Y^0` absorbe automatiquement le matter dressing du FP operator. Pour des gauges `chi` matter-independent,
-
-\[
-\boxed{D_{\psi_\pm}Y|_{\mathcal S}=0.}
-\]
-
-`PROVED_HERE`.
-
-Le descriptor map full-FP possède un lapse reaction et un shift reaction qui réparent sur la slice la structure-function mismatch entre les deux métriques. Le bon objet n’est donc pas `g_-` seul mais
-
-\[
-\boxed{(g_-[z],\Phi_{-,z}).}
-\]
-
-`PROVED_HERE` comme structure locale de readout/descriptor ; full nonlinear closure : `CONJECTURE`.
+La sortie minimale toujours ouverte est spatiale elliptique/pseudodifférentielle avec dépendance en momenta physique fortement restreinte et dépendance verticale de jauge autorisée.
 
 ---
 
-## 5. Deck physique versus embedding métrique
+## 4. Layer I : deck réduit et embedding métrique
 
-Sur un reduced physical slice, le deck abstrait peut être localement straightened :
+Sur un reduced physical patch, le deck peut être représenté localement par un grading anti-symplectique. Pour le bloc hard canonique :
 
 \[
-\boxed{JX=-X}
+\boxed{j(Q,P)=(-Q,+P),\qquad j^*\Omega_{red}=-\Omega_{red}.}
 \]
 
-(`KNOWN_THEOREM` en dimension finie pour une action Z2 lisse près d’un point fixe ; usage field-theory local seulement).
+`PROVED_HERE` localement.
 
-La nonlinéarité physique est portée par l’embedding
+La métrique est reconstruite par un embedding
 
 \[
-\boxed{g_\pm=\mathcal E(\pm X).}
+\boxed{g_+=\mathcal E(Q),\qquad g_-=\mathcal E(-Q).}
 \]
 
 Si
 
 \[
-\mathcal E(X)=\bar g+LX+\tfrac12\mathcal B_2(X,X)+\tfrac16\mathcal B_3(X,X,X)+\cdots,
+\mathcal E(Q)=\bar g+LQ+\tfrac12\mathcal B_2(Q,Q)+\tfrac16\mathcal B_3(Q,Q,Q)+\cdots,
 \]
 
-alors les jets pairs alimentent le common metric et les jets impairs le relative metric. Les sources alternent différence/somme/différence par simple chain rule.
+les jets pairs sont common et les jets impairs relative.
 
 `PROVED_HERE` perturbativement.
 
-`REFUTED` : un unique coefficient bare `mu` est un invariant géométrique universel du deck. Le vieux critère `mu>3/2` reste seulement un PASS dans le reduced scalar chart où il a été dérivé.
+Le common TT/scalar forcé n'est pas une seconde donnée de Cauchy tant que ses données homogènes indépendantes sont exclues.
 
 ---
 
-## 6. Second fundamental form : TT, scalar et mixed
+## 5. Full FP : résultats acquis
 
-La correction common normale est la seconde forme fondamentale du constraint/gauge manifold :
-
-\[
-\boxed{P_N\mathcal B_2(X,Y)=-A_N^{-1}P_{RanA}F_{gg}^{(2)}[LX,LY].}
-\]
-
-`PROVED_HERE` sous regular splitting/invertibility.
-
-Le mixed block TT–scalar a été calculé explicitement sur fond plat time-symmetric. Pour un TT de wavevector `k zhat` et un scalar harmonic `ell`, le second scalar-curvature mixed symbol est génériquement non nul :
+Sur un regular reference gauge patch,
 
 \[
-R_{TS}^{(2)}
-=-\Psi_\ell[T_{AB}\ell_A\ell_B]
-\frac{2k^2+k\ell_z+2\ell^2}{\ell^2}
- e^{i(k\hat z+\ell)\cdot x}.
-\]
-
-Il s’annule pour les modes exactement parallèles mais pas génériquement. Le common correction exige un inverse Laplacien et est pseudodifférentiel order zero.
-
-\[
-\boxed{\mathcal B_2^{TT,S,N}\neq0\ \text{génériquement}.}
-\]
-
-`PROVED_HERE` sur le benchmark.
-
-`REFUTED` : second jet universellement block-diagonal TT/scalar.
-
-`REFUTED` : un finite-jet bare mixed common map reproduit le benchmark générique.
-
-Aucune nouvelle paire scalaire homogène n’est introduite par cette reconstruction elliptique avec boundary/zero mode fixé.
-
----
-
-## 7. Corrections de scope récentes
-
-### Frozen momentum commutator
-
-Le nonzero Fourier witness `3/340` pour `[J,N]V` est arithmétiquement correct mais mesure le défaut d’une **off-slice extension gelée**. L’extension FP équivariante
-
-\[
-\boxed{D\mathscr E=DF_S H+KQ}
-\]
-
-remplace la variation d’une pure gauge tangent par la bonne gauge variation et annule ce canal horizontal restreint.
-
-`REFUTED` : `3/340` seul est un Layer-II no-go physique.
-
-### DeWitt anchor
-
-Les théorèmes DeWitt pointwise/inversion restent valides dans leur sous-classe. Mais la condition
-
-\[
-DF\,\mathbb G\,DF^\dagger=-\lambda\mathbb G_-
-\]
-
-est nécessaire seulement si l’on impose en plus un **autonomous minus ADM kinetic law** avec anti-cotangent momentum et sans FP gauge-return.
-
-`REFUTED` : DeWitt isometry/conformal-anchor est une condition universelle de toute completion one-parent full-FP.
-
-### Intrinsic matter HDA
-
-Pour des readouts physiques configuration-only et deux matières canoniquement indépendantes, l’intrinsic own-metric matter HDA est perturbativement exact. Son `{H_1,H_1}` second-order est `delta_0`-exact modulo spatial Diff, et les cross-sheet matter brackets réduits sont nuls.
-
-`PROVED_HERE` dans la classe déclarée.
-
----
-
-## 8. Premier parent deformation cocycle explicite
-
-Sur le regular FP patch, prendre le physical projector
-
-\[
-H=I-RQ
-\]
-
-et le first minus readout deformation
-
-\[
-\boxed{f_1=-2H(q-\bar q).}
+\mathcal M_0=D\chi_0R_0,
+\qquad
+Q_0=\mathcal M_0^{-1}D\chi_0,
+\qquad
+H_0=I-R_0Q_0.
 \]
 
 Alors
 
 \[
-Dq_-^{(\epsilon)}=I-2\epsilon H+O(\epsilon^2),
-\]
-
-et à `epsilon=1`,
-
-\[
-\boxed{Dq_- = \Gamma=I-2H=2RQ-I.}
-\]
-
-Le first descriptor correction est
-
-\[
-\boxed{\phi_1(N,0)=\bigl(\ell_1N+T X_N\ell_1,\;N d_1^{ij}\partial_jT\bigr),}
-\]
-
-avec
-
-\[
-\boxed{d_1^{ij}=2\ell_1q^{ij}-q^{ik}(f_1)_{kl}q^{lj}.}
-\]
-
-Le first scalar/matter deformation est
-
-\[
-\boxed{C_1[u]=\langle D_q\widehat C_-^m[u],f_1\rangle+\widehat C_-^m[\phi_1u].}
-\]
-
-Sur le hard-TT canonical KG benchmark, sa metric-response part devient explicitement
-
-\[
-\boxed{C_{1,-}^{metric}[N]=\int N\,\chi^{ij}\partial_i\phi_-\partial_j\phi_-\,d^3x}
-\]
-
-avec `chi=H(q-qbar)` traceless, plus le FP momentum-constraint piece
-
-\[
-\boxed{D_-^m[2N\chi^{ij}\partial_jT_0],\qquad T_0=-\tfrac12\Delta^{-1}p.}
-\]
-
-Sous les regular-FP, spatial-covariance et oriented-reference assumptions déclarées, le linearized descriptor/HDA deformation satisfait
-
-\[
-\boxed{\delta_0C_1=0}
-\]
-
-modulo parent spatial/structure-function representative.
-
-Status : `PROVED_HERE` dans cette classe locale. Ce PASS reste nécessaire mais n’est pas à lui seul un fort sélecteur, voir section suivante.
-
----
-
-## 9. Unrestricted local closure is formally too flexible
-
-Dans le modèle local régulier abélianisé
-
-\[
-C_A^{(0)}=P_A,
-\]
-
-une deformation
-
-\[
-C_A=P_A+h_A(T,Q,P)
-\]
-
-ferme si
-
-\[
-\boxed{\partial_Ah_B-\partial_Bh_A=\{h_A,h_B\}_{phys}.}
+Q_0R_0=I,
+\qquad
+H_0R_0=0.
 \]
 
 `PROVED_HERE`.
 
-Pour un first-order slice coefficient `h_A^(1)` indépendant de `T`, le second-order source est
+Le normal York/FP operator couplé contient le stress matter dressing. Dans la convention ADM+KG fixée :
 
 \[
-F_{AB}^{(2)}=\{h_A^{(1)},h_B^{(1)}\}_{phys}
+\boxed{
+\mathcal M_Y[N]
+=\sqrt q\left[-2D^2N+2NK_{ij}K^{ij}+\frac12N(\rho+S)\right].
+}
 \]
 
-et possède le repair local explicite
+`PROVED_HERE` dans la classe déclarée.
+
+Pour KG à point time-symmetric,
 
 \[
-\boxed{h_A^{(2)}=\tfrac12T^B F_{BA}^{(2)}.}
+\boxed{\rho+S=2[(\pi_\phi/\sqrt q)^2-V].}
 \]
 
-`PROVED_HERE` dans le modèle finite-dimensional regular Abelianized ; l’extrapolation field-theory globale n’est pas revendiquée.
+`PROVED_HERE`.
 
-Avec le Poincare homotopy + Jacobi/Bianchi, la fermeture formelle non restreinte est localement récursive sous les hypothèses usuelles.
-
-Verdict :
-
-\[
-\boxed{\texttt{REFUTED: unrestricted local first-class closure alone is a predictive selector}.}
-\]
+Le physical readout et son transport de jauge doivent être distingués : une dépendance en momenta qui vient uniquement du retour vertical FP n'est pas une nouvelle physical momentum dependence du spatial readout.
 
 ---
 
-## 10. FRONTIÈRE P0 ACTUELLE : geometric relative cohomology
+## 6. Premier et second ordres déjà contrôlés
 
-Définir `C_geom` comme la classe des corrections provenant uniquement de :
-
-- Taylor jets de `g_\pm[z]` ;
-- FP-equivariant off-slice extension ;
-- geometric descriptor pull-over `Phi` ;
-- existing parent gravitational variables ;
-- two own-sheet minimally coupled matter sectors ;
-- no extra canonical pair.
-
-Le vrai second-order test est
+Le first readout deformation peut être écrit
 
 \[
-\boxed{\delta_0C_2=-\frac12[C_1,C_1]_{def}}
+\boxed{f_1=-2H(q-\bar q)}
 \]
 
-**avec `C_2 in C_geom`**, pas avec un contre-terme clock-dependent arbitraire.
+sur le patch approprié, donnant au point commun le gauge-even / physical-odd tangent.
 
-Le quotient pertinent est
+Le first constraint deformation est
 
 \[
-\boxed{[S_2]_{geom}=S_2\mod\delta_0(C_{geom}^{(2)}).}
+\boxed{
+C_1[u]
+=\langle D_q\widehat C_-^m[u],f_1\rangle
++\widehat C_-^m[\phi_1u].
+}
 \]
 
-Un unrestricted homotopy repair peut toujours exister localement sans correspondre à un Born–Janus geometry. Le test discriminant est donc :
+Sous les hypothèses regular-FP/spatial-covariance/orientation documentées :
 
 \[
-\boxed{C_2^{hom}\stackrel{?}{\sim}C_2^{geom}}
+\boxed{\delta_0C_1=0.}
 \]
 
-modulo vertical/spatial constraints et allowed field redefinitions.
+`PROVED_HERE` localement.
 
-### Falsificateur décisif actuel
-
-Trouver source-rich compact-support data telles que
+Le second descriptor coefficient est explicitement
 
 \[
-\boxed{S_2\notin\delta_0(C_{geom}^{(2)})}
+\boxed{
+\phi_2(N,0)=
+\left(
+\ell_2N+T_0L_2[N]+T_1L_1[N],
+N[d_2^{ij}\partial_jT_0+d_1^{ij}\partial_jT_1]
+\right).
+}
 \]
 
-alors que l’unrestricted homotopy repair existe. Cela serait un vrai **Layer-II no-go relatif** pour l’architecture one-parent pseudodifférential/full-FP.
+`PROVED_HERE`.
 
-### Si le test passe
-
-Construire explicitement `C_2^{geom}`, puis vérifier : constraint rank/DOF, reduced Hamiltonian boundedness, classical stability, et seulement ensuite QFT/unitarity/soft-graviton.
+Le second metric Taylor coefficient KG a aussi été calculé explicitement sur le hard-TT benchmark. L'intrinsic own-sheet matter HDA et le pure descriptor sector sont déjà exacts/modulo Diff dans leurs classes déclarées.
 
 ---
 
-## 11. Formal verification
+## 7. Bookkeeping corrigé
 
-Lean actuel :
+Les trois gradings doivent rester indépendants :
 
-- `ConstrainedVariation.lean`
-- `TTKinetic.lean`
-- `GaugeGradingWitness.lean`
-- `FlatBianchiKernel.lean`
-- `GaugeConnectionReflection.lean`
+\[
+\boxed{
+\text{Janus order }\varepsilon
+\quad\perp\quad
+\text{TT amplitude }\alpha
+\quad\perp\quad
+\text{source amplitude }\beta.
+}
+\]
 
-Le coeur abstrait gauge-reflection/source-difference est kernel-checked. Les résultats FP, mixed second fundamental form, pointwise DeWitt, explicit `C_1` et relative-cohomology sont pour l’instant human `PROVED_HERE`, pas Lean-checked.
+`PROVED_HERE`.
+
+Le York term `2NK^2` appartient au reference FP weak-field block `\varepsilon^0\alpha^2`; il n'est pas un Janus `T_2` et ne peut pas être identifié au compensateur linéaire en `alpha beta` du raw oblique `-3/340`.
+
+`REFUTED` : cette ancienne identification.
 
 ---
 
-## 12. Discipline de suite
+## 8. Correction de prédictivité : `Y` seul ne suffit pas
 
-Ne pas promouvoir :
+Dans le local Abelianized normal form
 
-- le Layer-I scalar `mu>3/2` en invariant du deck ;
-- la DeWitt strong-anchor subclass en condition universelle ;
-- un unrestricted FP-clock homotopy repair en completion physique ;
-- un descriptor PASS en full Hamiltonian closure ;
-- un forced/common TT ou scalar correction en nouvelle donnée canonique.
+\[
+C_A=P_A+h_A(T,Q,P),
+\]
 
-La prochaine passe de recherche doit travailler sur le **second-order geometric relative class** de l’explicit `C_1`, pas rouvrir les routes finite-jet ou two-EH déjà fermées.
+prendre
+
+\[
+\chi^A=T^A
+\]
+
+donne exactement
+
+\[
+\boxed{\mathcal M^A{}_B=\delta^A{}_B,\qquad Y^A=T^A.}
+\]
+
+`PROVED_HERE`.
+
+Donc toute réparation homotopique arbitraire en `T` est déjà une fonction des normalized FP coordinates `Y`.
+
+\[
+\boxed{
+\texttt{REFUTED: ``Y-dependent/full-FP'' seul restreint suffisamment l'extension nonlinear.}
+}
+\]
+
+Avec boundary value fixé, les solutions unrestricted diffèrent localement par
+
+\[
+\boxed{
+h_A^{(n)}
+=\bar h_A^{(n)}+(KS^{(n)})_A+\partial_AG,
+\qquad
+\partial_AG|_{T=0}=0.}
+\]
+
+`PROVED_HERE` dans le modèle abélianisé régulier.
+
+Le précédent normal-jet residual `Omega_AB` n'est donc prédictif que si son off-slice jet est fixé **avant** de résoudre la fermeture.
+
+---
+
+## 9. Nouvelle section closure-independent : reference-leaf extension
+
+Fixer le parent connu `C_0`, une slice `S_0`, `Q_0` et la prescription de bord. Écrire localement
+
+\[
+z=G_0(y)\cdot s,
+\qquad s\in S_0.
+\]
+
+Pour un slice readout `F_S`, définir
+
+\[
+\boxed{
+\mathfrak s_0(F_S)(G_0(y)\cdot s)
+=G_0(y)\cdot F_S(s).
+}
+\]
+
+`PROVED_HERE` comme section locale et exactement équivariante sous le **reference** gauge flow.
+
+Son first jet est
+
+\[
+\boxed{D\mathfrak s_0(F_S)=DF_SH_0+K_0Q_0.}
+\]
+
+Son second jet est fixé par `D^2F_S`, la référence retraction `(pi_0,y_0)` et le reference target action ; aucun arbitrary `Y` counterterm n'est disponible.
+
+`PROVED_HERE`.
+
+Dans un local Abelianized canonical chart, le full anti-symplectic lift
+
+\[
+\boxed{
+\mathcal J_0(T,\Pi;Q,P)=(T,-\Pi;-Q,+P)
+}
+\]
+
+satisfait
+
+\[
+\mathcal J_0^2=I,
+\qquad
+\mathcal J_0^*\Omega=-\Omega,
+\qquad
+(\mathcal J_0)_*X_{C_A^{(0)}}=X_{C_A^{(0)}}.
+\]
+
+`PROVED_HERE`.
+
+Il fixe donc les gauge-orbit tangents tout en donnant le grading anti-symplectique physical `Q odd / P even`.
+
+Cette construction est locale ; global atlas/Gribov/isotropy : `OPEN`.
+
+---
+
+## 10. `3/340` / `-3/340` définitivement remis à leur place dans cette classe
+
+Le raw oblique Fourier coefficient reste
+
+\[
+\boxed{\mathscr B(2)-\mathscr B(3)=-3/340.}
+\]
+
+`PROVED_HERE`.
+
+Dans la nouvelle reference-leaf extension, l'exacte **reference equivariance** est imposée avant toute Born--Janus closure. Le second jet omis par le frozen calculation fournit donc dans la même normalisation
+
+\[
+\boxed{+3/340}
+\]
+
+pour ce canal isolé.
+
+`PROVED_HERE` dans la reference-leaf class.
+
+Ainsi le raw nombre est un unit test de l'extension, pas un Layer-II no-go.
+
+---
+
+## 11. FRONTIÈRE P0 ACTUELLE : résidu non circulaire `O_2^ref`
+
+Fixer la classe concrète
+
+\[
+\boxed{
+C_*[u]
+=C_G[u]+C_+^m[u;g_+]
++\widehat C_-^m[\Phi_*(u);g_-]
+}
+\]
+
+avec readouts/descriptor étendus par `s_0`, pure gravity ADM/Holst inchangée à l'ordre testé, aucune direct cross-matter density et aucune nouvelle paire canonique.
+
+Statut de cette completion candidate : `CONJECTURE`.
+
+Développer
+
+\[
+C_*=C_0+\varepsilon C_1^{ref}+\varepsilon^2C_2^{ref}+\cdots.
+\]
+
+Le vrai second-order falsifier de **cette classe fixée** est
+
+\[
+\boxed{
+\mathcal O_2^{ref}[N,M]
+=P_H\Big(
+\{C_1^{ref}[N],C_1^{ref}[M]\}
++\{C_0[N],C_2^{ref}[M]\}
++\{C_2^{ref}[N],C_0[M]\}
+-\Delta D_2^{ref}[N,M]
+\Big).
+}
+\]
+
+Sa valeur est `OPEN`.
+
+Un compact-support source-rich witness avec
+
+\[
+\boxed{\mathcal O_2^{ref}\neq0}
+\]
+
+après Gauss/Diff, boundary terms et canonical redefinitions admissibles réfuterait la **reference-leaf one-parent completion avec undeformed parent ADM/Holst scalar through second order**.
+
+Un zéro donnerait le premier genuine second-order local PASS non circulaire du projet ; il faudrait ensuite passer immédiatement au constraint rank/DOF puis Hamiltonian stability.
+
+---
+
+## 12. Connection selection / Singer–DeWitt : rôle exact
+
+Les connections qui sont right-inverse du même gauge anchor forment un espace affine : si `Q'R_0=QR_0=I`, alors
+
+\[
+\boxed{Q'-Q=A,\qquad AR_0=0.}
+\]
+
+`PROVED_HERE`.
+
+Une possible règle plus géométrique pour la partie spatiale est l'orthogonal projection associée à un supermetric pré-fixé,
+
+\[
+\boxed{
+Q_{G_*}=(R_0^\dagger G_*R_0)^{-1}R_0^\dagger G_*.
+}
+\]
+
+`PROVED_HERE` algébriquement lorsque l'opérateur vertical est inversible ; la construction Singer–DeWitt/mechanical correspondante est `KNOWN_THEOREM` en gauge field-space geometry.
+
+Cela **ne** rétablit pas le strong DeWitt kinetic anchor entre sheets. Pour le normal/refoliation sector, le coupled York/FP reference clock reste nécessaire localement.
+
+---
+
+## 13. Ce qui n'est pas prouvé
+
+Toujours `OPEN` :
+
+- valeur explicite de `O_2^ref` ;
+- full ADM/HDA functional-analytic implementation hors modèle local régulier ;
+- global atlas/Gribov/isotropy et boundary/zero modes ;
+- constraint rank et exact 2 gravitational DOF du parent nonlinear ;
+- boundedness/stabilité classique ;
+- QFT/vacuum/unitarity/soft-graviton consistency.
+
+Aucun PASS réduit, FLRW, Kerr ou descriptor n'est promu au-dessus de cette frontière.
+
+---
+
+## 14. Dernières dérivations canoniques
+
+- `research/derivations/2026-09-07_bigraded_fp_order_correction_and_fixed_boundary_normal_jet_curvature.md`
+- `research/derivations/2026-09-07_fp_coordinate_vacuity_and_predictive_extension_section.md`
+- `research/derivations/2026-09-08_reference_leaf_anti_symplectic_extension_section.md`
+
+Commits récents correspondants :
+
+- `6fbbd7cc0ee9b96f60360bc7a03b3ed04115588b`
+- `0b26eff276fc447da4f6659a73a8947c26c7ca4c`
+- `a7ce8e14f02c09e3f257b64e0605f46d04ac203d`
+
+Les ledgers historiques détaillés restent à fusionner avec cette nouvelle frontière ; les dérivations ci-dessus priment en cas de formulation P0 contradictoire jusqu'à la prochaine synchronisation complète des ledgers.
