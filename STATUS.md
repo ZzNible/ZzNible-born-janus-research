@@ -4,454 +4,364 @@
 
 ## État en une phrase
 
-La piste survivante est désormais : **un seul phase space gravitationnel Holst/Cartan / deux readouts physiques `g_±[z]` / deux matières own-sheet indépendantes / une seule Diff-Lorentz parentale / readout réduit elliptique `Psi^0` / localisation canonique locale par auxiliaires second-class à zéro DOF / clock d'embedding seulement comme redondance Stueckelberg à zéro DOF**. Dans la classe régulière configuration-only testée, la HDA passe localement jusqu'à `O_2`, le rang gravitationnel reste celui de GR, le secteur TT garde le même principal symbol, la stabilité faible-source et l'hyperbolicité réduite passent, et le tilt hypersurface-orthogonal ne crée pas de défaut horizontal à `O_2`. La frontière P0 est maintenant **l'écriture d'une vraie action 4D Cartan/Holst locale dont le Legendre--Dirac reproduit exactement ce parent Stueckelbergized, sans scalar clock physique supplémentaire**.
+La piste survivante est : **un seul phase space gravitationnel Cartan/Holst / deux readouts physiques `g_±[z]` / deux matières own-sheet indépendantes / une seule Diff-Lorentz parentale / readout réduit elliptique `Psi^0` / localisation canonique locale par auxiliaires second-class à zéro DOF / embedding Stueckelberg source--target à zéro DOF**. La HDA locale de la classe configuration-only testée passe jusqu'à `O_2`, le principal TT reste celui de GR, la stabilité faible-source et l'hyperbolicité réduite passent, et le clock canonique est désormais compris comme **coordonnée de section/embedding**, non comme scalaire spacetime ordinaire. La frontière P0 est maintenant la construction d'un **vrai 4-form source--target Cartan/Holst + localizer + matter** dont le Legendre--Dirac redonne exactement le parent canonique déjà validé.
 
 ---
 
 ## 1. Discipline de statut
 
-### `SOURCE_JANUS`
-
-Le corpus Petit/Souriau/Janus fournit notamment : métriques conjuguées, deux familles géodésiques, lois de source croisées dans plusieurs régimes et grading JSG/PT. La formulation EPJC 2024 varie deux métriques et contient deux blocs Einstein--Hilbert.
-
-### `PROVED_HERE`
-
-L'architecture ci-dessous **n'est pas Janus publié**. C'est une completion candidate construite ici pour conserver un seul contenu spin-2 fondamental et produire les cross-sources par chain rule.
-
-### `CONJECTURE`
-
-L'existence d'une action 4D locale, covariante, all-orders réalisant toute cette architecture reste non prouvée.
+- `SOURCE_JANUS` : métriques conjuguées/deux géodésiques/lois de source croisées/grading JSG appartiennent au corpus Petit--Souriau--Janus selon les sources primaires.
+- `PROVED_HERE` : l'architecture one-parent, les projecteurs FP/York, les localizers second-class et l'embedding Stueckelberg ci-dessous sont nos constructions, pas Janus publié.
+- `CONJECTURE` : l'existence d'une action 4D locale all-orders réalisant toute l'architecture reste ouverte.
 
 ---
 
 ## 2. Architecture one-parent survivante
 
-Un seul état gravitationnel fondamental :
+Un seul état gravitationnel fondamental
 
 \[
-\boxed{z\in\mathcal P_{grav}.}
+z\in\mathcal P_{grav},
 \]
 
-Deux readouts physiques :
+avec deux readouts
 
 \[
-\boxed{g_+[z],\qquad g_-[z].}
+g_+[z],\qquad g_-[z]
 \]
 
-Deux matières propres :
+et deux matières minimales indépendantes
 
 \[
-\boxed{S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].}
+S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
 \]
 
-Le signe Janus linéaire est porté par le tangent physique :
+Le signe Janus linéaire vient du tangent physique
 
 \[
-\boxed{Dg_-|_{phys}=-Dg_+|_{phys},}
+Dg_-|_{phys}=-Dg_+|_{phys},
 \]
 
-alors que les directions de jauge parentales sont transportées avec le même signe par la même Diff/Lorentz.
+alors que les directions de jauge parentales gardent le même signe.
 
-Les sources parentales viennent de
+Les cross-sources viennent uniquement par chain rule
 
 \[
-\boxed{(Dg_+)^\dagger T_+ +(Dg_-)^\dagger T_- .}
+(Dg_+)^\dagger T_+ +(Dg_-)^\dagger T_-.
 \]
 
-Pas de deuxième EH, pas de deuxième paire TT indépendante.
+Pas de deuxième EH ni de deuxième paire TT indépendante.
 
 ---
 
-## 3. Deck réduit / inverse-frame / Cayley
+## 3. Readout réduit et nonlocalité elliptique
 
-Sur un patch réduit régulier :
+Le finite-jet direct same-slice est `REFUTED` dans la classe régulière : on ne peut pas être simultanément `+1` sur les directions de jauge et `-1` sur le TT physique avec un symbole polynomial régulier.
 
-\[
-\boxed{j(Q,P)=(-Q,+P),\qquad j^*\Omega_{red}=-\Omega_{red}.}
-\]
-
-`PROVED_HERE` localement.
-
-Avec
+Le linear reflection correct est
 
 \[
-\mathfrak m=\frac12(e_+^{-1}+e_-^{-1}),
-\qquad
-\mathcal K=e_+^{-1}-e_-^{-1},
+\Gamma=I-2H=-I+2R\mathcal M^{-1}D\chi.
 \]
 
-on a
+La nonlocalité `Psi^0` est donc une nonlocalité de réduction/gauge projection.
+
+Elle peut être localisée par auxiliaires
 
 \[
-\mathfrak m\circ j=\mathfrak m,
-\qquad
-\mathcal K\circ j=-\mathcal K.
+p_a\approx0,\qquad \Theta_a=\mathcal L a-\mathcal S\approx0,
 \]
 
-Définissant
-
-\[
-A=\frac12\mathfrak m^{-1}\mathcal K,
-\]
-
-alors
-
-\[
-\boxed{e_\pm^{-1}=\mathfrak m(I\pm A)},
-\qquad
-\boxed{\Lambda=e_-e_+^{-1}=(I-A)^{-1}(I+A)}.
-\]
-
-Sur la branche logarithmique positive `Lambda=e^X` :
-
-\[
-\boxed{A=\tanh(X/2).}
-\]
-
-Le common nonlinear forcé peut donc être porté par la même paire canonique, même s'il contient une composante TT composite.
-
----
-
-## 4. No-go local direct
-
-### `REFUTED`
-
-Une reconstruction régulière finite-jet directe
-
-\[
-e_-=F[e,\omega]
-\]
-
-sur la seule paire Cartan/Holst ne peut être simultanément :
-
-- `+1` sur toutes les directions de jauge spatiale ;
-- `-1` sur les directions TT physiques ;
-- régulière sur un open hard momentum set.
-
-Le linear symbol d'un finite-jet map est polynomial en `k`, alors que la séparation gauge/physical requiert un projecteur elliptique.
-
-Le bon linear reflection est
-
-\[
-\boxed{\Gamma_{ref}=I-2H=-I+2R\mathcal M^{-1}D\chi.}
-\]
-
-Donc la nonlocalité réduite elliptique n'est pas optionnelle dans cette classe.
-
----
-
-## 5. Localisation elliptique : zéro DOF
-
-Le readout réduit contient des équations locales avant inversion :
-
-\[
-\boxed{\mathcal L_{AB}(z)a^B=\mathcal S_A(z).}
-\]
-
-Introduire `(a^A,p_A)` et imposer
-
-\[
-\boxed{p_A\approx0,\qquad \Theta_A:=\mathcal L_{AB}a^B-\mathcal S_A\approx0.}
-\]
-
-Sur le regular nonzero-mode patch, `mathcal L` est inversible ; `(p_A,Theta_A)` est second-class et retire exactement les dimensions ajoutées.
-
-\[
-\boxed{\Delta N_{DOF}^{aux}=0.}
-\]
+avec `mathcal L` elliptique/inversible sur le patch nonzero-mode/fixed-boundary. Le pair est second-class et ajoute zéro DOF.
 
 `PROVED_HERE`.
 
-Le pullback de la forme symplectique est la forme originale, et le Dirac bracket reproduit exactement la chain rule de
-
-\[
-a_*(z)=\mathcal L^{-1}\mathcal S[z].
-\]
-
-Ainsi la spatial `Psi^0` nonlocality peut être une nonlocalité de **réduction**, pas nécessairement une nonlocalité fondamentale.
-
 ---
 
-## 6. Une scalar constraint parentale locale jusqu'à `O_2`
+## 4. Une scalar constraint parentale locale jusqu'à `O_2`
 
-Dans la classe :
-
-- regular FP nonzero-mode patch ;
-- une seule paire ADM/Holst gravitationnelle ;
-- physical spatial readouts configuration-only sur la reduced slice ;
-- deux canonical KG indépendants ;
-- same-parent descriptor pull-over ;
-- reference-leaf extension ;
-- zero/boundary prescription fixée ;
-- pas de direct cross-matter density ;
-
-le reduced residual satisfait
+Sous les hypothèses déjà déclarées : regular FP patch, une seule paire ADM/Holst, physical readouts configuration-only sur la slice réduite, deux KG canoniques indépendants, même parent descriptor pull-over, zero/boundary prescription fixée, pas de direct cross-matter density,
 
 \[
-\boxed{\mathcal O_2^{ref}=0.}
+\mathcal O_2^{ref}=0.
 \]
 
-`PROVED_HERE`.
-
-Après localisation, le parent local satisfait sous Dirac bracket
+Après localisation,
 
 \[
-\boxed{\{C_{loc}[N],C_{loc}[M]\}_D
-=D_{loc}[\beta(N,M)]+O(\varepsilon^3).}
+\{C_{loc}[N],C_{loc}[M]\}_D
+=D_{loc}[\beta(N,M)]+O(\varepsilon^3).
 \]
 
 `PROVED_HERE` dans cette classe.
 
-Le rang local et la primary TT kinetic Hessian restent ceux du parent GR/Holst :
-
-\[
-\boxed{2\text{ gravitational configuration DOF per point}}
-\]
-
-à l'ordre testé.
-
-Ce n'est pas encore un théorème all-orders/global.
+Le rang gravitationnel local reste celui de GR : deux configuration DOF par point à l'ordre testé.
 
 ---
 
-## 7. Stabilité et hyperbolicité déjà passées
+## 5. Stabilité / hyperbolicité
 
-Le reduced TT operator a
-
-\[
-A_{eff}=A_{GR}+V_{eff},
-\qquad V_{eff}\in\Psi^0,
-\]
-
-et donc
+Le TT effectif satisfait
 
 \[
-\boxed{\sigma_2(A_{eff})=\sigma_2(A_{GR}).}
+A_{eff}=A_{GR}+V_{eff},\qquad V_{eff}\in\Psi^0,
 \]
 
-`PROVED_HERE` dans la classe testée : pas de nouveau UV TT kinetic ghost ni de nouveau UV gradient sign.
+donc le principal symbole TT est inchangé.
 
-Pour smooth localized weak source, les KG et gravitational scalar Schur channels ne forcent pas d'instabilité thresholdless sur le patch coercif.
+Pour sources smooth/localized/faibles sur le patch coercif, aucun channel KG ou scalar-gravity testé ne force une instabilité thresholdless.
 
-Le principal symbol réduit factorise :
+Le principal symbol réduit factorise en un bloc gravitationnel parent et deux blocs KG own-sheet. Le problème de Cauchy réduit est localement bien posé sous common-time nondegeneracy et elliptic gap.
 
-\[
-\boxed{\mathcal P=\operatorname{diag}(P_G,P_+,P_-).}
-\]
-
-Donc : un seul gravitational characteristic cone parent + deux own-sheet KG matter cones.
-
-Le reduced Cauchy problem est localement well-posed à l'ordre testé sous common-time nondegeneracy et elliptic spectral gap.
-
-`OPEN` : strict finite-support causality après élimination des contraintes.
+`OPEN` : strict finite-support causality après élimination des contraintes, strong-source/global behavior.
 
 ---
 
-## 8. Observer / tilt : frontière corrigée
+## 6. Clock : trichotomie corrigée
 
-Un observateur timelike général n'est pas nécessairement normal à une foliation.
+### Regular ordinary scalar
 
-Autour de Minkowski,
+Un nouveau scalar pair régulier ajoute un DOF physique.
 
-\[
-u^\flat=-dt+\alpha v_i dx^i
-\]
+`REFUTED` : Diff covariance seule ne rend pas automatiquement un clock scalaire non physique.
 
-est hypersurface-orthogonal iff
+### Second-class scalar
 
-\[
-\partial_{[i}v_{j]}=0,
-\]
+Zéro DOF possible, mais cela impose une relation de foliation : ce n'est pas une liberté d'observateur.
 
-soit localement
+### Canonical embedding clock
+
+Le bon clock est une coordonnée de section/embedding ajoutée comme paire triviale puis transportée canoniquement :
 
 \[
-v_i=\partial_i\tau.
+J_T=P_T-K_T.
 \]
 
-`PROVED_HERE` + Frobenius `KNOWN_THEOREM`.
-
-Pour l'embedding
-
-\[
-X^0=\alpha\tau(x),
-\]
-
-on obtient
-
-\[
-q_{ij}=\delta_{ij}-\alpha^2\tau_i\tau_j,
-\qquad
-K_{ij}=\alpha\tau_{ij}+\cdots,
-\]
-
-et le scalar constraint de Minkowski se réannule à l'ordre testé.
-
-Le terme `-tau_i tau_j` peut avoir une TT projection sans constituer une nouvelle donnée TT indépendante.
-
-Avec une perturbation TT physique, le differentiated full-FP identity
-
-\[
-(DH)[\delta z]R[\tau]+H(DR)[\delta z][\tau]=0
-\]
-
-implique
-
-\[
-\boxed{P_H\delta_\tau F_\pm=0}
-\]
-
-through `O_2`.
-
-Donc le hypersurface-orthogonal tilt ne donne pas de covariantization no-go à cet ordre.
-
----
-
-## 9. Clock 4D : trichotomie Legendre--Dirac
-
-### A. Regular ordinary scalar clock
-
-Ajouter un scalar pair `(T,P_T)` sans nouvelle dégénérescence first-class porte le comptage ADM de 2 à 3 configuration DOF.
-
-`PROVED_HERE` sous regular Legendre assumptions.
-
-### `REFUTED`
-
-« Diff covariance seule rend automatiquement un nouveau clock scalar non physique. »
-
-### B. Second-class clock
-
-Deux contraintes second-class peuvent retirer `(T,P_T)` et donner zéro DOF, mais elles fixent une relation de foliation ; elles ne produisent pas une liberté d'observateur.
+La Maurer--Cartan identity rend `J_T` first-class localement et l'extension ajoute zéro DOF.
 
 `PROVED_HERE`.
 
-### C. Stueckelberg embedding clock
+---
 
-Ajouter d'abord une paire triviale avec
+## 7. Nouveau no-go : same-base scalar
 
-\[
-P_T\approx0.
-\]
-
-Transporter ensuite tout le parent par la même canonical section map `U_T`.  Si
+Si `T(x)` est un scalaire spacetime ordinaire sous la Diff parentale et si l'observer transformation est
 
 \[
-\frac{\delta}{\delta T(x)}U_TF
-=\{U_TF,K_T(x)\}_D,
+\delta T=\alpha,
+\qquad
+\delta Z=\mathcal L_{\xi_\alpha}Z,
+\qquad
+\xi_\alpha(T)=\alpha,
 \]
 
-alors la contrainte clock devient
+alors cette transformation est exactement une parent Diff field-dependent.
+
+Donc elle n'apporte aucun nouveau rang de jauge/Noether.
 
 \[
-\boxed{J_T(x)=P_T(x)-K_T(x)\approx0.}
+\boxed{\texttt{REFUTED: canonical section clock = ordinary same-base scalar.}}
 \]
 
-La Maurer--Cartan identity garantit localement son first-class character et
+La minimal assumption à changer est la réalisation same-base, pas le one-clock canonical result.
+
+Checkpoint : `research/derivations/2026-09-09_same_base_scalar_clock_reducibility_and_embedding_map_resolution.md`.
+
+---
+
+## 8. Embedding source--target : nouveau PASS
+
+Introduire
 
 \[
-\{U_TF,J_T\}=0.
+X^\mu(\sigma),\qquad P_\mu(\sigma)
 \]
 
-Cette extension est canoniquement équivalente au parent sans clock :
+comme secteur de gauge auxiliaire.
+
+Pour une famille canonique locale `U_X`, définir
 
 \[
-\boxed{\Delta N_{DOF}^{clock}=0.}
+\frac{\delta}{\delta X^\mu}U_XF
+=\{U_XF,K_\mu\}_D.
 \]
+
+La flatness Maurer--Cartan donne
+
+\[
+\frac{\delta K_\nu}{\delta X^\mu}
+-\frac{\delta K_\mu}{\delta X^\nu}
++\{K_\mu,K_\nu\}_D=0.
+\]
+
+Ainsi
+
+\[
+\boxed{J_\mu=P_\mu-K_\mu}
+\]
+
+sont first-class localement et ajoutent exactement zéro physical DOF.
+
+Après spatial embedding gauge
+
+\[
+X^i=\sigma^i,
+\qquad
+X^0=\tau+T,
+\]
+
+on retrouve le one-clock `J_T` sans modifier le bracket parent des observables indépendantes de l'embedding.
 
 `PROVED_HERE` localement.
 
-Ce `J_T` n'est pas `Diff_+ x Diff_-` : il ne crée pas une seconde gauge gravitationnelle ; il enlève seulement la redondance du choix de section/embedding ajouté artificiellement.
-
 ---
 
-## 10. Pourquoi `T -> T+epsilon` seul ne suffit pas
+## 9. HDA clock connection explicite
 
-Avec
-
-\[
-n_\mu=-\frac{\nabla_\mu T}{\sqrt{-X}},
-\qquad X=\nabla T\cdot\nabla T<0,
-\]
-
-on a à métrique fixée
-
-\[
-\boxed{\delta n_\mu
-=-\frac1{\sqrt{-X}}h_\mu{}^\nu\nabla_\nu\epsilon.}
-\]
-
-Donc un localizer réellement dépendant de `n(T)` ou du spatial projector change génériquement sous une shift locale du clock si les autres champs restent fixes.
-
-### `REFUTED`
-
-Le required observer gauge n'est pas génériquement une simple shift de `T` agissant seule.
-
-La compensation doit transporter simultanément gravité, matières et auxiliaires : c'est précisément le rôle de `J_T=P_T-K_T`.
-
----
-
-## 11. Global : limite de Torre
-
-`KNOWN_THEOREM` : C. G. Torre, Phys. Rev. D 46 (1992) R3231, a montré dans le cas vacuum closed-universe qu'on ne peut pas identifier globalement la constraint surface de GR à celle d'une théorie paramétrée générale.
-
-Conséquence de scope :
-
-\[
-\boxed{\text{notre clock/embedding construction est locale/patchwise jusqu'à preuve globale contraire}.}
-\]
-
-Cela est cohérent avec le regular FP/nonzero-mode patch utilisé depuis le début.
-
----
-
-## 12. FRONTIÈRE P0 ACTUELLE
-
-Le problème le plus précis est désormais :
+Pour le transport normal généré au premier ordre par `C[T]`, la dérivée BCH donne
 
 \[
 \boxed{
-\begin{array}{c}
-\text{Construire une action locale 4D Cartan/Holst telle que son Legendre--Dirac}\
-\text{produise }J_T=P_T-K_T\text{, le secteur elliptique second-class à 0 DOF,}\
-\text{et la même unique HDA parentale, puis redonne le parent testé en gauge }T=0.
-\end{array}}
+K_T[\epsilon]
+=C[\epsilon]
++\frac12D\!\left[q^{ij}
+(\epsilon\partial_jT-T\partial_j\epsilon)\right]
++O(T^2).
+}
 \]
 
-Le hard falsifier d'une candidate action est :
+Le terme spatial `D` est exactement ce qui aplatit localement l'algebroïde HDA en coordonnées d'embedding.
 
-1. faire le `3+1` split sans fixer `T` ;
-2. calculer les primary momenta ;
-3. dérouler Dirac ;
-4. chercher un first-class `J_T` ou équivalent ;
-5. vérifier qu'il préserve les elliptic second-class constraints ;
-6. fixer `T=0` et retrouver exactement les contraintes locales déjà testées à `O_2`.
-
-Si le clock Legendre map est regular et qu'aucun `J_T` n'apparaît, cette action candidate est `REFUTED` comme minimal zero-DOF covariantization.
+`PROVED_HERE` dans la convention HDA de référence.
 
 ---
 
-## 13. OPEN explicites
+## 10. Exact pullback locality
 
-- explicit manifest 4D Cartan/Holst differential-form action ;
-- all-orders HDA au-delà du local `O_2` PASS ;
-- all-orders/global rank = exactement 2 gravitational DOF ;
-- global FP/embedding atlas, Gribov, isotropy ;
-- homogeneous/zero/boundary modes et charges ;
-- strict support causality du reduced `Psi^0` readout ;
-- finite-amplitude slicing/common-time failures ;
+Pour une target 4-form `L`,
+
+\[
+S_X=\int_{\mathcal S}X^*L.
+\]
+
+Une variation de l'embedding donne seulement un bord :
+
+\[
+\delta_XS_X
+=\int_{\partial\mathcal S}X^*(i_\xi L).
+\]
+
+Avec compact support/fixed boundary, le pure embedding sector est donc une redondance exacte.
+
+Les dressed fields
+
+\[
+\widehat\Phi=X^*\Phi
+\]
+
+sont exactement invariants sous déplacement de `X` accompagné du transport inverse de `Phi`.
+
+Cette formulation est hors de la classe exclue par le no-go finite-jet same-base : `Phi(X(sigma))` est un vrai pullback source--target, pas une série de Taylor finite-jet au même point.
+
+`PROVED_HERE`.
+
+---
+
+## 11. Embedding Legendre degeneracy
+
+Un pullback de 4-form contient
+
+\[
+dX^\mu\wedge dX^\nu\wedge dX^\rho\wedge dX^\sigma.
+\]
+
+Dans un `3+1` split, un seul facteur peut porter `d\tau`, donc la densité est linéaire en les embedding velocities et
+
+\[
+\frac{\partial^2\mathcal L}{\partial\dot X^\mu\partial\dot X^\nu}=0.
+\]
+
+Les cofactor 3-forms
+
+\[
+\Sigma_\mu
+=\frac1{3!}\epsilon_{\mu\nu\rho\sigma}
+ dX^\nu\wedge dX^\rho\wedge dX^\sigma
+\]
+
+fournissent une géométrie de hypersurface locale sans regular kinetic Hessian d'embedding.
+
+`PROVED_HERE`.
+
+---
+
+## 12. Source-foliated elliptic localizer
+
+Avec source label `tau`, pulled-back metric `hat g=X^*g` et spatial projector `hat h^{AB}` orthogonal à `d tau`, on a en coordonnées adaptées
+
+\[
+\widehat h^{\tau\tau}=0,
+\qquad
+\widehat h^{\tau a}=0.
+\]
+
+Un localizer self-adjoint construit avec `hat h^{AB}` ne contient donc pas de `partial_tau a` dans son principal auxiliary kinetic term. Il redonne
+
+\[
+p_a\approx0,
+\qquad
+\mathcal L_{ell}a-S\approx0
+\]
+
+comme pair second-class régulier et zéro auxiliary DOF.
+
+`PROVED_HERE` dans cette classe.
+
+Checkpoint : `research/derivations/2026-09-09_embedding_pullback_stueckelberg_theorem_and_source_foliated_localizer.md`.
+
+---
+
+## 13. FRONTIÈRE P0 ACTUELLE
+
+Le clock/embedding **rank problem est résolu localement**. La question dure devient :
+
+\[
+\boxed{
+\text{Construire le vrai 4-form source--target Cartan/Holst + readout + elliptic localizer + matter}
+}
+\]
+
+et prouver par Legendre--Dirac qu'après spatial embedding gauge puis `T=0` il redonne exactement
+
+\[
+(C_{loc},D_{loc},G_{loc},\theta_I)
+\]
+
+du parent déjà testé à `O_2`.
+
+Hard falsifier : si le 4D candidate ne reproduit pas cette structure de contraintes/rang/source chain-rule, il est `REFUTED` même si l'embedding Stueckelberg abstrait est sain.
+
+---
+
+## 14. OPEN explicites
+
+- explicit full 4D source--target Cartan/Holst readout coframes/metrics ;
+- exact own-sheet matter 4-forms ;
+- covariant/local representation of the FP/York readout and descriptor pull-over ;
+- parent HDA beyond `O_2` ;
+- all-order/global rank ;
+- source-foliation independence / possible preferred-structure issue ;
+- zero/boundary/Gribov/caustic sectors ;
 - strong-field/strong-source stability ;
-- possible true horizontal higher-order `P` dependence ;
-- QFT vacuum / unitarity / soft-graviton / microcausality.
+- strict support causality ;
+- QFT vacuum/unitarity/soft-graviton/microcausality.
 
 ---
 
-## 14. Derniers checkpoints canoniques
+## 15. Derniers checkpoints
 
-- `2f094b6d689f6d2f2c85569197a1f6c325355825` — local second-order reference-leaf PASS.
-- `1a7b2f2ee72ee3dcfabea5efbf091592b0a4b8f6` — gravitational scalar weak-source IR bound.
-- `8afb32803630d6d723d20266072bda1a670f63e2` — reduced hyperbolicity/no-loss PASS.
-- `9ca078f5ebb028f6b9adca977a9dfeba3ee94fb0` — finite-jet Cartan no-go + zero-DOF elliptic localization.
-- `f3e8a9e048640e3bc8bd0e51464e1926d88c56fd` — explicit local Dirac parent / one scalar through `O_2`.
-- `58c04974e738ffadf18f510872f66e159c9cd02a` — observer/Stueckelberg covariantization criterion.
-- `d7b3a4cf474b75c4a59e2cb2a526d02b2dd9582c` — hypersurface-orthogonal tilt PASS through `O_2`.
-- `36f216647299c0a347a859a69c75ebc37024cc86` — clock Stueckelberg Legendre--Dirac PASS and global boundary.
+- `36f216647299c0a347a859a69c75ebc37024cc86` — clock Legendre--Dirac pass.
+- `288bab4cf6e7308a83d1b23b127f3d681a5c1706` — bare same-base clock covariantizer no-go.
+- `84fc456e352d785d3da6027a84b5bf8318d4e624` — constraint-current trivialization / relative-Diff no-go.
+- `a03b976bae81ec7b17271436772c662c5d70237d` — same-base scalar reducibility / embedding-map resolution.
+- `f684d06c823e4089f9ae9dfeacfd11d9ad0e13f6` — embedding pullback Stueckelberg theorem / source-foliated localizer.
