@@ -1,291 +1,214 @@
 # Open questions
 
-**Mise à jour : 2026-09-07**
+**Mise à jour : 2026-09-10**
 
-## P0 — FRONTIÈRE ACTUELLE : contrainte parentale et cohomologie géométrique relative
+## P0 — FRONTIÈRE ACTUELLE : premier coefficient parent scalar/HDA non fermé à `O_3`
 
-### OQ-001 — Unique parent scalar constraint
+### OQ-001 — Unique parent scalar constraint beyond `O_2`
 
 Construire ou réfuter une unique contrainte scalaire parentale sur **un seul phase space gravitationnel**, avec une seule Diff/HDA parentale, deux matières indépendantes own-sheet et deux métriques induites.
 
-La route locale regular finite-jet est déjà `REFUTED`. La route survivante autorise un physical slice projector spatialement pseudodifférentiel/elliptique et confine la dépendance en momenta au retour vertical FP.
-
-Le first deformation explicite actuel est
+Le résultat local actuel est :
 
 \[
-C_1[u]=\langle D_q\widehat C_-^m[u],f_1\rangle+\widehat C_-^m[\phi_1u],
+\boxed{\mathcal O_2^{ref}=0}
 \]
 
-avec
+sur le regular nonzero-mode FP patch, dans la classe avec une paire ADM/Holst, readouts spatiaux physiques configuration-only sur la reduced slice, deux KG canoniques, même parent descriptor pull-over, prescription zero/boundary fixée et pas de direct cross-matter density.
+
+Le mixed odd-mass/even-spin Cartan compatibility block a maintenant été testé : pour connection-blind matter,
 
 \[
-f_1=-2H(q-\bar q),\qquad H=I-RQ,
+S_{comp}=\int B_I\wedge T_-^I
 \]
 
-et le first FP descriptor correction
+élimine exactement vers
 
 \[
-\phi_1(N,0)=\bigl(\ell_1N+T X_N\ell_1,\;N d_1^{ij}\partial_jT\bigr).
+B=0,\qquad \varpi_-=\omega[e_-],\qquad \iota^*\Omega_{comp}=0,
 \]
 
-Sous les hypothèses locales/régulières déclarées,
+et ne produit pas de nouveau Gauss/Diff/scalar reduced term.
+
+`PROVED_HERE` sous les hypothèses documentées dans `research/derivations/2026-09-10_mixed_MJ_Cartan_compatibility_22_iteration_pass.md`.
+
+Le prochain test local est donc le **coefficient complet `O_3`**, en gardant séparés : readout jets, descriptor/full-FP jets, parent gravitational cubic terms, matter Taylor terms, and section/localizer reactions.
+
+**Falsificateur :** trouver des données compact-support/source-rich pour lesquelles le `O_3` residual ne peut pas être absorbé par la classe géométrique admissible sans nouvelle paire canonique, direct cross-matter interaction ou momentum dependence horizontale interdite.
+
+---
+
+## P0 — Readout nonlinear geometry
+
+### OQ-002 — Intrinsic readout Hessian / dynamic soldering selector
+
+Les contraintes parentales fixent le second jet du constraint embedding `iota`, pas automatiquement le Hessien intrinsèque du physical readout `r_sigma`.
+
+Pour inverse-soldering/dynamic midpoint,
 
 \[
-\boxed{\delta_0 C_1=0}
+B=HG^{-1}H+S,
 \]
 
-modulo le parent spatial/structure-function representative (`PROVED_HERE`).
+et `S` n'est pas fixé par l'involutivité seule.
 
-**Next equation:**
+Déterminer quel principe géométrique supplémentaire sélectionne `S` sans introduire de nouveau champ propagant.
 
-\[
-\boxed{\delta_0C_2=-\frac12[C_1,C_1]_{def}.}
-\]
+### OQ-003 — Full `O_3` descriptor coefficient
 
-### OQ-021 — Geometric relative second-order obstruction
+Développer le coupled FP lapse+shift map jusqu'au coefficient nécessaire à `O_3`, avec variations de `M^{-1}`, normal scale, spatial projector, state-dependent anchor and source-target embedding terms.
 
-L'abélianisation locale montre que la fermeture first-class **non restreinte** est formellement trop flexible : des counterterms arbitraires dépendant des gauge coordinates peuvent localement réparer les sources de courbure ordre par ordre.
+### OQ-004 — Source-rich geometric obstruction class
 
-Le vrai test est donc relatif à la classe `C_geom` des corrections qui proviennent uniquement de :
+Construire explicitement l'espace des corrections `C_geom^(3)` provenant uniquement de :
 
-- Taylor jets de `g_\pm[z]` ;
-- full FP-equivariant off-slice extension ;
-- geometric descriptor pull-over `Phi` ;
+- readout Taylor jets ;
+- full FP-equivariant extension ;
+- geometric descriptor pull-over ;
 - existing parent gravitational variables ;
-- two independent own-sheet minimal matter sectors ;
+- two independent own-sheet minimally coupled matter sectors ;
 - no extra canonical pair.
 
-Calculer
-
-\[
-S_2=-\frac12[C_1,C_1]_{def}
-\]
-
-et décider si
-
-\[
-\boxed{S_2\in\delta_0(C_{geom}^{(2)})}
-\]
-
-ou non.
-
-**Falsificateur décisif actuel :** compact-support/source-rich data pour lesquelles
-
-\[
-\boxed{S_2\notin\delta_0(C_{geom}^{(2)})}.
-\]
-
-Cela donnerait un vrai Layer-II no-go pour la route one-parent pseudodifférential/full-FP, même si un unrestricted clock-dependent homotopy repair existe.
-
-### OQ-022 — Homotopy repair versus geometric `C_2`
-
-Comparer le repair non restreint du modèle local abélianisé,
-
-\[
-C_{2,A}^{hom}\sim \frac12T^B\{C_{1,B},C_{1,A}\}_{phys},
-\]
-
-au geometric ansatz
-
-\[
-\begin{aligned}
-C_2^{geom}[u]
-={}&\frac12\langle D_q^2\widehat C_-^m[u][f_1,f_1]\rangle
-+\langle D_q\widehat C_-^m[u],f_2\rangle\\
-&+\langle D_q\widehat C_-^m[\phi_1u],f_1\rangle
-+\widehat C_-^m[\phi_2u]
-+C_{2,G/FP}^{geom}[u].
-\end{aligned}
-\]
-
-avec `f_2` contraint par le second fundamental form et `phi_2` par l'expansion du full FP pull-over.
-
-**Question :** le homotopy repair est-il représentable, modulo vertical/spatial constraints et field redefinitions admissibles, par ce même geometric readout/descriptor chain rule ?
-
-### OQ-023 — Matter-minimality discriminator at second order
-
-Si un unrestricted repair contient des direct mixed matter-response products, vérifier sa variation par rapport à `psi_+` et `psi_-`.
-
-**Falsificateur :** une variation croisée qui ne peut pas être réécrite comme variation via les induced metric readouts viole exact own-sheet matter minimality et exclut ce repair de `C_geom`.
-
-### OQ-024 — Field-theory validity of local Abelianized homotopy picture
-
-La formal unobstructedness a été prouvée dans le modèle finite-dimensional regular Abelianized. Déterminer ce qui survit pour le vrai nonzero-mode field-theory patch :
-
-- functional domains ;
-- elliptic inverse operators ;
-- zero/boundary modes ;
-- HDA structure functions ;
-- convergence/formal versus actual local existence.
-
-Statut actuel de l'extrapolation générale : `CONJECTURE`.
+Tester si le residual `S_3` appartient à `delta_0(C_geom^(3))` modulo Gauss/Diff, vertical constraints et field redefinitions admissibles.
 
 ---
 
-## P0 — Full FP / readout geometry
+## P0 — First-order Cartan/Holst completion
 
-### OQ-025 — Second descriptor coefficient `phi_2`
+### OQ-005 — Exact nonlinear source-target 4-form
 
-Développer explicitement le full coupled FP lapse+shift map à second ordre, en incluant :
+Écrire une seule action parent Cartan/Holst avec :
 
-\[
-\delta \mathcal M^{-1}
-=-\mathcal M^{-1}(\delta\mathcal M)\mathcal M^{-1},
-\]
+- one parent `(e,omega)` gravity sector ;
+- graph readouts `e_±=E_±[z]` ;
+- two own-sheet matter sectors ;
+- source-target embedding/localizer ;
+- zero-curvature compatibility sector for non-common readout connection ;
+- one parent Lorentz/Diff group.
 
-le matter-dressed normal scale, le spatial projector et les state-dependent anchor terms.
+Le graph-master + compatibility pieces existent séparément et passent leurs tests locaux ; leur assemblage coefficient-complet 4D all-orders reste `CONJECTURE`.
 
-Objectif : fournir `phi_2` sans ajouter de physical momentum dependence dans le spatial readout.
+### OQ-006 — Dirac / spin-current matter
 
-### OQ-026 — Source-dependent second fundamental form
+Le théorème d'élimination exact du bloc `B wedge T_-` utilise `delta S_m/delta varpi_-=0`, vrai pour KG mais faux pour la matière de Dirac.
 
-Le mixed TT–scalar normal jet `B_2^{TT,S,N}` est nonzero et pseudodifferential order zero sur le benchmark nonparallel.
-
-Étendre son calcul au full coupled matter source afin de déterminer le `f_2` réellement imposé par la one-parent gravitational constraint manifold, pas seulement le frozen-source gravitational Hessian.
-
-### OQ-027 — Zero-total-momentum / boundary corner
-
-Le mixed symbol contient un angular projector de type
+Avec un spin current `J_spin`, l'équation devient schématiquement
 
 \[
-T_{AB}p_Ap_B/p^2
+L_e(B)+J_{spin}+J_\lambda=0.
 \]
 
-quand le total momentum tend vers zéro. Fixer la prescription globale/boundary et déterminer si ce corner crée un réel obstruction ou seulement un charge/boundary datum.
+Déterminer si `B!=0` reste purement algébrique/second-class sans correction symplectique horizontale nuisible ni nouveau Lorentz-connection DOF.
+
+### OQ-007 — Strong-field / degenerate coframe patches
+
+Tester si le map algébrique `L_e` et les FP/localizer blocks restent de rang maximal lorsque le readout coframe approche des régions strong-field, horizons coordinate-dependent, caustics, branch crossings or degeneracy.
 
 ---
 
-## P0 — 2024 action: interaction integrability and DOF closure
+## P0 — Boundary / asymptotic completion
 
-### OQ-018 — Explicit nonlinear interaction functional
+### OQ-008 — Full Wald–Zoupas / BMS audit
 
-The 2024 EPJC action defines interaction tensors through local variational derivatives but does not provide a complete explicit nonlinear `mathcal S, bar mathcal S` outside the Newtonian regime.
-
-Construct an explicit interaction functional satisfying simultaneously:
-
-- the intended cross-source structure;
-- the required Bianchi/Noether identities;
-- Helmholtz / inverse-variational integrability;
-- own-sheet matter minimality;
-- no additional propagating spin-2 pair.
-
-**Falsificateur :** prove that no local functional in a clearly stated class can satisfy all five requirements.
-
-### OQ-019 — Rank-one TT repair of the 2024 two-EH principal sector
-
-Under the audited assumption that no hidden pure-gravity two-derivative term in the unspecified interaction sector changes the principal TT Hessian, the displayed `kappa=-1` two-EH block is nondegenerate and indefinite.
-
-A one-graviton repair must therefore exhibit an actual degeneracy/constraint/gauge mechanism. Test the minimal target
+Le secteur Poincare stationnaire centré Kerr passe :
 
 \[
-K_{TT}=\lambda\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\qquad \lambda>0,
+E_-=-E_+,
+\qquad
+J_-=+J_+,
 \]
 
-or derive a no-go for realizing it covariantly without spoiling matter minimality.
+et aucun finite new `MJ` correction à `E_ADM` ou `J_ADM` n'est forcé sous standard RT/Holst falloffs.
 
-### OQ-020 — Source-rich selector for nonlinear readout jets
+Mais le project a déjà établi que le hard radiative block est anti-Poisson alors que le minimal soft canonical block est Poisson. Il faut donc traiter séparément :
 
-Determine whether the two independent matter sectors make the projection of the full coupled solution space onto gravitational configurations locally open/submersive strongly enough to select normal components of the readout jets. Broad universal `mu` selection is already scope-corrected; the target is now the geometric normal second fundamental form, not a chart coefficient.
+- hard news/shear ;
+- Coulomb/Bondi mass and angular aspect ;
+- Goldstone/soft modes ;
+- memory ;
+- corner terms ;
+- flux balance.
 
----
+**Question :** existe-t-il un source-target/oriented groupoid implementation du JSG qui reproduit les translation/Lorentz charges sans demander une unique symplectic character sur tout le BMS phase space ?
 
-## P0 — Layer I : tests encore non fermés
+### OQ-009 — Generic nonlinear boost / center-of-mass readout
 
-### OQ-005 — Gauge-invariant observable transfer matrix
+Le centered Kerr benchmark a `K_i=0`. Calculer le generic RT boost/center-of-mass charge under the sheet map, including subleading parity-sensitive metric coefficients.
 
-Calculer un transfert dans des observables gauge-invariants : curvature/comoving perturbation, relative entropy/isocurvature, dust density contrast et radiation acoustic phase.
+### OQ-010 — NUT / dual / torsion boundary sectors
 
-### OQ-006 — Supercurvature/global spectral sector
-
-Le statut physique/global des modes `0<Lambda<1` dépend des boundary conditions et de la normalisabilité sur `H^3`.
-
-### OQ-007 — Scalar zero-boundary modes
-
-Chercher des solutions physiques non nulles avec données Møller modifiées nulles aux deux bords.
-
-### OQ-008 — Nonlinear scalar stability
-
-Tester le premier ordre nonlinear où les scalar modes se couplent entre eux et au TT/common sector sans nouvelle paire homogène.
+Le standard torsion-free zero-NUT Holst sector passe. Tester les sectors où dual charges, torsion or nontrivial corner data may make the `E delta Gamma` boundary term physical.
 
 ---
 
 ## P1 — Global reduced geometry
 
-### OQ-009 — Hard/soft/Coulomb base versus fibre
+### OQ-011 — Stratified/fibered Layer-I object
 
-Déterminer si les full BMS soft modes doivent être base/corner data ou de vraies paires symplectiques verticales. Respecter le benchmark JSG `P^mu odd`, `J^{mu nu} even`.
+Le current evidence favors a stratified/fibered reduced groupoid over hard, soft, Coulomb, cosmological and boundary strata rather than one uniform global symplectic involution.
 
-### OQ-010 — Full Wald-Zoupas audit
+Construct or refute that object explicitly.
 
-Étendre les charge-balance tests au full Lorentz/supertranslation/superrotation sector.
+### OQ-012 — Global source-foliation / Gribov / caustics
 
-### OQ-011 — Kerr strong-field fibre arrows
+The local source-target embedding and York/FP sections are only patchwise. Determine transition functions, zero modes, Gribov-like failures and caustics.
 
-Benchmark stationnaire : `(M,a)->(-M,-a)`, `J->J`. Construire ou réfuter les radiative cross-boundary arrows sur un strong-field patch contrôlé.
+### OQ-013 — Kerr strong-field fibre arrows
 
-### OQ-012 — Strong-field dressed-exponential invertibility
-
-Tester caustics, branch crossings et global one-to-one character.
+Benchmark exact `(M,a)->(-M,-a)`, `J->J` beyond asymptotic weak field and determine whether the readout graph remains smooth/invertible on controlled strong-field patches.
 
 ---
 
 ## P1 — Matter / observables
 
-### OQ-013 — Own-sheet geodesics with finite backreaction
+### OQ-014 — Own-sheet geodesics with finite backreaction
 
-Vérifier dans le fully reduced coupled variation que les corrections finies sont de la gravitational self-force ordinaire et non une nonminimal fifth force.
+Verify that fully reduced finite corrections remain ordinary gravitational self-force in each physical readout rather than a nonminimal fifth force.
 
-### OQ-014 — Dirac / Yang-Mills
+### OQ-015 — Yang–Mills
 
-Étendre les one-HDA/readout tests à Dirac et Yang-Mills une fois le lift parent clarifié.
+Extend the one-parent/readout tests to Yang–Mills after the Lorentz-spin-current branch is clarified.
 
-### OQ-015 — Cosmological observables
+### OQ-016 — Cosmological observables
 
-Si Layer I continue de passer, calculer growth/transfer functions, lensing/probe geodesics, tensor phase shifts et dust/radiation transition signatures.
+If the local parent closure continues to pass, compute growth/transfer functions, lensing/probe geodesics, tensor phases and dust/radiation transitions. Published Janus source laws remain benchmarks, not imposed identities.
 
 ---
 
 ## P1 — Relation au corpus Janus
 
-### OQ-016 — Historical source laws as benchmarks
+### OQ-017 — Historical source laws as benchmarks
 
-Comparer quantitativement la source dérivée avec les facteurs publiés : dust `V=W=1`, radiation `V=b/a`, `W=a/b`. Ne pas les réimposer comme exact one-parent identities.
+Compare quantitatively the derived source map with published dust/radiation factors such as `V=W=1`, `V=b/a`, `W=a/b` in the precise source conventions where they appear.
 
-### OQ-017 — Published pull-over maps
+### OQ-018 — Published pull-over maps
 
-Identifier précisément dans les sources primaires quels pull-overs sont effectivement publiés, lesquels sont gauge/frame transports, et lesquels appartiennent uniquement à notre completion.
+Identify precisely which pull-overs / bivariations / conjugations are actually in Petit–Souriau–Janus sources and which belong only to this completion.
 
 ---
 
 ## P2 — Routes à ne pas rouvrir sans hypothèse explicitement changée
 
-Déjà `REFUTED` dans leurs classes documentées :
+Already `REFUTED` in documented classes:
 
-- two independent EH/GR kinetic sectors as a one-graviton completion without explicit degeneracy/constraint mechanism ;
+- two independent EH/GR kinetic sectors without an explicit degeneracy mechanism ;
 - metric-only local natural antipode ;
 - fixed/state-independent inverse soldering as generic dynamics ;
-- strict midpoint reciprocity as healthy scalar dynamics ;
-- free dynamic soldering as an independent dynamics selector ;
 - exact bivariation + two generic vacuum Einstein constraints ;
-- configuration-only odd-TT one-HDA local lift ;
-- regular finite-jet same-slice gauge-even / TT-odd one-state lift ;
-- regular momentum-dependent additive two-matter repair ;
-- pure-gravity regular auxiliary repair ;
-- generic local non-additive `F(C_+,C_-)` under exact independent minimality ;
-- generic local matter-dependent readouts under exact independent minimality ;
-- generic direct local cross-matter action leaving own-sheet canonical KG unchanged while sourcing the opposite metric ;
-- Bianchi/zero-divergence alone as unique selector ;
-- exact historical radiation `V=b/a` repaired only by regular local anti-symplectic re-extension ;
-- FLRW closure as nonlinear coefficient selector ;
-- direct hard `G_S` substitution into the cosmological zero mode ;
-- frozen/off-slice `[J,N]V` commutator as standalone physical no-go after full FP extension ;
-- universal DeWitt autonomous-minus-ADM anchor as condition on the full one-parent completion ;
-- intrinsic own-metric matter `{C_1,C_1}` as standalone second-order Layer-II obstruction ;
-- readout lift-curvature computed before specifying the parent scalar anchor as independent no-go ;
-- unrestricted local first-class closure as a sufficient/predictive selector.
+- regular finite-jet same-slice gauge-even / physical-odd one-state lift ;
+- generic horizontal momentum-dependent two-matter readout repair ;
+- pure-gravity regular auxiliary repair of that mixed-matter obstruction ;
+- direct local cross-matter action preserving exact independent own-sheet matter dynamics ;
+- Bianchi/zero-divergence alone as unique nonlinear selector ;
+- FLRW closure alone as nonlinear selector ;
+- full linear antipode on parent gauge directions ;
+- stationary exact hard reversing symmetry after the nonzero five-graviton resonance test ;
+- a second kinetic Lorentz connection merely because `e_-!=e_+` in the KG compatibility class ;
+- pointwise extension of the pure-spin `p_-^par=+p_+^par` sign to all mixed mass-spin orders ;
+- treating mixed Cartan compatibility itself as the remaining KG P0 after its exact auxiliary elimination.
 
 ---
 
 ## P3 — QFT
 
-Paused until the relative geometric classical constraint problem is resolved. No quantum conclusion is promoted from current reduced/local PASSes.
+Paused as a completion claim. Existing no-gos remain active for standard positive-energy Hilbert/Fock implementations with naive opposite spin-2 coupling or backward-common-energy minus kets. No classical PASS is promoted to quantum consistency.
