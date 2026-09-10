@@ -4,19 +4,20 @@
 
 ## État en une phrase
 
-La piste survivante est désormais beaucoup plus nette : **un seul phase space gravitationnel Cartan/Holst, deux readouts physiques `g_±[z]`, deux matières own-sheet indépendantes, une seule Diff/Lorentz parentale, readouts spatiaux physiques configuration-only sur la slice réduite, reconstruction normale/extrinsic-curvature/charges via le même couple canonique, localizers/embedding auxiliaires à zéro DOF**. La HDA locale testée passe jusqu’à `O_2` dans cette classe ; le Newtonien linéaire, les benchmarks Kerr/JSG de charge, le leading spin Kerr et son passage ADM→Holst passent sans second graviton ni second `omega`. La frontière P0 est maintenant le **mixed odd-mass / even-spin Cartan compatibility test** dans lequel `e_- != e_+` et où la connexion compatible auxiliaire devient réellement nontriviale.
+La piste survivante reste : **un seul phase space gravitationnel Cartan/Holst, deux readouts physiques `g_±[z]`, deux matières own-sheet indépendantes, une seule Diff/Lorentz parentale, readouts spatiaux physiques configuration-only sur la slice réduite, reconstruction normale/extrinsic-curvature/charges via le même couple canonique, embedding/localizers/compatibility auxiliaires à zéro DOF**. La HDA locale passe jusqu’à `O_2` dans la classe déclarée ; Newtonien full-FP, Kerr/JSG, leading spin, ADM→Holst, stationary Poincare boundary et maintenant le **mixed odd-mass/even-spin compatibility block** passent sans second graviton ni seconde connexion cinétique. La nouvelle frontière locale P0 est le **full parent scalar/HDA coefficient à `O_3`**. La frontière globale la plus discriminante reste **BMS/Wald–Zoupas/soft/corner/radiative flux**.
 
 ---
 
 ## 1. Discipline de statut
 
-- `SOURCE_JANUS` : métriques conjuguées/deux géodésiques/lois de source croisées/grading JSG quand ils proviennent des sources Petit–Souriau–Janus.
-- `PROVED_HERE` : one-parent architecture, full-FP/York, embedding source–target, localizers second-class, readout graph-master, Kerr/ADM/Holst constructions dérivées ici.
-- `KNOWN_THEOREM` : résultats standards GR/Holst/ADM/elliptiques utilisés comme briques.
-- `CONJECTURE` : full nonlinear 4D all-orders Born–Janus action and global completion.
-- `REFUTED` : routes fermées dans leurs classes documentées.
+- `SOURCE_JANUS` : assertions effectivement présentes dans Petit/Souriau/Janus/JSG.
+- `PROVED_HERE` : dérivations établies dans ce projet sous hypothèses explicites.
+- `KNOWN_THEOREM` : résultats standards externes utilisés comme briques.
+- `NUMERICAL_EVIDENCE` : uniquement évidence numérique.
+- `CONJECTURE` : complétion possible mais non démontrée.
+- `REFUTED` : route fermée dans la classe explicitement testée.
 
-Ne pas appeler « Janus publié » nos reconstructions.
+Ne jamais appeler « Janus publié » les reconstructions inventées ici.
 
 ---
 
@@ -34,13 +35,13 @@ avec deux readouts
 g_+[z],\qquad g_-[z],
 \]
 
-et deux secteurs matière indépendants
+et deux matières indépendantes
 
 \[
 S_m^+[g_+[z],\psi_+]+S_m^-[g_-[z],\psi_-].
 \]
 
-Le signe Janus linéaire vient du tangent des readouts sur le quotient physique :
+Le signe Janus linéaire vient du tangent des readouts sur le quotient physique,
 
 \[
 Dg_-|_{phys}=-Dg_+|_{phys},
@@ -54,13 +55,13 @@ Les cross-sources viennent par chain rule :
 (Dg_+)^\dagger T_+ +(Dg_-)^\dagger T_-.
 \]
 
-`PROVED_HERE` pour la structure variationnelle graph-master ; architecture globale all-orders `CONJECTURE`.
+`PROVED_HERE` pour la structure variationnelle graph-master ; full 4D all-orders architecture `CONJECTURE`.
 
 ---
 
-## 3. Split parent constraint embedding / physical readout
+## 3. Parent constraint embedding ≠ physical readout
 
-Il faut distinguer :
+Il faut distinguer
 
 \[
 \iota:\mathcal P_{red}\to\mathcal C_{parent}
@@ -74,29 +75,27 @@ r_\sigma:\mathcal C_{parent}\to\mathrm{Met},
 \mathscr E_\sigma=r_\sigma\circ\iota.
 \]
 
-Les contraintes parentales fixent le second jet de `iota`, pas automatiquement le Hessien intrinsèque de `r_\sigma`.
+Les contraintes parentales fixent le second jet de `iota`, pas automatiquement le Hessien intrinsèque de `r_sigma`.
 
-Donc l’équation de type
+Donc
 
 \[
 A B_2=-J_2
 \]
 
-n’est **pas** un sélecteur universel du Hessien physique de readout. Elle ne vaut que pour la courbure normale du constraint embedding ou une sous-classe target-constraint-preserving.
-
-`PROVED_HERE`; l’ancienne universalisation est `REFUTED`.
+n’est pas un sélecteur universel du physical readout Hessian. `PROVED_HERE`; ancienne universalisation `REFUTED`.
 
 ---
 
-## 4. Dynamic soldering : existence mais non-unicité
+## 4. Dynamic soldering : existence sans unicité
 
 Pour
 
 \[
-g_-=s^Tg_+^{-1}s,
+g_-=s^Tg_+^{-1}s
 \]
 
-sur une direction deck-odd,
+sur une direction odd,
 
 \[
 g_+=G+\epsilon H+\frac{\epsilon^2}{2}B+\cdots,
@@ -104,106 +103,82 @@ g_+=G+\epsilon H+\frac{\epsilon^2}{2}B+\cdots,
 s=G+\frac{\epsilon^2}{2}S+\cdots,
 \]
 
-la deck symmetry donne
+on trouve
 
 \[
 \boxed{B=HG^{-1}H+S.}
 \]
 
-L’involutivité exacte de l’inverse-soldering ne fixe pas `S`.
-
-Donc :
-
-\[
-\boxed{\texttt{REFUTED: inverse-soldering + involutivité sélectionnent un unique nonlinear Hessian}.}
-\]
-
-Le midpoint dynamique est une donnée de reconstruction à sélectionner par une condition physique supplémentaire, pas un nouveau champ propagant.
+L’involutivité ne fixe pas `S`. Le midpoint/soldering dynamique est une donnée de reconstruction, pas une nouvelle paire canonique.
 
 ---
 
-## 5. Local HDA / scalar constraint jusqu’à `O_2`
+## 5. Local HDA jusqu’à `O_2`
 
-Sous les hypothèses : regular nonzero-mode FP patch, une seule paire ADM/Holst, physical spatial readouts configuration-only en reduced Darboux coordinates, deux KG canoniques indépendants, même parent descriptor pull-over, zero/boundary prescription fixée, pas de direct cross-matter density,
+Sous : regular nonzero-mode FP patch, une paire ADM/Holst, physical spatial readouts configuration-only en reduced Darboux coordinates, deux KG canoniques indépendants, même parent descriptor pull-over, zero/boundary prescription fixée, pas de direct cross-matter density,
 
 \[
 \boxed{\mathcal O_2^{ref}=0}
 \]
 
-modulo Gauss/Diff et le représentant de structure-function.
+modulo Gauss/Diff et le representative de structure-function.
 
-Après localisation,
+Donc
 
 \[
 \{C_{loc}[N],C_{loc}[M]\}_D
 =D_{loc}[\beta(N,M)]+O(\varepsilon^3).
 \]
 
-`PROVED_HERE` dans cette classe.
-
-Le rang gravitationnel reste celui de GR : deux configuration DOF par point à l’ordre testé.
+`PROVED_HERE` dans cette classe. Le rang gravitationnel reste celui de GR : deux configuration DOF par point à l’ordre testé.
 
 ---
 
-## 6. Pourquoi `q_\sigma(Q)` reste préférable
+## 6. Physical spatial readout configuration-only reste la ligne préférée
 
-Les anciens tests mixed-matter montrent que genuine horizontal momentum dependence
+Une genuine horizontal dependence
 
 \[
 q_\sigma=q_\sigma(Q,P)
 \]
 
-peut générer des noyaux Poisson mixtes source-rich `T_+T_-` non absorbables par un descriptor gravity-only.
+peut produire des kernels mixtes `T_+T_-` non absorbables dans la classe additive minimale testée.
 
-Le nouveau benchmark Kerr/JSG montre qu’on **n’a pas besoin** d’ouvrir ce canal pour réaliser le spin : le grading complet peut être porté par le même couple canonique via le secteur momentum/extrinsic-curvature/asymptotic charges.
-
-Ainsi la ligne préférée reste
+Les benchmarks Kerr/JSG montrent qu’on n’a pas besoin de ce canal pour le spin. On conserve donc préférentiellement
 
 \[
 \boxed{q_\sigma=q_\sigma(Q)}
 \]
 
-sur la physical slice, avec la dépendance momentum confinée au normal/descriptor/reconstructed `K_\sigma`.
+sur la physical slice, avec momentum dependence confinée au normal/descriptor/reconstructed `K_sigma` et aux asymptotic charges.
 
 ---
 
-## 7. Newtonien covariant full-FP
+## 7. Newtonien full-FP
 
-Au fond Minkowski, de Donder/full-FP donne un involution linéaire `Gamma` qui fixe les gauges et renverse les horizontales physiques. Pour stress conservés :
+Au fond Minkowski, l’involution full-FP fixe les directions de jauge et renverse les horizontales physiques. Pour stress conservés,
 
 \[
 \Gamma^\dagger T=-T.
 \]
 
-Les readouts
+Ainsi
 
 \[
-g_+=\eta+h,
+T_{eff}=T_+-T_-,
 \qquad
-g_-=\eta+\Gamma h
-\]
-
-donnent
-
-\[
-T_{eff}=T_+-T_-.
-\]
-
-En statique poussière :
-
-\[
 \Delta\Phi=4\pi G(\rho_+-\rho_-),
 \]
 
-avec like-like attraction et unlike repulsion par géodésiques own-sheet.
+avec attraction like-like et répulsion unlike via les géodésiques own-sheet.
 
-`PROVED_HERE` pour cette completion au linéaire.
+`PROVED_HERE` au linéaire.
 
 ---
 
-## 8. Kerr/JSG : grading charge vs tangent
+## 8. Kerr/JSG : charge grading ≠ local tangent grading uniforme
 
-Le benchmark exact Kerr sous deck est
+Exact Kerr benchmark :
 
 \[
 (M,a)\mapsto(-M,-a),
@@ -211,25 +186,21 @@ Le benchmark exact Kerr sous deck est
 J=Ma\mapsto J.
 \]
 
-`PROVED_HERE` à partir de la géométrie Kerr standard.
-
-Une charge deck-even satisfait
+Une charge even satisfait
 
 \[
 dJ\circ\Gamma=dJ.
 \]
 
-Elle annihile donc les tangents deck-odd. Sur la sous-variété exacte Kerr `(M,a)`, `dJ=0` à Minkowski parce que `J=Ma` ; mais sur le full ADM asymptotic phase space, `dJ_{ADM}\neq0` sur les modes de spin.
+Sur la sous-variété exacte `(M,a)`, `dJ=0` à Minkowski ; sur le full ADM phase space, `dJ_ADM!=0` sur les spin modes. Cela impose un full-phase-space even tangent dans le même couple canonique, pas un second graviton.
 
-Cela impose une composante `+1` dans le **full** tangent, mais pas un second graviton.
-
-`PROVED_HERE` sous identification lisse JSG/ADM charge.
+`PROVED_HERE` sous identification lisse JSG/ADM.
 
 ---
 
-## 9. Base PT + anti-cotangent = grading JSG complet
+## 9. Base PT + anti-cotangent = grading JSG au niveau ADM linéaire
 
-Le unfolded first-jet sheet map est
+Le unfolded first jet est
 
 \[
 h^D_{ij}(x)=-h_{ij}(-x),
@@ -237,56 +208,33 @@ h^D_{ij}(x)=-h_{ij}(-x),
 p_D^{ij}(x)=+p^{ij}(-x).
 \]
 
-Avec les surface charges ADM standard :
+Les charges ADM donnent
 
 \[
-\boxed{
-(E,P_i,J_i,K_i)_-
-=(-E,-P_i,+J_i,+K_i)_+.
-}
+\boxed{(E,P_i,J_i,K_i)_-=(-E,-P_i,+J_i,+K_i)_+.}
 \]
 
-Donc
+Donc `P^mu` odd et `J^{mu nu}` even comme dans le JSG (`SOURCE_JANUS`).
 
-\[
-P^\mu\text{ odd},
-\qquad
-J^{\mu\nu}\text{ even},
-\]
-
-comme dans le JSG (`SOURCE_JANUS`).
-
-`PROVED_HERE` au linear ADM charge level.
-
-`REFUTED` : `J` even avec `dJ!=0` force `D_Pq_-!=0`.
+`REFUTED` : `J` even force `D_Pq_-!=0`.
 
 ---
 
-## 10. Leading Kerr spin with one pair
+## 10. Leading Kerr spin : une seule paire
 
 Dans une common stationary exterior section,
 
 \[
-\beta_i^J
-=2G\frac{(\mathbf J\times\mathbf x)_i}{r^3},
+\beta_i^J=2G\frac{(\mathbf J\times\mathbf x)_i}{r^3},
 \]
 
-et avec
-
 \[
-\dot q=2NK+\mathcal L_\beta q,
-\]
-
-on obtient
-
-\[
-\boxed{
 K^+_{ij}
 =\frac{3G}{r^3}
-[n_i(\mathbf J\times\mathbf n)_j+n_j(\mathbf J\times\mathbf n)_i].}
+[n_i(\mathbf J\times\mathbf n)_j+n_j(\mathbf J\times\mathbf n)_i].
 \]
 
-Il est tracefree/divergence-free sur `r>0` et son ADM angular momentum vaut `J`.
+Il est tracefree/divergence-free pour `r>0` et son ADM angular momentum vaut `J`.
 
 Avec
 
@@ -296,83 +244,55 @@ N_-=-N_+,
 \beta_-^J=\beta_+^J,
 \]
 
-on trouve
-
 \[
-\boxed{K_-^{own}=-K_+^{own}.}
+K_-^{own}=-K_+^{own},
+\qquad
+p_-^{par}=+p_+^{par}
 \]
 
-La parent-oriented symplectic convention donne pourtant
-
-\[
-\boxed{p_-^{par}=+p_+^{par}.}
-\]
-
-Ces deux relations sont compatibles car `p_-^{par}=-p_-^{own}`.
+au leading pure-spin order.
 
 `PROVED_HERE`.
 
 ---
 
-## 11. Premier passage Cartan/Holst explicite
+## 11. Holst normal reflection / one Gauss
 
-Sur le torsion-reduced Holst phase space :
-
-\[
-A=\Gamma[E]+\gamma K.
-\]
-
-Le normal reflection est
+Sur le torsion-reduced Holst phase space,
 
 \[
-\boxed{\mathcal R_n:(E,K)\mapsto(E,-K)}
+A=\Gamma[E]+\gamma K,
 \]
 
-ou
+et
 
 \[
-\boxed{A\mapsto2\Gamma[E]-A.}
+\mathcal R_n:(E,K)\mapsto(E,-K),
+\qquad
+A\mapsto2\Gamma[E]-A.
 \]
 
-Modulo le standard fixed-boundary `E\delta\Gamma` term :
+Modulo le standard fixed-boundary `E delta Gamma` term,
 
 \[
-\boxed{\mathcal R_n^*\Omega_H=-\Omega_H,\qquad \mathcal R_n^2=I.}
+\mathcal R_n^*\Omega_H=-\Omega_H,
+\qquad
+\mathcal R_n^2=I.
 \]
 
-Les contraintes se transforment, dans les représentants standards, comme
+Constraint zero-set :
 
 \[
 G_i\mapsto-G_i,
 \qquad
 D_a\mapsto-D_a,
 \qquad
-C\mapsto C,
+C\mapsto C.
 \]
 
-et le constraint zero-set est invariant.
+Pour une common metric/coframe spin channel, `n->-n`, `K->-K`, mais la même spacetime Lorentz connection `omega` suffit. Donc leading Kerr spin ne demande ni second `omega` ni second Lorentz group.
 
 `PROVED_HERE`.
-
-Pour une common metric/coframe spin channel, le même torsion-free Lorentz connection se décompose avec
-
-\[
-n\mapsto-n,
-\qquad
-K\mapsto-K,
-\]
-
-mais
-
-\[
-\omega^{IJ}\mapsto\omega^{IJ}.
-\]
-
-Donc le leading Kerr spin ne demande aucun `omega_-` indépendant et aucune seconde Lorentz gauge group.
-
-`PROVED_HERE`.
-
-Checkpoint : `research/derivations/2026-09-10_Holst_normal_reflection_spin_channel_and_single_Gauss_pass.md`.
 
 ---
 
@@ -384,129 +304,196 @@ Quand
 e_-^I=M^I{}_Je^J
 \]
 
-avec `M(x)` non-Lorentz et variable, aucune connexion compatible torsion-free `omega_-` universellement algébrique en `(e,omega,M)` sans `dM` n’existe.
+avec `M(x)` non-Lorentz variable, aucune connexion torsion-free universellement algébrique en `(e,omega,M)` sans `dM` n’existe.
 
-`PROVED_HERE` / no-go.
-
-La route survivante est le bloc de compatibilité auxiliaire sans terme de courbure :
+La route survivante est
 
 \[
 S_{comp}=\int B_I\wedge(de_-^I+\varpi_-^I{}_J\wedge e_-^J),
 \]
 
-avec `B,varpi_-` zero-DOF après contraintes/réduction sur le patch régulier.
-
-`PROVED_HERE` pour le bloc local ; son intégration dans le full 4D action reste `CONJECTURE`.
+sans `R[varpi_-)`.
 
 ---
 
-## 13. Source–target embedding / York–CMC
+## 13. Nouveau résultat : mixed odd-mass / even-spin compatibility PASS
 
-Les embedding variables `X^mu(sigma),P_mu` sont un Stueckelberg/section sector à zéro DOF avec
+Prendre une famille locale régulière
+
+\[
+\boxed{
+e_\sigma(M,J)=\bar e+\sigma M u+Jv+\sigma MJw+O(M^2,J^2).}
+\]
+
+La connexion torsion-free naturelle satisfait
+
+\[
+\boxed{
+\varpi_\sigma
+=\bar\omega
++\sigma M D\omega[u]
++J D\omega[v]
++\sigma MJ\bigl(D\omega[w]+D^2\omega[u,v]\bigr)
++\cdots .}
+\]
+
+Donc le mixed local `MJ` connection coefficient est odd dans cette section, bien que la charge `J_ADM` reste even.
+
+Pour connection-blind matter (notamment KG), les equations du compatibility block donnent exactement
+
+\[
+T_-^I=0,
+\qquad
+ e_{-[J}\wedge B_{I]}=0.
+\]
+
+Sur un coframe nondegenerate, le map algebraic `L_e` est invertible ; donc
+
+\[
+\boxed{B=0,\qquad \varpi_-=\omega[e_-].}
+\]
+
+Par suite,
+
+\[
+\boxed{
+S_{comp}^{red}=0,
+\qquad
+iota^*\Theta_{comp}=0,
+\qquad
+iota^*\Omega_{comp}=0.}
+\]
+
+La contribution reduced du compatibility block à Gauss/Diff/scalar est nulle. Avec le localizer régulier, `lambda=0` implique encore `B=0`. Le rang second-class reste stable pour sufficiently small `MJ` tant que l’elliptic/algebraic gap reste ouvert.
+
+`PROVED_HERE` sous : nondegenerate `e_-`, no direct matter spin current to `varpi_-`, no `R[varpi_-)`, regular graph/localizer, no independent boundary `B` edge mode.
+
+Ce résultat est en fait perturbatively all-order sous ces hypothèses.
+
+### Refutations nouvelles
+
+\[
+\boxed{\texttt{REFUTED: }e_-\neq e_+\texttt{ force une seconde kinetic Lorentz connection}.}
+\]
+
+\[
+\boxed{\texttt{REFUTED: le mixed Cartan compatibility block est le KG P0 restant}.}
+\]
+
+\[
+\boxed{\texttt{REFUTED: }p_-^{par}=+p_+^{par}\texttt{ pointwise à tous les mixed mass-spin orders}.}
+\]
+
+Le leading pure-spin sign reste vrai ; les subleading local fields peuvent changer de grading sans changer la charge intégrée.
+
+Checkpoint : `research/derivations/2026-09-10_mixed_MJ_Cartan_compatibility_22_iteration_pass.md`.
+
+---
+
+## 14. Stationary ADM/Holst Poincare boundary PASS
+
+Pour centered stationary Kerr :
+
+- `E_ADM` ne voit que le `1/r` spatial metric coefficient ;
+- `J_ADM` voit le `1/r^3` spin momentum coefficient ;
+- une correction `MJ/r^4` donne zero finite new angular-momentum charge.
+
+Donc
+
+\[
+E_-=-E_+,
+\qquad
+J_-=+J_+.
+\]
+
+Sous standard RT/Holst asymptotics, les Poincare charges Holst coïncident avec ADM et le grading finite Poincare est compatible avec l’automorphism
+
+\[
+\alpha(P_\mu)=-P_\mu,
+\qquad
+\alpha(J_{\mu\nu})=+J_{\mu\nu}.
+\]
+
+`PROVED_HERE` pour le benchmark et l’algèbre ; standard ADM/Holst asymptotic framework `KNOWN_THEOREM`.
+
+Checkpoint : `research/derivations/2026-09-10_ADM_Holst_boundary_Poincare_Kerr_charge_pass.md`.
+
+---
+
+## 15. Source-target embedding / York-CMC
+
+Embedding variables `X^mu,P_mu` forment un section/Stueckelberg sector à zéro DOF avec
 
 \[
 J_\mu=P_\mu-K_\mu
 \]
 
-first-class grâce à l’identité Maurer–Cartan.
+first-class via Maurer-Cartan. Le relative York-CMC localizer a un principal FP symbol elliptique sur le nonzero-mode/fixed-boundary patch.
 
-Le relative York–CMC localizer a principal FP symbol elliptique
-
-\[
-\sigma(M_{rel})\sim |k|^2I_4
-\]
-
-sur le patch nonzero-mode/fixed-boundary et ajoute zéro physical DOF.
-
-Le leading common Kerr `Ma=J` coefficient ne force pas de new relative compensator :
-
-\[
-\boxed{y_{Ma}=0.}
-\]
-
-`PROVED_HERE`.
+Le leading Kerr `Ma=J` common coefficient ne force pas de relative compensator : `y_Ma=0`.
 
 ---
 
-## 14. Stabilité / hyperbolicité
+## 16. Stabilité / hyperbolicité
 
-Le TT effectif garde le principal symbol de GR :
+Le TT effectif garde le principal symbol GR,
 
 \[
 A_{eff}=A_{GR}+\Psi^0.
 \]
 
-Smooth localized weak KG/scalar backgrounds ne forcent pas de thresholdless TT instability dans les canaux testés.
+Smooth localized weak KG/scalar backgrounds ne forcent pas de thresholdless TT instability dans les canaux testés. Le reduced Cauchy principal symbol se factorise en un bloc gravitationnel parent et deux own-sheet KG blocks sous common-time nondegeneracy + elliptic gap.
 
-Le reduced principal symbol factorise en un bloc gravitationnel parent et deux own-sheet KG blocks ; le Cauchy problem réduit est localement bien posé sous common-time nondegeneracy et elliptic gap.
-
-`OPEN` : strong-source/global behavior, strict finite-support causality after constraint elimination.
+`OPEN` : strong-source/global behavior et strict support causality after nonlocal constraint elimination.
 
 ---
 
-## 15. FRONTIÈRE P0 ACTUELLE
+## 17. FRONTIÈRES ACTUELLES
 
-Le leading spin channel ne donne pas de no-go Cartan/Holst.
-
-Le prochain hard test est le **mixed mass–spin Cartan compatibility test** :
+### P0 local
 
 \[
-\boxed{
-\text{odd mass/configuration readout}
-\times
-\text{even spin/normal sector}
-}
+\boxed{\text{full geometric parent scalar/HDA coefficient at }O_3.}
 \]
 
-au premier ordre où
+Il faut assembler explicitement : parent cubic gravity, readout jets, full-FP/descriptor jets, matter Taylor terms, embedding/localizer reactions et vérifier le residual modulo Gauss/Diff/vertical constraints sans nouvelle paire canonique.
+
+Hard falsifier : un source-rich compact-support witness donnant un residual non absorbable dans la classe géométrique admissible.
+
+### P0/P1 boundary-global
 
 \[
-e_-\neq e_+.
+\boxed{\text{BMS / Wald-Zoupas / hard-soft-Coulomb / corner / flux grading}.}
 \]
 
-La shortcut « same connection / opposite normal decomposition » ne suffit alors plus. Il faut activer le zero-DOF compatible connection block et calculer explicitement sa contribution à
+Le project a déjà établi qu’un character symplectic uniforme hard+soft échoue. Il faut maintenant tester une implementation stratified/source-target/oriented plutôt qu’uniforme.
 
-\[
-\Theta_{ext},\qquad G_{IJ},\qquad C,
-\]
+### P1 matter
 
-puis réduire.
-
-Hard falsifier : si après élimination des auxiliaires on obtient
-
-\[
-\iota^*\Omega_{ext}\neq\Omega_H
-\]
-
-par une correction horizontale, ou si une independent Lorentz-connection momentum pair devient nécessaire, la current minimal one-parent completion est `REFUTED` dans cette classe.
+Dirac/spin-current matter, car `delta S_m/delta varpi_- !=0` et l’exact `B=0` theorem KG ne s’applique plus tel quel.
 
 ---
 
-## 16. OPEN majeurs
+## 18. OPEN majeurs
 
-- mixed odd-mass/even-spin first-order Cartan jet ;
-- full Gauss + scalar Dirac bracket avec compatibility/localizer actif ;
-- exact nonlinear source–target 4-form ;
-- parent HDA beyond `O_2` ;
-- global/zero-mode/boundary/BMS/corner structure ;
-- strong-field Kerr and full multipole tower ;
-- global source-foliation/Gribov/caustic issues ;
+- complete `O_3` parent scalar/HDA closure ;
+- intrinsic nonlinear readout selector / dynamic soldering `S` ;
+- exact nonlinear source-target Cartan/Holst 4-form ;
+- Dirac spin-current compatibility ;
+- BMS/Wald-Zoupas soft/corner/radiative flux ;
+- nonlinear boost/center-of-mass charge ;
+- NUT/dual/torsion boundary sectors ;
+- global source-foliation/Gribov/caustics ;
+- strong-field Kerr/readout invertibility ;
 - nonlinear boundedness ;
 - QFT vacuum/unitarity/soft-graviton/microcausality.
 
 ---
 
-## 17. Derniers checkpoints
+## 19. Derniers checkpoints
 
-- `0be21e378b74e9b7c11306fd8de47beeaf40400f` — explicit flat York normal operator / quadratic parent constraint source.
-- `a720fe2d221fb2f3a123b748ae8da15e45deeb89` — two-KG O2 metric Taylor / sign-channel audit.
-- `996e4f0a432858c52f98f49384d9adc8c0c7a5ac` — full-FP static Newtonian regression PASS.
-- `547a89cfaf23c0056efbe3f73756ffbdcadb9a6f` — ADM decomposition/readout Taylor closure of matter+descriptor O2.
-- `9e16a9a1d797d3c215159e160eb1488a32a15fff` — tangential common readout modulus / normal-graph minimality.
-- `6ecca5627ac93a54dde7360734ebf6257729b945` — parent-constraint vs readout Hessian scope correction.
-- `6626e2f0b84ec4b4aebaffab53dd91400db13891` — dynamic soldering Hessian underdetermination / Schwarzschild calibration.
-- `9ffadb0caabf39203ba5eff8e57756d390469149` — Kerr-Schild/JSG charge-vs-tangent grading.
-- `01c735c5814376b31fd9782032f4ba8e49ec5443` — Kerr York–CMC mixed transport / full-phase-space tangent scope correction.
-- `8679dfe227a472ea9cff832fdac0997537eaeaf3` — base PT + anti-cotangent ADM charge grading; no momentum-dependent `q` needed.
-- `42c357b414a49031f8d486c9847c23edfec520aa` — one-pair Kerr spin / opposite normal / charge evolution.
 - `3f4f3c52875b263c098029e684058bdeb99c0767` — Holst normal reflection / single-Gauss leading Kerr spin PASS.
+- `a947c51ce9151113a43b684ba25c06ca7a89ba99` — stationary ADM/Holst Poincare Kerr boundary PASS.
+- `e4d54ccea0a4daa25ee9d38422ecbcc93a8345bc` — mixed `MJ` Cartan compatibility 22-iteration PASS.
+- `93801ae02a09dc7ab079fff3d172e1f5a94f63b1` — claim/no-go/derivation delta for mixed `MJ` pass.
+- `93c03b1c851d3ce0b631b05e6b4b96f40b917405` — open-questions frontier moved to `O_3`.
