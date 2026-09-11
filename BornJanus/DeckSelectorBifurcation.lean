@@ -1,0 +1,93 @@
+import Mathlib
+
+namespace BornJanus
+
+/-- If a solution set is invariant under the deck `k ↦ -k` and has a unique
+solution, every solution at a deck-fixed parent state must lie at `k = 0`. -/
+theorem deck_invariant_unique_solution_is_zero
+    (Sol : ℝ → Prop)
+    (hdeck : ∀ k, Sol k → Sol (-k))
+    (huniq : ∀ x y, Sol x → Sol y → x = y)
+    {k : ℝ} (hk : Sol k) : k = 0 := by
+  have hneg : Sol (-k) := hdeck k hk
+  have hfix : k = -k := huniq k (-k) hk hneg
+  linarith
+
+/-- A nonzero deck-related solution necessarily has a distinct partner. -/
+theorem nonzero_deck_solution_has_distinct_partner
+    (Sol : ℝ → Prop)
+    (hdeck : ∀ k, Sol k → Sol (-k))
+    {k : ℝ} (hk : Sol k) (hk0 : k ≠ 0) :
+    Sol (-k) ∧ (-k ≠ k) := by
+  constructor
+  · exact hdeck k hk
+  · intro h
+    apply hk0
+    linarith
+
+/-- Hence a deck-invariant solution set containing a nonzero point cannot be
+singleton/unique. -/
+theorem nonzero_deck_solution_refutes_uniqueness
+    (Sol : ℝ → Prop)
+    (hdeck : ∀ k, Sol k → Sol (-k))
+    {k : ℝ} (hk : Sol k) (hk0 : k ≠ 0) :
+    ¬ (∀ x y, Sol x → Sol y → x = y) := by
+  intro huniq
+  exact hk0 (deck_invariant_unique_solution_is_zero Sol hdeck huniq hk)
+
+/-- Scalar pitchfork toy selector used only as a normal-form benchmark. -/
+def pitchforkPhi (lambda k : ℝ) : ℝ := k * (k^2 - lambda)
+
+/-- The toy selector is odd in the deck coordinate. -/
+theorem pitchfork_deck_odd (lambda k : ℝ) :
+    pitchforkPhi lambda (-k) = - pitchforkPhi lambda k := by
+  unfold pitchforkPhi
+  ring
+
+/-- Therefore its zero set is deck invariant. -/
+theorem pitchfork_zero_deck_invariant
+    {lambda k : ℝ} (h : pitchforkPhi lambda k = 0) :
+    pitchforkPhi lambda (-k) = 0 := by
+  rw [pitchfork_deck_odd, h]
+  ring
+
+/-- At the critical control value, the toy selector reduces algebraically to
+`k^3`. -/
+theorem pitchfork_at_critical (k : ℝ) :
+    pitchforkPhi 0 k = k^3 := by
+  unfold pitchforkPhi
+  ring
+
+/-- The critical toy equation has the unique real set-theoretic solution
+`k = 0`, despite its vanishing linearization there. -/
+theorem pitchfork_critical_zero_unique {k : ℝ}
+    (h : pitchforkPhi 0 k = 0) : k = 0 := by
+  rw [pitchfork_at_critical] at h
+  exact pow_eq_zero h
+
+/-- Algebraic derivative of the toy normal form with respect to `k`.  This is
+kept as a polynomial identity so the formal core does not depend on analysis. -/
+def pitchforkDk (lambda k : ℝ) : ℝ := 3 * k^2 - lambda
+
+/-- The linearized selector vanishes at the critical symmetric point. -/
+theorem pitchfork_critical_rank_loss : pitchforkDk 0 0 = 0 := by
+  norm_num [pitchforkDk]
+
+/-- On a nonzero broken root satisfying `k^2 = lambda`, the toy selector's
+linearized coefficient is `2*lambda`. -/
+theorem pitchfork_broken_branch_linearization
+    {lambda k : ℝ} (h : k^2 = lambda) :
+    pitchforkDk lambda k = 2 * lambda := by
+  unfold pitchforkDk
+  rw [h]
+  ring
+
+/-- If the broken branch has positive control parameter, its linearized
+selector is regular in the scalar toy model. -/
+theorem pitchfork_broken_branch_regular
+    {lambda k : ℝ} (hlambda : lambda > 0) (h : k^2 = lambda) :
+    pitchforkDk lambda k ≠ 0 := by
+  rw [pitchfork_broken_branch_linearization h]
+  positivity
+
+end BornJanus
