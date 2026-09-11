@@ -65,8 +65,7 @@ theorem pitchfork_critical_zero_unique {k : ℝ}
   rw [pitchfork_at_critical] at h
   exact pow_eq_zero h
 
-/-- Algebraic derivative of the toy normal form with respect to `k`.  This is
-kept as a polynomial identity so the formal core does not depend on analysis. -/
+/-- Algebraic derivative of the toy normal form with respect to `k`. -/
 def pitchforkDk (lambda k : ℝ) : ℝ := 3 * k^2 - lambda
 
 /-- The linearized selector vanishes at the critical symmetric point. -/
@@ -90,9 +89,7 @@ theorem pitchfork_broken_branch_regular
   rw [pitchfork_broken_branch_linearization h]
   positivity
 
-/-- Algebraic kernel of the C1 crossing obstruction.  On a differentiable
-broken relation `lambda = k^2`, the chain rule gives `dLambda = 2*k*dk`.
-At the symmetric point `k = 0`, the control derivative must vanish. -/
+/-- Algebraic kernel of the C1 crossing obstruction. -/
 theorem broken_branch_tangent_at_symmetric_point
     {k dk dLambda : ℝ}
     (hk : k = 0) (hchain : dLambda = 2 * k * dk) :
@@ -100,13 +97,49 @@ theorem broken_branch_tangent_at_symmetric_point
   rw [hk] at hchain
   simpa using hchain
 
-/-- Contrapositive form: a transverse control velocity excludes a finite C1
-broken-branch derivative at the symmetric point. -/
+/-- Contrapositive form of the C1 crossing obstruction. -/
 theorem transverse_control_excludes_smooth_broken_crossing
     {k dk dLambda : ℝ}
     (hk : k = 0) (hdLambda : dLambda ≠ 0) :
     dLambda ≠ 2 * k * dk := by
   intro hchain
   exact hdLambda (broken_branch_tangent_at_symmetric_point hk hchain)
+
+/-- Regular deck-odd reconstruction from an already existing parent odd
+coordinate.  This is the elementary escape from the over-broad claim that
+endpoint asymmetry itself must bifurcate. -/
+def regularOddReadout (c x : ℝ) : ℝ := c * x
+
+/-- The regular parent readout is deck odd. -/
+theorem regularOddReadout_deck (c x : ℝ) :
+    regularOddReadout c (-x) = - regularOddReadout c x := by
+  unfold regularOddReadout
+  ring
+
+/-- It vanishes at the deck-fixed parent point. -/
+theorem regularOddReadout_at_fixed_point (c : ℝ) :
+    regularOddReadout c 0 = 0 := by
+  simp [regularOddReadout]
+
+/-- But it is nonzero away from the fixed parent locus whenever its linear
+coefficient and the parent odd coordinate are nonzero. -/
+theorem regularOddReadout_nonzero
+    {c x : ℝ} (hc : c ≠ 0) (hx : x ≠ 0) :
+    regularOddReadout c x ≠ 0 := by
+  exact mul_ne_zero hc hx
+
+/-- A graph equation `k-c*x=0` has a unique endpoint `k=c*x`; no branch
+singularity is required when the parent odd coordinate itself moves. -/
+theorem regular_graph_unique_endpoint
+    {c x k : ℝ} (h : k - c * x = 0) :
+    k = regularOddReadout c x := by
+  unfold regularOddReadout
+  linarith
+
+/-- The scalar algebraic shadow of `D_k (k-c*x)=1`: finite changes in `k`
+enter the graph equation with coefficient one. -/
+theorem regular_graph_k_increment (c x k dk : ℝ) :
+    ((k + dk) - c * x) - (k - c * x) = dk := by
+  ring
 
 end BornJanus
