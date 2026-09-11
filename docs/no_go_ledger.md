@@ -275,3 +275,29 @@
 **Statut : REFUTED** — Les données QCD peuvent fournir un contrôle constitutif physique seulement si la branche generalized-gauge cesse d'être une pure similarité exacte pour ces observables. La QCD ne fixe ni le couplage Schur Born-Janus ni son signe sans dérivation supplémentaire.
 ## NG-135 — Un freezeout continu du Hessien odd peut éviter toute étape marginale
 **Statut : REFUTED** — Si `B_eff(C)` est continu et change de signe avec cinétique positive régulière, le théorème des valeurs intermédiaires impose `B_eff=0` à un point du trajet; le système linéaire y possède `lambda=0`. Éviter cette étape exige une discontinuité, un endpoint singulier ou un autre mécanisme que le changement de signe continu du Hessien.
+## NG-136 — Le système nonlinear CITV-2007 complet provient d'un Lagrangien naturel régulier à deux coordonnées
+**Statut : REFUTED** — Même avec un metric kinetic général `G_ij(A,q)` et un terme croisé, la connexion imposée par `A''=-Aq'^2`, `q''+2(A'/A)q'-(2/A^3)sinh(3q)=0` n'admet aucune métrique non dégénérée dont la force est un gradient. Le Jacobi relatif 2007 reste un benchmark de signe, pas un parent variational naturel complet.
+
+## NG-137 — Un common second jet 4D-conforme peut produire l'instabilité primordiale dans une phase exactement radiative
+**Statut : REFUTED** — Pour `n_2=s_2`, la contribution chain-rule est proportionnelle à `rho-3p` et s'annule à `p=rho/3`. Les scalings generalized-gauge publiés donnent précisément un tangent/common jet conforme sur le mode homogène.
+
+## NG-138 — L'amplitude relative locale seule peut mémoriser le switch primordial vers l'ère fixe
+**Statut : REFUTED** — Une règle locale activée pour petit `Y=cosh(3q)-1` serait aussi activée dans les faibles champs actuels où `Y=O((M/r)^2)`, réintroduisant l'interaction que le benchmark Schwarzschild 2PM exige d'éteindre.
+
+## NG-139 — Le seuil spectral Schur d'un bloc positif est le critère universel du freezeout gravitationnel
+**Statut : REFUTED** — Ce critère vaut pour élimination stationnaire d'un auxiliaire. Une vraie contrainte Hamiltonienne gravitationnelle ajoute le terme de courbure de contrainte `-lambda^aD^2F_a` et, sur une cosmologie non stationnaire, l'objet final est le propagateur de Jacobi réduit le long de la trajectoire.
+
+## NG-140 — Le generalized gauge exact indépendant des deux feuilles peut être à la fois symétrie complète du parent et mécanisme physique de l'instabilité/freezeout
+**Statut : REFUTED** — Une symétrie exacte garde les observables dimensionless constants le long de l'orbite, préserve l'inertie des Hessians physiques par congruence et, en radiation, son common jet conforme est annihilé par la trace nulle. Un mécanisme physique exige une structure transverse ou la réduction au scaling diagonal.
+
+## NG-141 — La normale du Stueckelberg zero-DOF peut être insérée directement comme anisotropie physique du readout
+**Statut : REFUTED** — La normale d'embedding varie sous les générateurs first-class de refoliation. Un terme primitif `q^2 u_mu u_nu` la transformerait en structure physique préférée. Seule une combinaison full-FP/constraint équivariante dont les variations se compensent est admissible.
+
+## NG-142 — Le seuil bare `Delta_2>1` est un critère invariant de l'instabilité primordiale
+**Statut : REFUTED** — `Delta_2=s_2-n_2` se déplace sous des redéfinitions quadratiques du common scale/clock. L'objet invariant est la classe du second jet modulo le tangent du premier jet, puis le Jacobi réduit après contraintes.
+
+## NG-143 — Un pur clock/Stueckelberg first-class normal dressing produit le facteur radiatif physique apres reduction
+**Statut : REFUTED** — Dans le bloc adapte `L=Pi(dot T-N)-N h(dot T/N)`, la reduction Legendre/Dirac impose `v=1` et donne `C_red=P_T+h(1)`. Le dressing hors-shell de la direction de clock est une reparametrisation/gauge et ne change pas la source reduite. Pour radiation, le terme apparent `Q_r/a-Q_r dot chi` redevient exactement `Q_r/b` apres le shift simultane du momentum du clock.
+
+## NG-144 — Toute structure zero-DOF est equivalente comme porteur possible du facteur Janus
+**Statut : REFUTED** — Un zero-DOF first-class est quotiente comme gauge et son dressing pur est canoniquement trivial dans le bloc adapte. Un zero-DOF second-class de soldering/localizer peut au contraire etre force par `F(s,z)=0` et modifier le readout reduit sans ajouter de paire canonique. Le canal survivant doit donc etre teste dans cette seconde classe, pas dans un simple clock dressing.

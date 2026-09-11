@@ -352,28 +352,51 @@ Preferred candidates: an invariant of an already-existing relational clock/local
 
 **Falsifier:** every such selector either adds a physical scalar pair, breaks own-sheet minimality, spoils HDA closure, or cannot turn the interaction off before the radiation fold.
 
-### OQ-049 — Compute the reduced odd Hessian with the half-density potential
+### OQ-049 — Audit the sign-corrected half-density interaction on the constrained Jacobi flow
 
-Insert the exact half-density/half-determinant interaction in the one-parent graph master and reduce on the existing gravity+matter relational phase space. Compute the kinetic norm and the full Schur-reduced odd Hessian, including stabilizing own-sheet radiation curvature and constrained gravity/readout terms.
+Insert the sign-corrected interaction `+(1/3)(sqrt(nu_+)-sqrt(nu_-))^2` (equivalently `-U_2007` in the homogeneous Lagrangian convention) into the one-parent graph master. Reduce with the actual scalar constraint/gauge conditions and compute its contribution to the physical nonstationary Jacobi operator, including own-sheet matter and constraint-curvature terms.
 
-**PASS:** one physical deck-odd relational eigenmode has positive kinetic norm and transient negative potential/Jacobi exponent in the primordial phase, with no new canonical pair.
+**PASS:** a physical deck-odd relational channel has healthy kinetic norm and the required primordial amplification without a new canonical pair, while the interaction is removed or neutralized before the fixed-era Schwarzschild/radiation benchmarks.
 
-**Falsifier:** the negative curvature is entirely constraint/gauge, is overwhelmed in every physical channel, or requires a new spin-2/scalar kinetic degree.
-### OQ-050 — Derive a transverse constitutive freezeout without new gravitational DOF
+**Falsifier:** the apparent negative curvature is gauge/constraint, the corrected action sign stabilizes the physical channel, the term cannot be switched off without reactivation in weak vacuum, or a new propagating scalar/spin-2 is required.
+### OQ-050 — Derive the coefficient-complete constrained Jacobi flow across freezeout
 
-Construct the coefficient-complete reduced blocks `K,L,M` across the variable-constants to fixed-radiation transition using existing matter constitutive data. Test whether the invariant Schur eigenvalue
+Replace the over-broad static Schur criterion by the actual constrained trajectory calculation. Linearize the one-parent scalar constraint, gauge conditions, readout graph and matter equations on the variable-constants background; eliminate auxiliary/constraint-normal directions with the correct bordered second variation and obtain the reduced physical odd Hamiltonian matrix `A_odd(t)` (or equivalent second-order Jacobi operator).
 
-`lambda_max(M^-1/2 L^T K^-1 L M^-1/2)`
+**PASS:** positive physical kinetic norm, one existing gravity+matter relational pair, and a gauge-invariant finite-interval propagator with primordial amplification followed by stable/decreasing radiation behaviour, with no new gravitational canonical pair.
 
-crosses `1` while the physical odd kinetic form stays positive.
+**Falsifier:** the growing direction is gauge/constraint, requires an added propagating order parameter, violates own-sheet minimality, or disappears after the corrected source clock and constraint quotient are imposed.
 
-**PASS:** the crossing is driven by a gauge-invariant matter/constraint datum already present in the parent, with no primitive cross-matter potential and no new gravitational canonical pair.
+### OQ-051 — Locate and integrate the physical turnover/marginal interval
 
-**Falsifier:** every possible crossing requires an added propagating order parameter, violates own-sheet minimality, or is merely a reparametrization of the generalized-gauge orbit.
-### OQ-051 — Locate the marginal odd crossing
+Using the coefficient-complete OQ-050 Jacobi operator, locate the first point where the positive sensitivity stops growing. Verify the turnover theorem `Omega^2>=0` there in a declared scalar Jacobi chart, and integrate the nonautonomous system through the transition to the exact outgoing radiation coefficient `f1=1/(2u^2)`.
 
-If OQ-050 yields a continuous physical Schur crossing, compute the transition point `C_*` where `B_eff(C_*)=0`, verify the positive kinetic norm there, and integrate the nonautonomous Jacobi equation through the marginal interval.
+**PASS:** the same reduced solution turns the primordial growing branch into the outgoing radiation-decreasing branch with C1 matching and no new Cauchy datum.
 
-**PASS:** the same coefficient-complete solution turns the primordial growing sensitivity into the outgoing radiation-decreasing branch with no new Cauchy datum.
+**Falsifier:** the turnover is singular/ghostlike, requires a branch reset, or cannot satisfy the radiation matching conditions.
 
-**Falsifier:** the crossing is singular, ghostlike, or cannot satisfy the already-proved C1 radiation matching conditions.
+### OQ-052 — Derive a second-class zero-DOF dynamic-soldering normal jet
+
+Abandon the pure first-class clock/Stueckelberg dressing as physical mechanism: its full Legendre/Dirac reduction gives `C_red=P_T+h(1)` and is canonically trivial on the reduced source. Instead construct the smallest Diff/Lorentz-equivariant auxiliary soldering/localizer block
+
+`p_s≈0,   F[s;z]≈0`
+
+with regular `F_s`, no independent homogeneous solution, and physical readouts depending on the forced solution `s[z]`. Derive the invariant normal class of `Ds=-F_s^-1 F_z` and `D2s`, not a chart-dependent `Delta_2`.
+
+On FLRW the source-audited radiation target becomes
+
+`-(1/s) F_s^-1 D_n F = 1-b/a`
+
+for `s_sp=ab`, with dust unchanged.
+
+**PASS:** the same second-class reconstruction has zero new canonical pairs, preserves one parent Diff/Lorentz and own-sheet matter minimality, reproduces dust `V=1` and radiation `V=b/a`, and extends to mixed zero/nonzero modes without HDA obstruction.
+
+**Falsifier:** every such `F` is pure gauge/tangential after reduction, requires a new propagating field or preferred structure, or fails the mixed scalar/HDA/source-law benchmarks.
+
+### OQ-053 — Test the lattice-QCD stabilization equation
+
+Once the completion fixes `c_2` and the primordial relative coefficient `kappa(T)`, evaluate `9 Xi_m(T)+c_2 Delta_tr(T)-kappa(T)` using a primary lattice-QCD EOS (`p/rho`, `c_s^2`, trace anomaly) across the crossover.
+
+**PASS:** a regular zero occurs in the physically relevant transition interval and the full OQ-050 propagator turns over smoothly there.
+
+**Falsifier:** no zero exists for the independently derived coefficients, or the zero occurs only after a ghost/constraint singularity.

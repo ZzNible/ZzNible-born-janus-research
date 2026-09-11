@@ -517,3 +517,25 @@ A physical primordial activation/deactivation law must not be a function only of
 Preferred minimal implementation: let already-existing matter constitutive/relational data alter the constrained blocks `K,L,M`, and define the transition by the reduced Schur spectrum crossing marginality. This keeps one parent gravitational phase space and can preserve own-sheet minimal matter at the fundamental action level because matter dependence enters the effective odd Hessian through constraint elimination rather than a primitive direct cross-matter term.
 
 Do not add a propagating order-parameter field unless this constrained route is explicitly refuted.
+## 21. Primordial constraint/Jacobi correction and current minimal architecture
+
+Two scope corrections are now mandatory. First, the CITV-2007 relative potential `U=(2/3A)(1-cosh 3q)` enters the Lagrangian as `-U`; the covariant half-density interaction reproducing the 2007 force therefore has the **positive** square sign. Earlier negative-square formulas are retained only as identities for the potential profile, not as the correct action sign.
+
+Second, a static Schur complement is not the universal physical freezeout criterion. For a genuine Hamiltonian constraint the local second variation contains the constraint-curvature term `-lambda^a D^2F_a`, and on a nonstationary FLRW background the final instability object is the reduced Jacobi propagator along the trajectory.
+
+The exact generalized-gauge relative tangent is conformal. Exact radiation is traceless, so this tangent/common jet cannot generate the primordial odd instability by the simple matter chain-rule. A surviving homogeneous algebraic chain-rule requires a normal-anisotropic common second jet `Delta_2 u_mu u_nu`, whose coefficient must be derived from the already-existing zero-DOF embedding/localizer rather than inserted by hand.
+The preferred symmetry interpretation is therefore: published generalized-gauge laws may remain exact/approximate constitutive scalings of each sector, but the coupled one-parent theory retains only the diagonal/common scaling as a gauge redundancy; the relative scaling direction is physical through the coupling/readout.
+
+A QCD-like departure from conformality is not assumed to generate the instability. Its mathematically natural role is a possible **stabilizer** through the already-derived term `c_2(rho-3p)`, combined with the ordinary constitutive curvature `9[(rho+p)c_s^2-p]`. This route is `CONJECTURE` until the parent fixes `c_2`, the primordial negative term, and the full constrained Jacobi flow.
+
+Current P0 order:
+1. derive `Delta_2` / the normal common second jet from the zero-DOF embedding/localizer;
+2. derive the coefficient-complete reduced odd Jacobi matrix, not a static Schur surrogate;
+3. only then test the lattice-QCD equation of state as a possible turnover layer;
+4. preserve the fixed-era radiation and Schwarzschild/Kerr benchmarks without a local amplitude-only reactivation switch.
+
+### First-class/second-class zero-DOF distinction
+
+Do not use a pure first-class clock/embedding/Stueckelberg normal velocity as the physical source-transvection carrier: full adapted Legendre/Dirac reduction returns `C_red=P_T+h(1)` and removes the apparent off-shell source modification. First-class zero-DOF variables remain gauge scaffolding.
+
+The surviving minimal zero-new-DOF carrier is a regular **second-class** compatibility/dynamic-soldering auxiliary `p_s≈0, F(s,z)≈0`. Its solution `s[z]` and forced jets `Ds,D2s` may change the reduced physical readouts without adding a canonical pair. Any accepted Janus radiation/primordial mechanism must therefore be expressed through this reduced constraint-normal second fundamental form, not a raw clock normal or chart coefficient.

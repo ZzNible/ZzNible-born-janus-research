@@ -1229,3 +1229,78 @@ For an invariant action, Hessians at regular gauge-related points are connected 
 ## D-111 — Continuous freezeout implies a marginal odd mode
 
 For positive reduced kinetic coefficient `A(C)>0`, a continuous physical transition from `B_eff<0` to `B_eff>0` necessarily crosses `B_eff=0`; the local linear eigenvalues obey `lambda^2=-A B_eff`, so the crossing contains a marginal odd mode. This gives a concrete candidate mechanism for the required turnover between the growing 2007 benchmark and the decreasing 2021 radiation sensitivity, but its realization from the coefficient-complete parent is still open.
+## D-112 — Constrained-Hessian scope correction
+
+For genuine constraints `F_a=0`, the physical second variation at a constrained stationary point is `(D^2H-lambda^aD^2F_a)|ker DF`, not a universal negative Schur complement. The latter is recovered only when the eliminated block is fixed by stationarity of the same Hamiltonian.
+
+## D-113 — Primordial/radiation turnover theorem
+
+For `f''+Gamma f'+Omega^2f=0`, `f>0`, a first turnover from increasing to decreasing has `f'=0`, `f''<=0`, hence `Omega^2>=0`. The 2007-growing to radiation-decreasing matching therefore forces loss of the tachyonic sign before or at turnover; friction alone cannot turn the branch while `Omega^2<0`.
+
+## D-114 — Exact half-density source and action-sign correction
+
+Varying the half-density square gives opposite pure-trace sheet sources and no primitive TT term. A sign audit shows that the CITV-2007 potential is `U=(2/3A)(1-cosh 3q)` while the action contains `-U`; the covariant interaction reproducing the 2007 force is therefore the positive half-density square, not the previously written negative square.
+
+## D-115 — Covariant quartic half-density stabilizer and common-trace obstruction
+
+The minimal derivative-free quartic completion is `V=-kappa d^2/2+lambda kappa d^4/(4nu0)` with `d=sqrt(nu_+)-sqrt(nu_-)`. It yields a bounded double well but, by degree-one homogeneity in the volume densities, any nonzero minimum necessarily sources the common trace mode; a standalone volume potential cannot be purely relative.
+
+## D-116 — Regular `mu:0->2` instability-to-stability corridor
+
+For the existing reduced radiation scalar family, `x>5/(1+sqrt(8Lambda/3))` keeps the auxiliary determinant nonzero and kinetic coefficient positive for every `mu in [0,2]`. Near this threshold `U_mu` changes sign between `mu=0` and `mu=2`, proving existence of a regular marginal crossing without ghost or constraint pole.
+
+## D-117 — Full CITV-2007 natural-Lagrangian metrizability no-go
+
+Solving `nabla G=0` for the nonlinear `(A,q)` source equations gives the complete candidate kinetic metric family. Requiring the non-geodesic force to be a metric gradient makes its curl vanish only for the degenerate zero metric. The exact 2007 nonlinear two-scale-factor system therefore has no regular natural Lagrangian in this class.
+
+## D-118 — Radiation trace no-go and normal-jet escape
+
+For `N_±=N exp(n_2 q^2/2+...)`, `a_±=A exp(±q+s_2q^2/2+...)`, the barotropic matter curvature is `2NPA^-3w[9w^2+n_2-3ws_2]`. A conformal common jet `n_2=s_2` drops out of exact radiation; a negative bare radiation curvature requires the normal anisotropy `Delta_2=s_2-n_2>1` in the current normalization.
+
+## D-119 — Exact generalized-scale tangent kills the radiation chain-rule instability
+
+The coherent source weights imply `g_±=exp(±2q)g0` on the homogeneous relative generalized-scale tangent. The common second jet is proportional to `g0`; exact radiation is traceless, so `T:D^2g=0`. The instability must be transverse to the exact scale orbit.
+
+## D-120 — Source temperature-unit audit
+
+Direct Boltzmann conversion gives `10^12 K ~=86.2 MeV`, whereas `10 TeV ~=1.16x10^17 K`. The source Kelvin scale is hadronic/QCD-like but the printed TeV conversion is wrong by about `1.16x10^5`.
+
+## D-121 — Trace anomaly as stabilizer, not primordial driver
+
+For a conformal common second jet, the new matter term is proportional to `rho-3p`: it is absent in the exactly radiative precursor and can grow only as the medium becomes nonconformal. Its natural Born--Janus role is therefore a candidate stabilizer of a separately generated negative relative curvature.
+
+## D-122 — Local relative-amplitude selector reactivation no-go
+
+The stabilized half-density potential has a nonzero zero that can satisfy a free-boundary energy-matching condition, but any local rule controlled only by `Y=cosh(3q)-1` reactivates near present-day weak vacuum where `Y` is also small. Relative amplitude alone cannot encode the primordial/fixed-era phase memory.
+
+## D-123 — Triple generalized-gauge no-go
+
+Exact generalized-scale motion cannot simultaneously provide a changing dimensionless threshold, change physical Hessian inertia, or source the radiation chain-rule through a conformal common jet. The coupled parent must contain a transverse physical datum or reduce the product scaling to a diagonal one.
+
+## D-124 — Isotropic common-second-jet classification
+
+Given one covariant unit normal, the isotropic algebraic second jet is `q^2[a_2 g+Delta_2 u u]`. Exact radiation removes `a_2` by tracelessness, leaving a single normal-anisotropy coefficient `Delta_2` as the sharp homogeneous chain-rule target.
+
+## D-125 — General-EOS constitutive Hessian
+
+For an isentropic homogeneous EOS `rho=rho(n)` with conserved comoving scalar `n`, the exact matter contribution is `2NV[9((rho+p)c_s^2-p)+n_2 rho-3s_2p]`. For a 4D-conformal common jet this becomes `2NV[9 C_s+c_2(rho-3p)]`, `C_s=(rho+p)c_s^2-p`. At zero chemical potential one may take `n=s` (entropy density), making lattice-QCD EOS data directly usable.
+
+## D-126 — Nonstationary constrained Jacobi scope correction
+
+A primordial FLRW background is a constrained trajectory, not a stationary point. After gauge fixing and reduction, the physical odd perturbation obeys `udot=A(t)u`; the finite-interval invariant is the time-ordered symplectic propagator `Phi=T exp int A dt`, not a pointwise static Hessian sign. The bordered Hessian remains a local ingredient, not the final instability observable.
+
+## D-127 — Lattice-ready marginal equation
+
+If the completion-specific relative term is normalized as `B_rel=-2NV rho kappa(T)`, the general-EOS conformal-jet benchmark gives marginality at `9 Xi_m(T_*)+c_2 Delta_tr(T_*)=kappa(T_*)`, where `Xi_m=(1+p/rho)c_s^2-p/rho` and `Delta_tr=1-3p/rho`. Once `c_2,kappa` are independently derived, this is a falsifiable temperature equation.
+
+## D-128 — Zero-DOF embedding normal is not a primitive physical tensor
+
+The embedding/Stueckelberg normal changes under the first-class refoliation generators. A bare physical common jet `Delta_2 q^2 u u` therefore violates embedding-gauge invariance. A `u u` component may survive only as a gauge-fixed representative of a full FP/reference-leaf second jet whose observer variations cancel.
+
+## D-129 — `Delta_2` chart-dependence and invariant normal class
+
+Quadratic redefinitions `A->A exp(kappa q^2/2)` and `N->N exp(ell q^2/2)` shift `s_2->s_2-kappa`, `n_2->n_2-ell`, so the raw `Delta_2` is not invariant. The invariant common second jet is `D^2E(v,v)` modulo `Im(DE)`, equivalently its constraint-normal second fundamental form after the gauge/constraint geometry is fixed.
+
+## D-130 — First-class clock-normal dressing is canonically trivial after full reduction
+
+For `L_T=Pi(dot T-N)-N h(v)`, `v=dot T/N`, one has `P_T=Pi-h_v`. On a regular nonlinear block, preserving `p_Pi≈0` imposes `v=1`, giving `C_red=P_T+h(1)`. The affine radiation case gives the same result directly: the apparent `Q_r/a-Q_r dot chi` rewriting is accompanied by the clock-momentum translation and reduces back to `Q_r/b`. Therefore a pure first-class clock/Stueckelberg normal extension cannot be the physical origin of the Janus radiation factor. The minimal zero-new-DOF survivor is a second-class soldering/localizer reconstruction `F(s,z)=0` whose forced jets survive the reduced readout.
