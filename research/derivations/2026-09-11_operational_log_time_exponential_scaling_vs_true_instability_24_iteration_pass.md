@@ -7,7 +7,7 @@
 The 2025 source derives
 
 \[
-\hat t\propto a^{2/3},
+\hat t\propto a^{3/2},
 \qquad
 p_{clock}\propto a^{3/2}\propto\hat t,
 \]
@@ -24,7 +24,7 @@ Define
 Since `hat t/hat t_*=(a/a_*)^(2/3)`, the published scaling law gives
 
 \[
-\boxed{a/a_*=e^{3\nu/2}}.
+\boxed{a/a_*=e^{2\nu/3}}.
 \]
 
 **Status:** `PROVED_HERE` from `SOURCE_JANUS` scaling exponents.

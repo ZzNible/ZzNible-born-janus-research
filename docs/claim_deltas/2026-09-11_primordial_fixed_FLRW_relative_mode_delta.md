@@ -9,12 +9,17 @@ For `A=sqrt(ab)`, `q=(1/2)log(a/b)`, `H=dot A/A` and `a^2 a_ddot=-CE`, `b^2 b_dd
 
 `q_ddot + 2 H q_dot = - C E A^(-3) cosh(3q)`.
 
-### BJ-C309 — Exact relative-log equation, radiation era
+### BJ-C309 — Earlier relative-log radiation formula based on discrepant 2025 print
+**Status: REFUTED**
+
+The formula `q_ddot+2Hq_dot=-CE A^(-2) cosh(2q)` follows algebraically from the printed 2025 law `a a_ddot=-CE`, but that printed law had already been shown in the source audit to be inequivalent to the internally consistent 2021 radiative equations under the announced variables. It must not be used as the canonical fixed-radiation benchmark.
+
+### BJ-C341 — Correct source-audited 2021 relative-log radiation equation
 **Status: PROVED_HERE**
 
-For `a a_ddot=-CE`, `b b_ddot=+CE`,
+For `a_ddot=+kappa_R/a^3`, `b_ddot=-kappa_R/b^3`, `kappa_R>0`, and `A=sqrt(ab)`, `q=(1/2)log(a/b)`,
 
-`q_ddot + 2 H q_dot = - C E A^(-2) cosh(2q)`.
+`q_ddot+2Hq_dot=kappa_R A^(-4) cosh(4q)`.
 ### BJ-C310 — Nonzero signed E directly drives the relative mode
 **Status: PROVED_HERE**
 

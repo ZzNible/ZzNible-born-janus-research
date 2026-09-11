@@ -1145,9 +1145,11 @@ gives from the published matter equations
 
 `q_ddot+2Hq_dot = -CE A^(-3) cosh(3q)`,
 
-and from the published radiation equations
+and from the source-audited 2021 radiation equations
 
-`q_ddot+2Hq_dot = -CE A^(-2) cosh(2q)`.
+`q_ddot+2Hq_dot = kappa_R A^(-4) cosh(4q)`.
+
+Correction: the earlier `A^-2 cosh(2q)` expression used the discrepant 2025 printed `a a_ddot=-CE` law, already known not to be equivalent to the 2021 radiative system.
 
 Status: `PROVED_HERE`.
 
@@ -1165,7 +1167,7 @@ Status: source statement `SOURCE_JANUS`; completion mechanism `CONJECTURE`.
 
 ## D-083 — Variable-constants relative generalized-gauge rank-one tangent
 
-Published weights give one logarithmic relative constitutive direction `v_rel=2w deltaQ`, with `w=(-1/2,-1,1,2/3,1/2,2/3,1)` for `(c,G,m,h,e,t,mu0)`.
+After source audit, the coherent logarithmic relative constitutive direction is `v_rel=2w deltaQ`, with `w=(-1/2,-1,1,3/2,1/2,3/2,1)` for `(c,G,m,h,e,t,mu0)`. The 2025 printed `2/3` entries for `h,t` are internally inconsistent.
 
 ## D-084 — Constrained Schur instability threshold
 
@@ -1181,4 +1183,24 @@ For `a_+^2=u^2+D`, `a_-^2=u^2-D`, `Q_rel=(1/4)log((u^2+D)/(u^2-D))=D/(2u^2)+O(D^
 
 ## D-087 — Operational log-time ambiguity
 
-The source law `t_hat proportional a^(2/3)` implies `a/a*=exp(3 nu/2)` for `nu=log(t_hat/t_hat*)`. Thus a power law in the source time scale becomes exponential in the operational logarithmic clock. A physical primordial instability must therefore be defined through the reduced Jacobi/linear-flow map in a specified relational clock rather than by exponential wording alone.
+The coherent source law `t_hat proportional a^(3/2)` implies `a/a*=exp(2 nu/3)` for `nu=log(t_hat/t_hat*)`. Thus a power law in the source time scale becomes exponential in the operational logarithmic clock. A physical primordial instability must therefore be defined through the reduced Jacobi/linear-flow map in a specified relational clock rather than by exponential wording alone.
+
+## D-089 — Source audit correction of 2025 generalized-gauge exponents
+
+The 2025 print `t_hat,h_hat proportional a^(2/3)` is internally inconsistent. From `a proportional c_hat t_hat` and `c_hat proportional a^-1/2`, one gets `t_hat proportional a^(3/2)`; the orbital clock independently gives `p proportional a^(3/2) proportional t_hat`. Appendix Eq. (31) then gives `h_hat proportional a^(3/2)`. This matches the 2021 generalized-gauge derivation. Consequently `Q_rel=(1/3)(nu_+-nu_-)` for `nu=log t_hat`, not `3/4`.
+
+## D-090 — Relative generalized-gauge kernel theorem
+
+If each own-sheet equation is invariant under the coherent generalized-gauge scaling, the scaling tangent is a Jacobi zero mode. If the cross-coupling is separately invariant under both sheet scalings, the relative tangent `(v,-v)` is also a zero mode. Therefore a physical primordial amplifier in this class requires breaking the product scaling to a diagonal/common scaling.
+
+## D-091 — Minimal projective relative invariant
+
+For isotropic inverse-coframe soldering, `K=-2 A^-1 sinh(q) I_3`, hence `Irel=(A^2/12)tr(K^T K)=sinh^2 q`. A deck-even potential begins `U_rel=mu(C) q^2+...`, so the missing physical sign is exactly the sign of `mu(C)` after constraint reduction. Inverse-coframe kinematics alone does not select it.
+
+## D-092 — CITV 2007 odd Jacobi branch and singular-origin nonuniqueness
+
+Linearizing the source equations `R_+^2 R_+''+1-R_+^3/R_-^3=0`, `R_-^2 R_-''+1-R_-^3/R_+^3=0` around `R_+=R_-=vx` with `R_+=R exp q`, `R_-=R exp(-q)` gives `q''+2q'/x-6q/(v^3x^3)=0`. The exact solutions are modified-Bessel branches. The `K_1` branch behaves `x^-1/4 exp(-mu/sqrt x)`, is finite-action in a simple self-adjoint quadratic representative, and is flat at the singular origin; its amplitude is not fixed even by a C-infinity zero jet.
+
+## D-093 — Matching-sign no-go for direct 2007-to-2021 identification
+
+For the regular 2007 branch `F_K=x^-1/2 K_1(mu/sqrt x)`, `x F_K'/F_K=(z/2)K_0(z)/K_1(z)>0`. The audited expanding radiation sensitivity has `f1_rad=1/(2u^2)` with `u f1_rad'/f1_rad=-2`. Therefore no same-orientation monotone time map can make a nonzero regular 2007 branch C1-match the 2021 radiation fold. The 2007 instability is a valuable sign benchmark, but not the complete primordial-to-radiation interpolation.

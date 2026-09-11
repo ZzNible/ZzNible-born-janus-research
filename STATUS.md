@@ -499,9 +499,11 @@ matter gives exactly
 
 `q_ddot+2H q_dot=-CE A^(-3) cosh(3q)`,
 
-and radiation gives
+and the source-audited 2021 radiation branch gives
 
-`q_ddot+2H q_dot=-CE A^(-2) cosh(2q)`.
+`q_ddot+2H q_dot=kappa_R A^(-4) cosh(4q)`, `kappa_R=|chi E|/3>0`.
+
+The earlier `A^-2 cosh(2q)` formula came from the discrepant printed 2025 equation `a a_ddot=-CE`; the repository had already proved that printed law is not equivalent to the internally consistent 2021 radiative system. The primordial conclusion is unchanged: nonzero signed charge directly drives the symmetric locus, while the neutral fixed-charge sector supplies no spontaneous negative quadratic term.
 
 `PROVED_HERE`.
 
@@ -547,8 +549,43 @@ The fixed-radiation fold gives exactly `f1=1/(2u^2)`, so the known post-transiti
 
 ### 15.3 Clock warning for the claimed exponential primordial divergence
 
-The variable-constants source has `t_hat proportional a^(2/3)` and an elementary clock whose cycle count is logarithmic in `t_hat`. With `nu=log(t_hat/t_hat*)`, the published scaling law itself becomes `a/a*=exp(3nu/2)`. Thus exponential versus power-law behavior is not time-reparametrization invariant.
+The 2025 print has `t_hat proportional a^(2/3)`, but its own horizon/clock/Appendix relations and the coherent 2021 derivation require `t_hat proportional a^(3/2)`. With `nu=log(t_hat/t_hat*)`, the coherent law is `a/a*=exp(2nu/3)`. Thus exponential versus power-law behavior is not time-reparametrization invariant, while the source orbital-cycle clock still makes `nu` operational up to positive affine normalization.
 
 `PROVED_HERE` from the source scaling exponents.
 
 Accordingly the primordial P0 must define a physical relational clock and compute the reduced Jacobi/linear-flow exponent after quotienting gauge directions. The source statement that the asymmetry arises exponentially remains `SOURCE_JANUS`, but it is not yet a gauge-invariant instability proof.
+
+## 17. Source audit correction — 2025 generalized-gauge exponents
+
+A direct source audit found that the 2025 printed scalings `t_hat,h_hat proportional a^(2/3)` are internally inconsistent. The same paper imposes `a proportional c_hat t_hat`, `c_hat proportional a^-1/2`, and derives `p_clock proportional a^(3/2) proportional t_hat`; these force `t_hat proportional a^(3/2)`. Its Appendix Schrödinger relation then forces `h_hat proportional a^(3/2)`. This agrees with the 2021 generalized-gauge derivation. `PROVED_HERE` for the inconsistency and forced exponents; typo diagnosis `CONJECTURE`.
+
+Therefore old claims using `h,t` weight `2/3` are corrected: with `q=(1/2)log(a_+/a_-)`, `h_+/h_-=t_+/t_-=e^(3q)`. For `nu=log(t_hat/t_hat*)`, `Q_rel=(1/3)(nu_+-nu_-)`, not `3/4`.
+
+Separately, the canonical fixed-radiation benchmark is the internally consistent 2021 system, giving `q_ddot+2Hq_dot=kappa_R A^-4 cosh(4q)`. The earlier `A^-2 cosh(2q)` formula is refuted as a benchmark because it inherited the already-documented discrepant 2025 radiation equation.
+
+## 18. Primordial kernel theorem — the instability must break relative generalized gauge
+
+With the corrected source weights, the generalized-gauge tangent of each uncoupled sheet is a Jacobi zero mode. If the full cross-coupling were invariant under the two sheet scalings separately, the relative tangent `(v,-v)` would remain a zero mode. Therefore a genuine primordial relative instability in this class requires a coupling that preserves at most the **diagonal/common** generalized-gauge scaling. `PROVED_HERE` under the stated covariance hypotheses.
+
+The existing projective inverse-coframe variable supplies a minimal deck-even relative invariant without adding a canonical pair: in isotropy `K=-2A^-1 sinh(q) I_3` and `Irel=(A^2/12)tr(K^T K)=sinh^2 q`. A reduced term `U_rel=mu(C) Irel+...` would have Hessian `2mu(C)` at symmetry. Its sign is not fixed by inverse-coframe kinematics: deriving `mu(C)` from the one-parent source-target action is now the sharp P0 target.
+
+## 18. Rediscovered 2007 source instability — useful target, but singular-origin caveat
+
+The CITV 2007 Janus precursor explicitly writes a symmetric branch `R_+=R_-=v x` and calls it unstable. Linearizing its two scale-factor equations in the relative logarithm `q=(1/2)log(R_+/R_-)` gives
+
+`q''+2q'/x-6q/(v^3 x^3)=0`.
+
+`SOURCE_JANUS` for the old equations/instability statement; linearization `PROVED_HERE`.
+
+The exact linear solutions are modified-Bessel branches `x^-1/2 I1(mu/sqrt x)` and `x^-1/2 K1(mu/sqrt x)`. Thus the old system really contains a negative relative restoring coefficient, but `x=0` is an irregular singular point. At any regular `x0>0`, exactly symmetric Cauchy data remain exactly symmetric by uniqueness.
+
+`REFUTED`: the 2007 statement alone proves deterministic spontaneous symmetry breaking from regular exactly symmetric Cauchy data.
+
+In the logarithmic marker `N=log x`, the equation becomes `q_NN+q_N-(6/v^3)e^-N q=0`, so it is not yet the constant-exponent operational-cycle instability announced in 2025. Nevertheless it is now a concrete historical **target Jacobi sign** that the one-parent completion should reproduce or explain without importing the old two-spin-2 architecture.
+## 19. Historical source breakthrough — CITV 2007 already contains an explicit relative instability
+
+A primary-source audit found that Petit--d'Agostini (CITV 2007) explicitly wrote a coupled two-scale-factor system with symmetric solution `R_+=R_-=vx` and called it unstable. Linearizing its deck-odd relative logarithm gives exactly `q''+2q'/x-6q/(v^3x^3)=0`. `SOURCE_JANUS` for the equations/instability statement; linearization `PROVED_HERE`.
+
+The exact odd solutions are modified Bessel branches. The regular branch `x^-1/2 K_1(mu/sqrt x)` is exponentially flat at the singular origin: all finite jets vanish there, so even C-infinity symmetry data at `x=0` do not determine its amplitude. This gives a mathematically concrete singular-boundary symmetry-breaking mechanism, but not a predictive regular-Cauchy instability. `PROVED_HERE`.
+
+A new discriminator is stronger: the regular 2007 branch has positive logarithmic slope for all `x>0`, whereas the audited expanding 2021 radiation sensitivity `f1_rad=1/(2u^2)` has slope `-2/u`. Therefore a direct C1 identification across a same-orientation monotone transition is impossible. `PROVED_HERE` under the stated anchored identification. The primordial operator must change before radiation or the transition/readout map must contain additional justified structure.

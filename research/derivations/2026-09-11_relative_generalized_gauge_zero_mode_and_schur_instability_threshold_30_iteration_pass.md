@@ -24,13 +24,13 @@ The published scaling laws determine the weight vector `w`, but not the reduced 
 From the source laws
 
 \[
-c\propto a^{-1/2},\quad G\propto a^{-1},\quad m\propto a,\quad h\propto a^{2/3},\quad e\propto a^{1/2},\quad \hat t\propto a^{2/3},\quad \mu_0\propto a,
+c\propto a^{-1/2},\quad G\propto a^{-1},\quad m\propto a,\quad h\propto a^{3/2},\quad e\propto a^{1/2},\quad \hat t\propto a^{3/2},\quad \mu_0\propto a,
 \]
 
 the logarithmic weights with respect to `lambda=log a` are
 
 \[
-\boxed{w=(-1/2,-1,+1,2/3,1/2,2/3,+1)}.
+\boxed{w=(-1/2,-1,+1,3/2,1/2,3/2,+1)}.
 \]
 
 **Status:** `SOURCE_JANUS` for the scaling laws; vector assembly `PROVED_HERE`.

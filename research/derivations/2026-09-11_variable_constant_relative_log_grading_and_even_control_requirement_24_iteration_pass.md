@@ -16,11 +16,11 @@ q:=\frac12\log\frac ab,
 The 2025 source gives separately in each sheet
 
 \[
-c\propto a^{-1/2},\quad h\propto a^{2/3},\quad G\propto a^{-1},\quad m\propto a,
+c\propto a^{-1/2},\quad h\propto a^{3/2},\quad G\propto a^{-1},\quad m\propto a,
 \]
 
 \[
-e\propto a^{1/2},\quad \hat t\propto a^{2/3},\quad \mu_0\propto a,
+e\propto a^{1/2},\quad \hat t\propto a^{3/2},\quad \mu_0\propto a,
 \]
 
 and the barred analogues.  `SOURCE_JANUS`.
@@ -60,7 +60,7 @@ mc^2\propto a\,a^{-1}=\mathrm{const},
 and
 
 \[
-\frac{h}{\hat t}\propto a^{2/3}a^{-2/3}=\mathrm{const}.
+\frac{h}{\hat t}\propto a^{3/2}a^{-3/2}=\mathrm{const}.
 \]
 
 `PROVED_HERE` from the source exponents.

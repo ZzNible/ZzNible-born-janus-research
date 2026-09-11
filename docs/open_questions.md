@@ -296,6 +296,35 @@ Under a no-surface-layer transition, require the primordial Jacobi coefficient a
 
 ### OQ-029 — Fix the primordial relational clock before claiming an exponent
 
-The source variable-constants regime has `t_hat proportional a^(2/3)` and an elementary clock with logarithmic cycle count. Specify the physical relational clock used in the instability calculation and compute the reduced Jacobi exponent in that clock.
+The 2025 print lists `t_hat proportional a^(2/3)`, but the internally coherent source relations require `t_hat proportional a^(3/2)`; the elementary clock has logarithmic cycle count in either case because `p_clock proportional t_hat`. Specify the physical relational clock used in the instability calculation and compute the reduced Jacobi exponent in that clock.
 
 **Falsifier:** the apparent exponential growth disappears into a mere power law or gauge/time reparametrization once the physical clock and constrained quotient are fixed.
+
+### OQ-030 — Derive the operational-cycle indicial roots
+
+In the source clock, `dNop proportional d t_hat/t_hat`. Derive the actual reduced relative equation from the parent and reduce it to the cycle-count Jacobi matrix. Test `max Re lambda>0` on the fully symmetric precursor.
+
+### OQ-031 — Locate the instability channel with constant chi
+
+Because the published scalings keep `chi=4pi G/c^2` constant, isolate which coefficient-complete term supplies the odd Jacobi operator: matter constitutive Hessian, source-target/readout Jacobian, clock/lapse sector, cross-source chain rule, or a genuinely new parent term. Do not attribute the instability to `G(a),c(a)` alone.
+### OQ-032 — Re-derive the variable-constants parent with corrected gauge weights
+
+Use the internally consistent source weights `c:-1/2, G:-1, m:+1, h:+3/2, e:+1/2, t:+3/2, mu0:+1`, not the inconsistent 2025 printed `2/3` exponents for `h,t`. Derive the reduced Jacobi operator and check whether the claimed primordial amplifier survives.
+
+**Falsifier:** the only apparent growth comes from the misprinted reciprocal exponent or disappears after the corrected operational clock is used.
+
+### OQ-033 — Compute the diagonal-breaking relative coefficient
+
+Determine from the coefficient-complete Cartan/Holst/source-target action whether a deck-even term proportional to the projective relative invariant `Irel=sinh^2 q` is generated after eliminating zero-DOF compatibility/FP variables. Compute its **reduced** coefficient `mu(C)` rather than inserting one by hand.
+
+Required PASS: positive reduced kinetic form and a source-derived instability/amplification during the variable-constants regime, with the coupling reverting to the fixed-radiation matching conditions without a new Cauchy datum.
+
+**Falsifier:** `mu(C)>=0` and no alternative positive Lyapunov/Jacobi exponent in every physical odd channel, or any negative mode is gauge/ghost.
+
+### OQ-033 — Can the 2007 instability be embedded without its two-metric DOF?
+
+The CITV 2007 source contains an explicit relative unstable Jacobi operator, but its old architecture treats two metric sectors directly. Reconstruct its regular `K_1` profile as a readout of the existing one-parent relational odd data, and perform the Dirac/kinetic audit before importing its sign.
+
+### OQ-034 — Resolve the 2007/2021 derivative-sign mismatch
+
+The regular 2007 branch grows with forward time while the fixed-radiation Jacobi coefficient `1/(2u^2)` decreases on the expanding branch. Any viable primordial completion must therefore modify the Jacobi operator before the radiation era, introduce a non-C1 transition with justified surface data, or provide a different anchored identification. Do not hide this mismatch in a time reparametrization.

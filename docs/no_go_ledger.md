@@ -222,4 +222,26 @@
 **Statut : REFUTED** — Le reduced radiation gravity+fluid pair `(D,tau)` déjà existant permet un readout impair `Q_rel(D,tau)` dont le Jacobi coefficient `partial_D Q_rel|_0` peut croître exponentiellement sans nouvelle paire homogène. Un Hessien potentiel négatif reste un mécanisme suffisant, pas nécessaire.
 
 ## NG-116 — Le caractère « exponentiel » suffit à établir l'instabilité primordiale
-**Statut : REFUTED** — Les lois publiées donnent déjà `a proportional exp(3 nu/2)` dans l'horloge logarithmique `nu=log t_hat`; une power law peut donc paraître exponentielle après reparamétrisation. Il faut un exposant de Jacobi/flow réduit dans une horloge relationnelle fixée.
+**Statut : REFUTED** — Une power law peut paraitre exponentielle apres une reparametrisation logarithmique. Apres correction de la source, `t_hat proportional a^(3/2)` donne `a proportional exp(2 nu/3)` pour `nu=log t_hat`. Le critere physique reste un exposant de Jacobi/flow reduit dans une horloge relationnelle fixee.
+
+## NG-117 — Les seules lois de scaling `G(a),c(a)` avec `G/c^2` invariant produisent l'instabilite primordiale
+**Statut : REFUTED** — Elles laissent l'Einstein coupling `chi=4pi G/c^2` constant. Si les equations n'utilisent `G,c` qu'a travers `chi`, ce canal ne produit aucun Hessien relatif; il faut un mecanisme dans le stress/constitutif, le readout/clock, les cross-sources ou une dynamique parentale supplementaire.
+
+## NG-118 — Le mot exponentiel reste purement arbitraire une fois l'horloge source prise au serieux
+**Statut : REFUTED** — L'horloge elementaire du papier a `p_clock proportional t_hat`, donc son cycle count est logarithmique. L'exponentiel en cycle count est un critere operationnel legitime modulo rescaling affine positif, a condition d'agir sur un Jacobi field reduit et non une direction de jauge.
+## NG-119 — Les exposants 2025 `t_hat,h_hat proportional a^(2/3)` forment un système generalized-gauge cohérent
+**Statut : REFUTED** — Ils contredisent les relations `a proportional c_hat t_hat`, `c_hat proportional a^-1/2`, le clock orbital `p proportional a^(3/2) proportional t_hat`, et l’équation de Schrödinger de l’appendice. Les autres relations imposent `t_hat,h_hat proportional a^(3/2)`.
+
+## NG-122 — Deux generalized-gauge symétries sectorielles séparées peuvent à elles seules produire l'instabilité relative
+**Statut : REFUTED** — Si les own-sheet équations et le cross-coupling sont séparément invariants sous les deux scalings, la tangente relative `(v,-v)` reste dans le noyau du Jacobi operator. Un couplage qui ne conserve au plus que le scaling diagonal est nécessaire dans cette classe.
+
+## NG-123 — L'inverse-coframe projectif fixe automatiquement le signe de l'instabilité primordiale
+**Statut : REFUTED** — Il fournit l'invariant pair `Irel=sinh^2 q` sans nouvelle paire canonique, mais sa cinématique ne fixe pas le coefficient `mu(C)` de `U_rel`; le signe doit venir de l'action/source-target complète.
+
+## NG-120 — L'instabilite 2007 prouve une brisure spontanee deterministe depuis des donnees de Cauchy regulieres exactement symetriques
+**Statut : REFUTED** — Le Jacobi relatif a un coefficient `~x^-3` et `x=0` est un point singulier. Pour tout `x0>0`, l'unicite locale impose `q=0` si `q(x0)=q'(x0)=0`. La source 2007 etablit un signe instable, pas un theoreme de depart spontane depuis un point de Cauchy regulier exactement symetrique.
+
+## NG-121 — L'instabilite 2007 realise deja l'exponentielle 2025 dans le logarithmic/cycle clock
+**Statut : REFUTED** — Avec `N=log x`, le Jacobi 2007 vaut `q_NN+q_N-(6/v^3)e^-N q=0`; le coefficient reste dependant de `N`, donc ce benchmark n'est pas un simple mode `e^(lambda N)` a exposant constant.
+## NG-124 — La branche régulière de l’instabilité CITV 2007 peut être identifiée directement au Jacobi primordial puis raccordée C1 au fold radiatif 2021
+**Statut : REFUTED** — La branche régulière `K_1` a un logarithmic slope strictement positif en temps avant transition, tandis que `f1_rad=1/(2u^2)` a un logarithmic slope négatif sur l’expanding radiation branch. Une reparamétrisation temporelle monotone de même orientation ne change pas cette opposition de signe.

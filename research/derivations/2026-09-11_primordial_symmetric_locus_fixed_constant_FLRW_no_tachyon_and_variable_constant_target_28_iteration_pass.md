@@ -18,13 +18,13 @@ with the equal barred/unbarred value used in the 2025 variable-constants paper. 
 a^2\ddot a=-CE,\qquad b^2\ddot b=+CE,
 \]
 
-while in the published fixed-constant radiation era,
+while the **internally consistent 2021 fixed-constant radiation system** instead gives, on the accelerated positive-sector branch,
 
 \[
-a\ddot a=-CE,\qquad b\ddot b=+CE.
+\ddot a=+\frac{\kappa_R}{a^3},\qquad \ddot b=-\frac{\kappa_R}{b^3},\qquad \kappa_R=|\chi E|/3>0.
 \]
 
-These equations use a common chronological marker.  Their status is `SOURCE_JANUS`.
+The 2025 preprint prints `a a_ddot=-CE`, `b b_ddot=+CE`; the repository source audit already proved that this is not equivalent to the 2021 radiative equations under the stated variables and likely misses powers of the scale factors.  We therefore do **not** use that discrepant printed law as the canonical fixed-radiation benchmark.  Status: 2021 equations `SOURCE_JANUS`; incompatibility with the printed 2025 radiation law `PROVED_HERE`; typo diagnosis `CONJECTURE`.
 
 Define the geometric-mean and relative logarithmic variables
 
@@ -49,10 +49,10 @@ then gives, **without linearization**, for matter
 \boxed{\ddot q+2H\dot q=-CE A^{-3}\cosh(3q),}
 \]
 
-and for radiation
+and for the source-audited 2021 radiation branch
 
 \[
-\boxed{\ddot q+2H\dot q=-CE A^{-2}\cosh(2q).}
+\boxed{\ddot q+2H\dot q=\kappa_R A^{-4}\cosh(4q).}
 \]
 
 `PROVED_HERE`.
@@ -64,7 +64,7 @@ If `E != 0`, then at the nominal symmetric point `q=0, dot q=0`,
 \[
 \ddot q=-CE A^{-3}\quad\text{(matter)},
 \qquad
-\ddot q=-CE A^{-2}\quad\text{(radiation)}.
+\ddot q=+\kappa_R A^{-4}\quad\text{(2021 radiation branch)}.
 \]
 
 Thus the symmetric locus is **not an equilibrium** of these fixed-constant equations.  The relative variable is directly forced away from zero.  Calling this a tachyonic instability of a symmetric solution would be incorrect.
