@@ -487,3 +487,33 @@ Les full FP, mixed second fundamental form, explicit `C_1` et relative-cohomolog
 ## 18. QFT
 
 Paused until the geometric relative classical constraint problem is resolved. Aucun PASS classique réduit n'est promu en conclusion sur vacuum stability, unitarity ou soft-graviton consistency.
+
+## 19. Primordial relative-volume selector candidate
+
+The preferred current scalar candidate is not the Frobenius norm of the full inverse-coframe difference, because that also sees pure TT. Instead use the deck-odd determinant ratio
+
+`Phi=(1/6) log(nu_+/nu_-)`,
+
+with deck-even density `nu_0=sqrt(nu_+nu_-)`. In the symmetric exponential split `X=q I+X_TT`, `Phi=q` on the isotropic mode and vanishes exactly for pure traceless `X_TT`.
+
+A candidate interaction `S_V=int nu_0 mu Phi^2` adds no readout kinetic term at graph-master level and preserves one diagonal Diff/Lorentz when `mu` is an admissible scalar/spurion. If the surviving generalized scale acts as `e_sigma->Omega e_sigma`, covariance fixes the coefficient weight `mu->Omega^-4 mu`. This matches the `A^-4` scaling required by the old 2007 Jacobi benchmark but does not fix its sign.
+
+Do not promote `S_V` to the completion yet. P0 is to derive `mu_eff` from existing constrained variables or a zero-DOF compensator and perform the explicit scalar/HDA reduction. A fixed negative constant coefficient is not compatible with retaining the diagonal generalized scaling.
+## 20. Primordial half-density interaction and compensator scope
+
+The current preferred primordial scalar interaction candidate uses only the relative four-volume ratio. With `sigma=log(nu_+/nu_-)`,
+
+`nu0[1-cosh(sigma/2)] = -(1/2)(sqrt(nu_+)-sqrt(nu_-))^2`.
+
+This is deck-even, common-Diff covariant, and exactly trace-selective in the symmetric exponential readout. It reproduces the nonlinear CITV-2007 relative potential profile in homogeneous gauge when multiplied by a weight-minus-four compensator.
+
+A local diagonal Weyl compensator does **not** add a physical scalar on `phi!=0`: `e_tilde=phi e` trivializes the compensator and reduces its first-order gravitational sector to ordinary Holst. Consequently the compensator can supply covariance weight but cannot itself be the physical primordial/fixed-era switch.
+
+Architectural rule: do not introduce a propagating order-parameter field merely to switch this interaction. Search first for an already-existing gauge-invariant relational clock/localizer, a healthy first-order geometric/constraint invariant, or a global/boundary phase datum. The final criterion remains one parent phase space and no extra spin-2/scalar kinetic pair.
+### Primordial freezeout rule
+
+A physical primordial activation/deactivation law must not be a function only of dimensional generalized-gauge representatives (`c,G,h,m,...`) or of dimensionless invariants that are constant on the exact gauge orbit. The physical control must be transverse to that orbit.
+
+Preferred minimal implementation: let already-existing matter constitutive/relational data alter the constrained blocks `K,L,M`, and define the transition by the reduced Schur spectrum crossing marginality. This keeps one parent gravitational phase space and can preserve own-sheet minimal matter at the fundamental action level because matter dependence enters the effective odd Hessian through constraint elimination rather than a primitive direct cross-matter term.
+
+Do not add a propagating order-parameter field unless this constrained route is explicitly refuted.

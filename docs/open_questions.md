@@ -280,7 +280,7 @@ At the fully symmetric variable-constants background, calculate the gauge-fixed 
 
 ## P0-F — Primordial relational Jacobi amplifier
 
-### OQ-027 — Derive the variable-constants Jacobi operator
+### OQ-037 — Derive the variable-constants Jacobi operator
 
 Use the fully symmetric variable-constants precursor and the existing coupled reduced pair `(D,tau)` to derive the linear relational equation for
 
@@ -288,32 +288,32 @@ Use the fully symmetric variable-constants precursor and the existing coupled re
 
 The minimal target is `Q_rel'=alpha(tau)Q_rel+beta(tau)D` (or its second-order Hamiltonian equivalent), with coefficients derived from the parent/readout action rather than fitted.
 
-### OQ-028 — Match to the fixed-radiation branch
+### OQ-038 — Match to the fixed-radiation branch
 
 Under a no-surface-layer transition, require the primordial Jacobi coefficient and its first normal derivative to match the exact fixed-radiation result `f1=1/(2u^2)`.
 
 **Falsifier:** no coefficient-complete parent law can both amplify in the variable-constants interval and satisfy the outgoing radiation junction conditions without a new independent gravitational datum.
 
-### OQ-029 — Fix the primordial relational clock before claiming an exponent
+### OQ-039 — Fix the primordial relational clock before claiming an exponent
 
 The 2025 print lists `t_hat proportional a^(2/3)`, but the internally coherent source relations require `t_hat proportional a^(3/2)`; the elementary clock has logarithmic cycle count in either case because `p_clock proportional t_hat`. Specify the physical relational clock used in the instability calculation and compute the reduced Jacobi exponent in that clock.
 
 **Falsifier:** the apparent exponential growth disappears into a mere power law or gauge/time reparametrization once the physical clock and constrained quotient are fixed.
 
-### OQ-030 — Derive the operational-cycle indicial roots
+### OQ-040 — Derive the operational-cycle indicial roots
 
 In the source clock, `dNop proportional d t_hat/t_hat`. Derive the actual reduced relative equation from the parent and reduce it to the cycle-count Jacobi matrix. Test `max Re lambda>0` on the fully symmetric precursor.
 
-### OQ-031 — Locate the instability channel with constant chi
+### OQ-041 — Locate the instability channel with constant chi
 
 Because the published scalings keep `chi=4pi G/c^2` constant, isolate which coefficient-complete term supplies the odd Jacobi operator: matter constitutive Hessian, source-target/readout Jacobian, clock/lapse sector, cross-source chain rule, or a genuinely new parent term. Do not attribute the instability to `G(a),c(a)` alone.
-### OQ-032 — Re-derive the variable-constants parent with corrected gauge weights
+### OQ-042 — Re-derive the variable-constants parent with corrected gauge weights
 
 Use the internally consistent source weights `c:-1/2, G:-1, m:+1, h:+3/2, e:+1/2, t:+3/2, mu0:+1`, not the inconsistent 2025 printed `2/3` exponents for `h,t`. Derive the reduced Jacobi operator and check whether the claimed primordial amplifier survives.
 
 **Falsifier:** the only apparent growth comes from the misprinted reciprocal exponent or disappears after the corrected operational clock is used.
 
-### OQ-033 — Compute the diagonal-breaking relative coefficient
+### OQ-043 — Compute the diagonal-breaking relative coefficient
 
 Determine from the coefficient-complete Cartan/Holst/source-target action whether a deck-even term proportional to the projective relative invariant `Irel=sinh^2 q` is generated after eliminating zero-DOF compatibility/FP variables. Compute its **reduced** coefficient `mu(C)` rather than inserting one by hand.
 
@@ -321,10 +321,52 @@ Required PASS: positive reduced kinetic form and a source-derived instability/am
 
 **Falsifier:** `mu(C)>=0` and no alternative positive Lyapunov/Jacobi exponent in every physical odd channel, or any negative mode is gauge/ghost.
 
-### OQ-033 — Can the 2007 instability be embedded without its two-metric DOF?
+### OQ-044 — Can the 2007 instability be embedded without its two-metric DOF?
 
 The CITV 2007 source contains an explicit relative unstable Jacobi operator, but its old architecture treats two metric sectors directly. Reconstruct its regular `K_1` profile as a readout of the existing one-parent relational odd data, and perform the Dirac/kinetic audit before importing its sign.
 
-### OQ-034 — Resolve the 2007/2021 derivative-sign mismatch
+### OQ-045 — Resolve the 2007/2021 derivative-sign mismatch
 
 The regular 2007 branch grows with forward time while the fixed-radiation Jacobi coefficient `1/(2u^2)` decreases on the expanding branch. Any viable primordial completion must therefore modify the Jacobi operator before the radiation era, introduce a non-C1 transition with justified surface data, or provide a different anchored identification. Do not hide this mismatch in a time reparametrization.
+
+### OQ-046 — Derive the weight-minus-four primordial coefficient without adding a new DOF
+
+The determinant-ratio candidate `S_V=int nu_0 mu Phi^2` passes deck parity and primitive TT blindness, but diagonal generalized-scale covariance requires `mu` to carry weight `-4`. Derive this coefficient from the already-existing constrained/source-target sector rather than choosing it by hand.
+
+**PASS:** obtain a reduced `mu_eff` of weight `-4` with the required negative scalar Hessian, no new canonical pair, exact own-sheet matter equations, and preserved diagonal Diff/Lorentz.
+
+**Falsifier:** every admissible source of weight `-4` either breaks own-sheet minimality, changes the gravitational kinetic rank, or destroys the regular first-class scalar/HDA structure.
+
+### OQ-047 — Full scalar/HDA audit of the determinant-ratio interaction
+
+Perform the ADM/Dirac reduction of the manifestly covariant graph master with `S_V[e_+,e_-]` included. Verify explicitly that the parent lapse/shift constraints remain first class after the graph/localizer second-class block is eliminated.
+
+**PASS:** same gravitational physical DOF count and no extra scalar pole.
+
+**Falsifier:** nonlinear lapse dependence or localizer feedback creates an additional propagating scalar or second gravitational pair.
+### OQ-048 — Find a gauge-invariant freezeout selector
+
+A pure diagonal Weyl compensator cannot distinguish a physically varying-constants phase from a frozen gauge representative. Construct the smallest additional **gauge-invariant** control that makes the half-determinant interaction active only in the primordial interval without introducing a propagating order parameter.
+
+Preferred candidates: an invariant of an already-existing relational clock/localizer, a controlled first-order curvature/constraint scalar, or a global/boundary datum.
+
+**Falsifier:** every such selector either adds a physical scalar pair, breaks own-sheet minimality, spoils HDA closure, or cannot turn the interaction off before the radiation fold.
+
+### OQ-049 — Compute the reduced odd Hessian with the half-density potential
+
+Insert the exact half-density/half-determinant interaction in the one-parent graph master and reduce on the existing gravity+matter relational phase space. Compute the kinetic norm and the full Schur-reduced odd Hessian, including stabilizing own-sheet radiation curvature and constrained gravity/readout terms.
+
+**PASS:** one physical deck-odd relational eigenmode has positive kinetic norm and transient negative potential/Jacobi exponent in the primordial phase, with no new canonical pair.
+
+**Falsifier:** the negative curvature is entirely constraint/gauge, is overwhelmed in every physical channel, or requires a new spin-2/scalar kinetic degree.
+### OQ-050 — Derive a transverse constitutive freezeout without new gravitational DOF
+
+Construct the coefficient-complete reduced blocks `K,L,M` across the variable-constants to fixed-radiation transition using existing matter constitutive data. Test whether the invariant Schur eigenvalue
+
+`lambda_max(M^-1/2 L^T K^-1 L M^-1/2)`
+
+crosses `1` while the physical odd kinetic form stays positive.
+
+**PASS:** the crossing is driven by a gauge-invariant matter/constraint datum already present in the parent, with no primitive cross-matter potential and no new gravitational canonical pair.
+
+**Falsifier:** every possible crossing requires an added propagating order parameter, violates own-sheet minimality, or is merely a reparametrization of the generalized-gauge orbit.

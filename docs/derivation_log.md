@@ -1165,42 +1165,64 @@ The 2025 source states a fully symmetric precursor and an exponential instabilit
 
 Status: source statement `SOURCE_JANUS`; completion mechanism `CONJECTURE`.
 
-## D-083 — Variable-constants relative generalized-gauge rank-one tangent
+## D-095 — Variable-constants relative generalized-gauge rank-one tangent
 
 After source audit, the coherent logarithmic relative constitutive direction is `v_rel=2w deltaQ`, with `w=(-1/2,-1,1,3/2,1/2,3/2,1)` for `(c,G,m,h,e,t,mu0)`. The 2025 printed `2/3` entries for `h,t` are internally inconsistent.
 
-## D-084 — Constrained Schur instability threshold
+## D-096 — Constrained Schur instability threshold
 
 For `H2=x^TKx/2+x^TLy+y^TMy/2`, regular elimination gives `M_red=M-L^TK^-1L`. Under `K>0`, this lowers the potential quadratic form. In one mode, `B_eff=M-L^2/K`; instability requires `L^2>KM` together with a healthy physical kinetic coefficient.
 
-## D-085 — Relational Jacobi amplifier
+## D-097 — Relational Jacobi amplifier
 
 On the exact reduced radiation pair `(D,tau)`, deck parity permits `Q_rel=D f1(tau)+O(D^3)`. A generic linear relational law `Q_rel'=alpha Q_rel+beta D` gives `f1'=alpha f1+beta`, so `G=exp(int alpha)` is the direct amplification diagnostic without a new homogeneous canonical pair.
 
-## D-086 — Fixed-radiation baseline and junction target
+## D-098 — Fixed-radiation baseline and junction target
 
 For `a_+^2=u^2+D`, `a_-^2=u^2-D`, `Q_rel=(1/4)log((u^2+D)/(u^2-D))=D/(2u^2)+O(D^3)`. Thus the classical radiation sensitivity is algebraic. A no-surface-layer transition requires continuity of `Q_rel` and its normal derivative, fixing the outgoing boundary data for any proposed primordial amplifier.
 
-## D-087 — Operational log-time ambiguity
+## D-099 — Operational log-time ambiguity
 
 The coherent source law `t_hat proportional a^(3/2)` implies `a/a*=exp(2 nu/3)` for `nu=log(t_hat/t_hat*)`. Thus a power law in the source time scale becomes exponential in the operational logarithmic clock. A physical primordial instability must therefore be defined through the reduced Jacobi/linear-flow map in a specified relational clock rather than by exponential wording alone.
 
-## D-089 — Source audit correction of 2025 generalized-gauge exponents
+## D-100 — Source audit correction of 2025 generalized-gauge exponents
 
 The 2025 print `t_hat,h_hat proportional a^(2/3)` is internally inconsistent. From `a proportional c_hat t_hat` and `c_hat proportional a^-1/2`, one gets `t_hat proportional a^(3/2)`; the orbital clock independently gives `p proportional a^(3/2) proportional t_hat`. Appendix Eq. (31) then gives `h_hat proportional a^(3/2)`. This matches the 2021 generalized-gauge derivation. Consequently `Q_rel=(1/3)(nu_+-nu_-)` for `nu=log t_hat`, not `3/4`.
 
-## D-090 — Relative generalized-gauge kernel theorem
+## D-101 — Relative generalized-gauge kernel theorem
 
 If each own-sheet equation is invariant under the coherent generalized-gauge scaling, the scaling tangent is a Jacobi zero mode. If the cross-coupling is separately invariant under both sheet scalings, the relative tangent `(v,-v)` is also a zero mode. Therefore a physical primordial amplifier in this class requires breaking the product scaling to a diagonal/common scaling.
 
-## D-091 — Minimal projective relative invariant
+## D-102 — Minimal projective relative invariant
 
 For isotropic inverse-coframe soldering, `K=-2 A^-1 sinh(q) I_3`, hence `Irel=(A^2/12)tr(K^T K)=sinh^2 q`. A deck-even potential begins `U_rel=mu(C) q^2+...`, so the missing physical sign is exactly the sign of `mu(C)` after constraint reduction. Inverse-coframe kinematics alone does not select it.
 
-## D-092 — CITV 2007 odd Jacobi branch and singular-origin nonuniqueness
+## D-103 — CITV 2007 odd Jacobi branch and singular-origin nonuniqueness
 
 Linearizing the source equations `R_+^2 R_+''+1-R_+^3/R_-^3=0`, `R_-^2 R_-''+1-R_-^3/R_+^3=0` around `R_+=R_-=vx` with `R_+=R exp q`, `R_-=R exp(-q)` gives `q''+2q'/x-6q/(v^3x^3)=0`. The exact solutions are modified-Bessel branches. The `K_1` branch behaves `x^-1/4 exp(-mu/sqrt x)`, is finite-action in a simple self-adjoint quadratic representative, and is flat at the singular origin; its amplitude is not fixed even by a C-infinity zero jet.
 
-## D-093 — Matching-sign no-go for direct 2007-to-2021 identification
+## D-104 — Matching-sign no-go for direct 2007-to-2021 identification
 
 For the regular 2007 branch `F_K=x^-1/2 K_1(mu/sqrt x)`, `x F_K'/F_K=(z/2)K_0(z)/K_1(z)>0`. The audited expanding radiation sensitivity has `f1_rad=1/(2u^2)` with `u f1_rad'/f1_rad=-2`. Therefore no same-orientation monotone time map can make a nonzero regular 2007 branch C1-match the 2021 radiation fold. The 2007 instability is a valuable sign benchmark, but not the complete primordial-to-radiation interpolation.
+
+## D-105 — Determinant-ratio primordial selector and scale-weight condition
+
+For `Phi=(1/6)log(nu_+/nu_-)` and `nu_0=sqrt(nu_+nu_-)`, the candidate `S_V=int nu_0 mu Phi^2` is deck-even and diagonal-Diff covariant. Under common generalized scaling `e_sigma->Omega e_sigma`, covariance requires `mu->Omega^-4 mu`. The 2007 Jacobi matching independently gives `mu_2007=-3A^-4`, exactly this scale weight. Positive own-sheet barotropic matter does not generate the negative Hessian: its direct relative curvature is nonnegative. In the exponential trace/TT split the determinant selector is exactly blind to pure traceless TT at primitive level. The unresolved problem is to derive the weight-minus-four coefficient from the constrained/source-target sector and verify the scalar/HDA bracket after elimination.
+## D-106 — Exact half-density form of the old relative potential
+
+The CITV-2007 relative profile can be written covariantly as `nu0[1-cosh(sigma/2)]`, with `sigma=log(nu_+/nu_-)`. Algebraically this is exactly `-(1/2)(sqrt(nu_+)-sqrt(nu_-))^2`, the negative arithmetic-geometric-mean deficit of the two four-volume densities. This explains the old half-angle profile without a TT-sensitive Frobenius norm.
+
+## D-107 — Ultralocal determinant potential HDA pass
+
+For a parent scalar deformation `V[N]=int N v(q)` with `v` ultralocal in configurations and independent of momenta/spatial derivatives, `VV=0` and the `C0V+VC0` cross contribution is proportional to `NM-MN`, hence vanishes. On the enlarged graph master the half-density interaction is of this form; regular second-class graph reduction preserves the surviving first-class algebra.
+
+## D-108 — Weyl compensator is canonically trivial, so it cannot be the physical freezeout switch
+
+For `phi!=0`, `e_tilde=phi e` maps `phi^2 e e R` exactly to ordinary Holst. If the readout graph is scale-equivariant, `nu0 phi^4` and the determinant ratio become independent of `phi` in invariant coframes. Thus `p_phi≈0` is the pure scale-gauge generator and no scalar pole is added. The same theorem refutes a phase boundary defined only by `dot phi=0` or frozen varying constants: a separate gauge-invariant selector is required.
+## D-109 — Exact generalized-gauge selector no-go
+
+The source scalings imply `d_h/lambda_C`, `v/c`, `ell_mfp/lambda_C`, and `tau_coll/t_*` are all constant on the exact variable-constants branch. More generally, every dimensionless gauge-invariant algebraic selector is constant along a pure gauge orbit. Therefore these source-motivated ratios can label a matching surface but cannot dynamically cross a threshold while the exact generalized-gauge laws remain valid.
+
+## D-110 — Hessian-inertia freezeout theorem and Schur criterion
+
+For an invariant action, Hessians at regular gauge-related points are connected by congruence and have identical inertia. Thus a physical odd negative direction cannot switch sign under pure generalized-gauge motion. A zero-new-DOF escape is possible if existing matter constitutive data vary transversely and move the reduced Schur matrix `M_eff=M-L^T K^-1 L` through marginality. For `K,M>0`, the invariant threshold is `lambda_max(M^-1/2 L^T K^-1 L M^-1/2)=1`; realization in Born-Janus remains open.

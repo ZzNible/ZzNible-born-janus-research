@@ -589,3 +589,36 @@ A primary-source audit found that Petit--d'Agostini (CITV 2007) explicitly wrote
 The exact odd solutions are modified Bessel branches. The regular branch `x^-1/2 K_1(mu/sqrt x)` is exponentially flat at the singular origin: all finite jets vanish there, so even C-infinity symmetry data at `x=0` do not determine its amplitude. This gives a mathematically concrete singular-boundary symmetry-breaking mechanism, but not a predictive regular-Cauchy instability. `PROVED_HERE`.
 
 A new discriminator is stronger: the regular 2007 branch has positive logarithmic slope for all `x>0`, whereas the audited expanding 2021 radiation sensitivity `f1_rad=1/(2u^2)` has slope `-2/u`. Therefore a direct C1 identification across a same-orientation monotone transition is impossible. `PROVED_HERE` under the stated anchored identification. The primordial operator must change before radiation or the transition/readout map must contain additional justified structure.
+
+## 20. Half-density primordial interaction — first genuine one-parent potential candidate
+
+The exact CITV-2007 nonlinear relative profile is
+
+`U_2007=(2/3A)[1-cosh(3q)]`.
+
+Using `sigma=log(nu_+/nu_-)=6q`, the covariant density obeys the exact identity
+
+`nu0[1-cosh(sigma/2)] = -(1/2)(sqrt(nu_+)-sqrt(nu_-))^2`.
+
+This converts the historical half-angle cosh into a canonical negative square of the two volume half-densities. `PROVED_HERE`.
+
+A diagonal scale compensator `phi` permits the one-parent candidate
+
+`S_1/2=(2/3) int nu0 phi^4 [1-cosh(sigma/2)]`.
+
+In the source gauge `phi=A^-1` it reproduces the full old relative potential profile exactly, is deck-even, common-Diff invariant, primitive-TT blind in the exponential trace split, and adds no second curvature kinetic sector. This remains **our completion candidate**, not published Janus.
+
+A stronger audit shows that on `phi!=0`, `e_tilde=phi e` removes the compensator exactly: the gravity sector is ordinary Holst and the determinant interaction is independent of `phi` in invariant coframes. Hence the compensator itself adds no physical scalar pair, but its apparent `A^-4` running is gauge rather than a new physical coupling. `PROVED_HERE`.
+
+The restricted ADM scalar-bracket test also passes: an ultralocal configuration potential adds no new scalar-scalar HDA term by antisymmetry. With the already-required regular Diff-equivariant graph/localizer reduction, this interaction is not an independent HDA obstruction.
+
+The new hard frontier is **freezeout plus reduced odd Hessian**. A pure Weyl/Stueckelberg compensator cannot physically distinguish a varying-constants phase from a frozen gauge representative. The switch must come from another gauge-invariant relational/constraint/boundary datum, and the full Schur-reduced gravity+matter odd mode must still have positive kinetic norm and transient negative Jacobi curvature.
+## 20. Freezeout frontier sharpened — pure generalized gauge cannot switch the instability
+
+Primary-source scalings now give a stronger no-go. On the exact variable-constants branch, `n a^3=const`, `lambda_C~a`, `v~c`, `Q_collision~a^2`, and the coherent clock scaling `t_*~a^(3/2)` imply that `d_h/lambda_C`, `v/c`, `ell_mfp/lambda_C`, and `tau_coll/t_*` are constant. These quantities may identify a matching surface but cannot autonomously cross a threshold while the exact generalized-gauge similarity remains valid.
+
+More generally, for an exactly invariant parent action, physical Hessians at regular points of one generalized-gauge orbit are related by congruence; their inertia is unchanged. Therefore a physical deck-odd instability cannot turn off at finite time by pure gauge motion alone. `PROVED_HERE` under the stated regularity/equivariance hypotheses.
+
+The minimal surviving route does not require another graviton or necessarily another field. Let the existing constrained gravity/readout block `(K,L)` couple to an existing physical matter/relational block `M`. After regular elimination, `M_eff=M-L^T K^-1 L`; for `K,M>0`, instability is equivalent to `lambda_max(M^-1/2 L^T K^-1 L M^-1/2)>1`. A transverse change of already-existing matter constitutive data could therefore provide a physical zero-new-gravity-DOF freezeout. This realization is `CONJECTURE` until the coefficient-complete blocks are derived.
+
+Current P0 is OQ-050: compute this Schur eigenvalue across the primordial-to-radiation transition. QCD thermodynamic/crossover data are only a possible source of transverse constitutive variation, not a derived Janus mechanism.

@@ -245,3 +245,31 @@
 **Statut : REFUTED** — Avec `N=log x`, le Jacobi 2007 vaut `q_NN+q_N-(6/v^3)e^-N q=0`; le coefficient reste dependant de `N`, donc ce benchmark n'est pas un simple mode `e^(lambda N)` a exposant constant.
 ## NG-124 — La branche régulière de l’instabilité CITV 2007 peut être identifiée directement au Jacobi primordial puis raccordée C1 au fold radiatif 2021
 **Statut : REFUTED** — La branche régulière `K_1` a un logarithmic slope strictement positif en temps avant transition, tandis que `f1_rad=1/(2u^2)` a un logarithmic slope négatif sur l’expanding radiation branch. Une reparamétrisation temporelle monotone de même orientation ne change pas cette opposition de signe.
+
+## NG-125 — Un potentiel determinant relatif a coefficient constant negatif conserve automatiquement toutes les hypothèses generalized-gauge
+**Statut : REFUTED** — Si le surviving generalized scaling agit comme `e_sigma->Omega e_sigma`, alors `nu_0->Omega^4 nu_0` et `Phi=(1/6)log(nu_+/nu_-)` est invariant. La covariance de `int nu_0 mu Phi^2` impose donc `mu->Omega^-4 mu`; un coefficient weight-zero constant brise cette symétrie. Le poids peut venir d'un `mu_eff` de Schur, d'un compensateur zero-DOF ou d'un invariant géométrique audité, mais pas être inséré arbitrairement.
+
+## NG-126 — Le signe instable primordial peut venir directement de deux matières barotropes own-sheet positives symétriques
+**Statut : REFUTED** — Pour `H_m,+ + H_m,-=2NP A^(-3w) cosh(3wq)`, la courbure relative à `q=0` vaut `18w^2NP A^(-3w)>=0`; dust donne zéro et radiation un terme stabilisant. Le signe négatif doit donc venir du bloc contraint/readout ou d'une nouvelle structure compatible.
+## NG-127 — Un compensateur Weyl pur peut fournir le switch physique de freezeout
+**Statut : REFUTED** — Sur `phi!=0`, le changement de variables `e_tilde=phi e` élimine `phi` de tout invariant diagonal-scale. `dot phi=0`, `dot ell_P=0` ou « constantes gelées » ne définissent donc pas une phase physique tant qu'ils ne sont pas reformulés par un invariant relationnel supplémentaire. Un switch algébrique `s(phi)` compatible avec la gauge locale est constant sur l'orbite.
+
+## NG-128 — Le matching `mu~A^-4` prouve un running coupling physique primordial
+**Statut : REFUTED** — Dans le gauge source `phi~A^-1`, le coefficient prend bien la forme `A^-4`, mais dans les coframes invariants `e_tilde=phi e` cette dépendance disparaît. Le matching fixe le poids de covariance, pas une évolution physique indépendante.
+
+## NG-129 — Le profil half-determinant menace automatiquement le hard TT ou la scalar-scalar HDA
+**Statut : REFUTED** — Dans le split exponentiel il dépend exactement de `tr X` et est aveugle au pur TT. Sur le master élargi il est un potentiel ultralocal sans momenta; dans la classe canonique correspondante, sa contribution au scalar-scalar bracket s'annule par antisymétrie. Le danger restant est le feedback après réduction/localizer, pas un échec primitif du potentiel.
+## NG-130 — Le seuil hadron/Compton commute spontanément la phase generalized-gauge
+**Statut : REFUTED** — Les relations source `n a^3=const` et `lambda_C~a` donnent `d_h/lambda_C=const`. L'égalité peut servir de condition de frontière, pas d'ordre paramètre évoluant à l'intérieur de l'orbite exacte.
+
+## NG-131 — Le ratio de vitesse thermique `v/c` fournit le switch autonome
+**Statut : REFUTED** — Le scaling source `v~c` garde `v/c` constant pendant la phase generalized-gauge exacte. Un départ de `v/c` exige déjà une sortie de cette loi de similarité.
+
+## NG-132 — Un critère de libre parcours moyen/collisionalité construit avec les scalings publiés fournit le switch
+**Statut : REFUTED** — `Q_collision~a^2`, `n~a^-3`, `v~a^-1/2` impliquent `ell_mfp~a` et `tau_coll~a^(3/2)`, comme `lambda_C~a` et `t_*~a^(3/2)`. Les ratios dimensionless restent constants.
+
+## NG-133 — Une évolution pure generalized-gauge exacte peut générer puis éteindre à temps fini la même instabilité physique odd
+**Statut : REFUTED** — Sous invariance exacte de l'action, les Hessians physiques le long d'une orbite régulière sont congruents; leur inertie est inchangée. Un freezeout demande une donnée physique transverse, un changement de loi effective, une frontière, ou un endpoint non-régulier.
+
+## NG-134 — La transition QCD standard résout automatiquement le freezeout Janus
+**Statut : REFUTED** — Les données QCD peuvent fournir un contrôle constitutif physique seulement si la branche generalized-gauge cesse d'être une pure similarité exacte pour ces observables. La QCD ne fixe ni le couplage Schur Born-Janus ni son signe sans dérivation supplémentaire.
