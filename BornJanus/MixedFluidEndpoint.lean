@@ -18,7 +18,6 @@ theorem projective_mixed_cross_plus_collapse
     projectiveMixedCrossPlus a b M R = M / a^3 + R / a^4 := by
   unfold projectiveMixedCrossPlus
   field_simp [ha, hb]
-  ring
 
 /-- Reverse-sheet analogue of the projective mixed cross source. -/
 def projectiveMixedCrossMinus (a b M R : ℝ) : ℝ :=
@@ -30,7 +29,6 @@ theorem projective_mixed_cross_minus_collapse
     projectiveMixedCrossMinus a b M R = M / b^3 + R / b^4 := by
   unfold projectiveMixedCrossMinus
   field_simp [ha, hb]
-  ring
 
 /-- Normalized mixed first-integral candidate on the plus branch.  This is a
 Born--Janus completion benchmark, not asserted here as a published Janus law. -/
