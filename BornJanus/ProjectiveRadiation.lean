@@ -70,6 +70,25 @@ theorem projective_radiation_pressure (omega rho : ℝ) :
   unfold pressureFactor
   ring
 
+/-- For a noninteracting dust+radiation mixture, the universal projective
+stress Jacobian weights the dust density by one and the radiation density by
+`omega`, without an EOS label in the gravitational map. -/
+theorem projective_dust_radiation_mixture_density
+    (omega rhoM rhoR : ℝ) :
+    densityFactor 1 (1 - omega) (rhoM + rhoR) (rhoR / 3)
+      = rhoM + omega * rhoR := by
+  unfold densityFactor
+  ring
+
+/-- The pressure channel of the same mixture receives only the radiation
+pressure and carries the projective `omega` factor. -/
+theorem projective_dust_radiation_mixture_pressure
+    (omega rhoM rhoR : ℝ) :
+    pressureFactor 0 omega (rhoM + rhoR) (rhoR / 3)
+      = omega * (rhoR / 3) := by
+  unfold pressureFactor
+  ring
+
 /-- Universal isotropic metric-chain-rule source factor for `p = w rho`. -/
 theorem projective_constant_w_density (omega w rho : ℝ) :
     densityFactor 1 (1 - omega) rho (w * rho)
