@@ -73,7 +73,7 @@ def pitchforkDk (lambda k : ℝ) : ℝ := 3 * k^2 - lambda
 theorem pitchfork_critical_rank_loss : pitchforkDk 0 0 = 0 := by
   norm_num [pitchforkDk]
 
-/-- On a nonzero broken root satisfying `k^2 = lambda`, the toy selector's
+/-- On a broken root satisfying `k^2 = lambda`, the toy selector's
 linearized coefficient is `2*lambda`. -/
 theorem pitchfork_broken_branch_linearization
     {lambda k : ℝ} (h : k^2 = lambda) :
@@ -89,5 +89,24 @@ theorem pitchfork_broken_branch_regular
     pitchforkDk lambda k ≠ 0 := by
   rw [pitchfork_broken_branch_linearization h]
   positivity
+
+/-- Algebraic kernel of the C1 crossing obstruction.  On a differentiable
+broken relation `lambda = k^2`, the chain rule gives `dLambda = 2*k*dk`.
+At the symmetric point `k = 0`, the control derivative must vanish. -/
+theorem broken_branch_tangent_at_symmetric_point
+    {k dk dLambda : ℝ}
+    (hk : k = 0) (hchain : dLambda = 2 * k * dk) :
+    dLambda = 0 := by
+  rw [hk] at hchain
+  simpa using hchain
+
+/-- Contrapositive form: a transverse control velocity excludes a finite C1
+broken-branch derivative at the symmetric point. -/
+theorem transverse_control_excludes_smooth_broken_crossing
+    {k dk dLambda : ℝ}
+    (hk : k = 0) (hdLambda : dLambda ≠ 0) :
+    dLambda ≠ 2 * k * dk := by
+  intro hchain
+  exact hdLambda (broken_branch_tangent_at_symmetric_point hk hchain)
 
 end BornJanus
