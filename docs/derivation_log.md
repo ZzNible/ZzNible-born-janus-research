@@ -1226,3 +1226,6 @@ The source scalings imply `d_h/lambda_C`, `v/c`, `ell_mfp/lambda_C`, and `tau_co
 ## D-110 — Hessian-inertia freezeout theorem and Schur criterion
 
 For an invariant action, Hessians at regular gauge-related points are connected by congruence and have identical inertia. Thus a physical odd negative direction cannot switch sign under pure generalized-gauge motion. A zero-new-DOF escape is possible if existing matter constitutive data vary transversely and move the reduced Schur matrix `M_eff=M-L^T K^-1 L` through marginality. For `K,M>0`, the invariant threshold is `lambda_max(M^-1/2 L^T K^-1 L M^-1/2)=1`; realization in Born-Janus remains open.
+## D-111 — Continuous freezeout implies a marginal odd mode
+
+For positive reduced kinetic coefficient `A(C)>0`, a continuous physical transition from `B_eff<0` to `B_eff>0` necessarily crosses `B_eff=0`; the local linear eigenvalues obey `lambda^2=-A B_eff`, so the crossing contains a marginal odd mode. This gives a concrete candidate mechanism for the required turnover between the growing 2007 benchmark and the decreasing 2021 radiation sensitivity, but its realization from the coefficient-complete parent is still open.

@@ -370,3 +370,10 @@ crosses `1` while the physical odd kinetic form stays positive.
 **PASS:** the crossing is driven by a gauge-invariant matter/constraint datum already present in the parent, with no primitive cross-matter potential and no new gravitational canonical pair.
 
 **Falsifier:** every possible crossing requires an added propagating order parameter, violates own-sheet minimality, or is merely a reparametrization of the generalized-gauge orbit.
+### OQ-051 — Locate the marginal odd crossing
+
+If OQ-050 yields a continuous physical Schur crossing, compute the transition point `C_*` where `B_eff(C_*)=0`, verify the positive kinetic norm there, and integrate the nonautonomous Jacobi equation through the marginal interval.
+
+**PASS:** the same coefficient-complete solution turns the primordial growing sensitivity into the outgoing radiation-decreasing branch with no new Cauchy datum.
+
+**Falsifier:** the crossing is singular, ghostlike, or cannot satisfy the already-proved C1 radiation matching conditions.

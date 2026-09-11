@@ -273,3 +273,5 @@
 
 ## NG-134 — La transition QCD standard résout automatiquement le freezeout Janus
 **Statut : REFUTED** — Les données QCD peuvent fournir un contrôle constitutif physique seulement si la branche generalized-gauge cesse d'être une pure similarité exacte pour ces observables. La QCD ne fixe ni le couplage Schur Born-Janus ni son signe sans dérivation supplémentaire.
+## NG-135 — Un freezeout continu du Hessien odd peut éviter toute étape marginale
+**Statut : REFUTED** — Si `B_eff(C)` est continu et change de signe avec cinétique positive régulière, le théorème des valeurs intermédiaires impose `B_eff=0` à un point du trajet; le système linéaire y possède `lambda=0`. Éviter cette étape exige une discontinuité, un endpoint singulier ou un autre mécanisme que le changement de signe continu du Hessien.
