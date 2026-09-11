@@ -293,3 +293,9 @@ The minimal target is `Q_rel'=alpha(tau)Q_rel+beta(tau)D` (or its second-order H
 Under a no-surface-layer transition, require the primordial Jacobi coefficient and its first normal derivative to match the exact fixed-radiation result `f1=1/(2u^2)`.
 
 **Falsifier:** no coefficient-complete parent law can both amplify in the variable-constants interval and satisfy the outgoing radiation junction conditions without a new independent gravitational datum.
+
+### OQ-029 — Fix the primordial relational clock before claiming an exponent
+
+The source variable-constants regime has `t_hat proportional a^(2/3)` and an elementary clock with logarithmic cycle count. Specify the physical relational clock used in the instability calculation and compute the reduced Jacobi exponent in that clock.
+
+**Falsifier:** the apparent exponential growth disappears into a mere power law or gauge/time reparametrization once the physical clock and constrained quotient are fixed.

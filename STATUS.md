@@ -544,3 +544,11 @@ For a generic variable-constants relational law `Q_rel'=alpha Q_rel+beta D`, the
 The fixed-radiation fold gives exactly `f1=1/(2u^2)`, so the known post-transition sensitivity is algebraic rather than exponential. Under a no-surface-layer junction, the variable-constants amplifier must land continuously on this coefficient and its first normal derivative.
 
 `REFUTED`: a negative homogeneous pure-gravity potential Hessian is necessary for the primordial instability. It is only one sufficient realization.
+
+### 15.3 Clock warning for the claimed exponential primordial divergence
+
+The variable-constants source has `t_hat proportional a^(2/3)` and an elementary clock whose cycle count is logarithmic in `t_hat`. With `nu=log(t_hat/t_hat*)`, the published scaling law itself becomes `a/a*=exp(3nu/2)`. Thus exponential versus power-law behavior is not time-reparametrization invariant.
+
+`PROVED_HERE` from the source scaling exponents.
+
+Accordingly the primordial P0 must define a physical relational clock and compute the reduced Jacobi/linear-flow exponent after quotienting gauge directions. The source statement that the asymmetry arises exponentially remains `SOURCE_JANUS`, but it is not yet a gauge-invariant instability proof.

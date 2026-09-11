@@ -205,3 +205,7 @@ Chaque entrée a exactement un statut.
 | BJ-C330 | REFUTED | `B_pot<0` d'un nouveau mode canonique homogène est une condition nécessaire à toute instabilité primordiale Janus; c'est seulement un mécanisme suffisant, une amplification Jacobi relationnelle pouvant exister sur le pair `(D,tau)` déjà compté. |
 | BJ-C331 | PROVED_HERE | Sur le fold radiation fixe `a_+^2=u^2+D`, `a_-^2=u^2-D`, on a `Q_rel=(1/4)log((u^2+D)/(u^2-D))=D/(2u^2)+O(D^3)`; la sensibilité est algébrique, non exponentielle. |
 | BJ-C332 | PROVED_HERE | Sous une jonction FLRW sans surface layer, `Q_rel` et sa dérivée normale sont continues; le Jacobi amplifier variable-constants doit donc se raccorder à `f1_rad=1/(2u^2)` et à sa dérivée au début de l'ère radiative. |
+
+| BJ-C333 | PROVED_HERE | Avec `nu=log(t_hat/t_hat*)` et la loi publiée `t_hat proportional a^(2/3)`, on a `a/a*=exp(3nu/2)` et `Q_rel=(3/4)(nu_+-nu_-)` pour une normalisation de référence appariée. |
+| BJ-C334 | KNOWN_THEOREM | Une loi puissance en `t_hat` devient exponentielle en `nu=log t_hat`; la qualification exponentielle/power-law n'est donc pas invariante sous reparamétrisation non linéaire du temps. |
+| BJ-C335 | PROVED_HERE | Puisque la source souligne elle-même que le temps est délicat dans le régime à constantes variables, une instabilité physique doit être définie par un Jacobi/linear-flow exponent après choix d'une horloge relationnelle et quotient des directions de jauge, pas par le mot « exponentiel » seul. |

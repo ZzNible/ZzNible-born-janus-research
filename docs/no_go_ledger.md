@@ -220,3 +220,6 @@
 
 ## NG-115 — Une instabilité primordiale saine exige nécessairement un nouveau mode canonique homogène tachyonique
 **Statut : REFUTED** — Le reduced radiation gravity+fluid pair `(D,tau)` déjà existant permet un readout impair `Q_rel(D,tau)` dont le Jacobi coefficient `partial_D Q_rel|_0` peut croître exponentiellement sans nouvelle paire homogène. Un Hessien potentiel négatif reste un mécanisme suffisant, pas nécessaire.
+
+## NG-116 — Le caractère « exponentiel » suffit à établir l'instabilité primordiale
+**Statut : REFUTED** — Les lois publiées donnent déjà `a proportional exp(3 nu/2)` dans l'horloge logarithmique `nu=log t_hat`; une power law peut donc paraître exponentielle après reparamétrisation. Il faut un exposant de Jacobi/flow réduit dans une horloge relationnelle fixée.

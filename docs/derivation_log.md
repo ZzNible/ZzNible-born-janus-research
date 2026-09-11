@@ -1178,3 +1178,7 @@ On the exact reduced radiation pair `(D,tau)`, deck parity permits `Q_rel=D f1(t
 ## D-086 — Fixed-radiation baseline and junction target
 
 For `a_+^2=u^2+D`, `a_-^2=u^2-D`, `Q_rel=(1/4)log((u^2+D)/(u^2-D))=D/(2u^2)+O(D^3)`. Thus the classical radiation sensitivity is algebraic. A no-surface-layer transition requires continuity of `Q_rel` and its normal derivative, fixing the outgoing boundary data for any proposed primordial amplifier.
+
+## D-087 — Operational log-time ambiguity
+
+The source law `t_hat proportional a^(2/3)` implies `a/a*=exp(3 nu/2)` for `nu=log(t_hat/t_hat*)`. Thus a power law in the source time scale becomes exponential in the operational logarithmic clock. A physical primordial instability must therefore be defined through the reduced Jacobi/linear-flow map in a specified relational clock rather than by exponential wording alone.
