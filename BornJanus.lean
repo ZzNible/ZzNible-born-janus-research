@@ -8,3 +8,4 @@ import BornJanus.CanonicalTransport
 import BornJanus.RelationalRadiation
 import BornJanus.RadiationQuadrature
 import BornJanus.RadiationDustJunction
+import BornJanus.MixedFluidEndpoint
