@@ -15,6 +15,7 @@ theorem projectiveB_at_one {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) :
     projectiveB a b 1 = b := by
   unfold projectiveB
   field_simp [ha, hb]
+  ring
 
 /-- At the common slice `v = 0`, the interpolation returns `a`. -/
 theorem projectiveB_at_zero (a b : ℝ) :
@@ -99,5 +100,7 @@ theorem inverse_coframe_scalar_reciprocity {a b : ℝ} (ha : a ≠ 0) (hb : b �
 theorem inverse_coframe_sheet_exchange (aInv bInv : ℝ) :
     bInv - aInv = -(aInv - bInv) := by
   ring
+
+end
 
 end BornJanus
