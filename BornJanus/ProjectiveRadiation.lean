@@ -2,6 +2,8 @@ import Mathlib
 
 namespace BornJanus
 
+noncomputable section
+
 /-- Isotropic projective interpolation of the minus scale factor.
 `a` is the plus scale, `b` the physical minus scale, and `v` the normalized
 normal/embedding parameter. -/
@@ -13,7 +15,6 @@ theorem projectiveB_at_one {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) :
     projectiveB a b 1 = b := by
   unfold projectiveB
   field_simp [ha, hb]
-  ring
 
 /-- At the common slice `v = 0`, the interpolation returns `a`. -/
 theorem projectiveB_at_zero (a b : ℝ) :
@@ -26,7 +27,6 @@ We encode only the rational identity needed by the analytic derivative proof. -/
 theorem projective_normal_ratio_identity {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) :
     (1 - a / b) / (a / b) = b / a - 1 := by
   field_simp [ha, hb]
-  ring
 
 /-- The parent-lapse derivative has the opposite sign to the normalized
 clock-velocity derivative. -/
@@ -76,8 +76,7 @@ theorem projective_constant_w_density (omega w rho : ℝ) :
   unfold densityFactor
   ring
 
-/-- Dust and radiation endpoints determine the unique affine dependence on
-`w` of a universal stress-linear isotropic metric Jacobian. -/
+/-- Dust and radiation endpoints of the universal stress-linear factor. -/
 theorem affine_w_factor_hits_endpoints (omega : ℝ) :
     (1 + 3 * (0 : ℝ) * (omega - 1) = 1) ∧
     (1 + 3 * ((1 : ℝ) / 3) * (omega - 1) = omega) := by
@@ -94,6 +93,7 @@ if `k = 1/a - 1/b`, then `1 / (1/a - k) = b`. -/
 theorem inverse_coframe_scalar_reciprocity {a b : ℝ} (ha : a ≠ 0) (hb : b ≠ 0) :
     1 / (1 / a - (1 / a - 1 / b)) = b := by
   field_simp [ha, hb]
+  ring
 
 /-- The inverse-coframe separation changes sign under sheet exchange. -/
 theorem inverse_coframe_sheet_exchange (aInv bInv : ℝ) :
