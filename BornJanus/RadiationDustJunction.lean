@@ -43,7 +43,6 @@ theorem endpoint_slope_square_matches
       = (1 + L / a) / (1 - L / a) := by
   rw [hKL]
   field_simp [ha] at hrad hdust ⊢
-  ring
 
 /-- Algebraic common-point relation for the radiation quadrature.
 It is the cleared version of equality of the two squared scale factors. -/
@@ -71,7 +70,6 @@ theorem common_transition_forces_charge_ratio_match
     Rp / Mp = Rm / Mm := by
   rw [hp, hm, hab]
   field_simp [hMp, hMm]
-  ring
 
 /-- Conversely, equal nonzero radiation-to-matter charge ratios define the
 same candidate equality scale on both sheets. -/
