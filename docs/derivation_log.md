@@ -1135,3 +1135,46 @@ Sous `a->eta a` :
 \]
 
 Le scénario `s_max=O(1)` à amplitude matière arbitrairement faible est donc réfuté dans le hard first-Born Gaussian regime.
+## D-083 — Exact relative-log reduction of published fixed-era FLRW
+
+With `A=sqrt(ab)`, `q=(1/2)log(a/b)` and `H=dot A/A`, the identity
+
+`q_ddot = (1/2)(a_ddot/a-b_ddot/b)-2H q_dot`
+
+gives from the published matter equations
+
+`q_ddot+2Hq_dot = -CE A^(-3) cosh(3q)`,
+
+and from the published radiation equations
+
+`q_ddot+2Hq_dot = -CE A^(-2) cosh(2q)`.
+
+Status: `PROVED_HERE`.
+
+## D-084 — Symmetric-locus dichotomy
+
+At `q=q_dot=0`, nonzero signed `E` gives direct relative acceleration, so the fixed-era symmetric locus is not an equilibrium. For `E=0`, `A^2 q_dot=const`; no negative quadratic source coefficient is generated.
+
+Status: `PROVED_HERE`.
+
+## D-085 — Primordial instability target relocated to variable-constants parent Hessian
+
+The 2025 source states a fully symmetric precursor and an exponential instability in the variable-constants regime, but supplies no relative Hessian. The next calculation must derive the reduced physical odd kinetic norm and Hessian from the one-parent Cartan/Holst source-target system; the generalized scaling laws alone underdetermine them.
+
+Status: source statement `SOURCE_JANUS`; completion mechanism `CONJECTURE`.
+
+## D-083 — Variable-constants relative generalized-gauge rank-one tangent
+
+Published weights give one logarithmic relative constitutive direction `v_rel=2w deltaQ`, with `w=(-1/2,-1,1,2/3,1/2,2/3,1)` for `(c,G,m,h,e,t,mu0)`.
+
+## D-084 — Constrained Schur instability threshold
+
+For `H2=x^TKx/2+x^TLy+y^TMy/2`, regular elimination gives `M_red=M-L^TK^-1L`. Under `K>0`, this lowers the potential quadratic form. In one mode, `B_eff=M-L^2/K`; instability requires `L^2>KM` together with a healthy physical kinetic coefficient.
+
+## D-085 — Relational Jacobi amplifier
+
+On the exact reduced radiation pair `(D,tau)`, deck parity permits `Q_rel=D f1(tau)+O(D^3)`. A generic linear relational law `Q_rel'=alpha Q_rel+beta D` gives `f1'=alpha f1+beta`, so `G=exp(int alpha)` is the direct amplification diagnostic without a new homogeneous canonical pair.
+
+## D-086 — Fixed-radiation baseline and junction target
+
+For `a_+^2=u^2+D`, `a_-^2=u^2-D`, `Q_rel=(1/4)log((u^2+D)/(u^2-D))=D/(2u^2)+O(D^3)`. Thus the classical radiation sensitivity is algebraic. A no-surface-layer transition requires continuity of `Q_rel` and its normal derivative, fixing the outgoing boundary data for any proposed primordial amplifier.

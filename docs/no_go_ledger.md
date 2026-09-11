@@ -209,3 +209,14 @@
 
 ## NG-070 — Le D-independent radiation TT deck est universel pour toutes les EOS
 **Statut : REFUTED** — Pour dust, `a''/a=1+sigma A/(2a)` ; le TT map devient background-dependent et doit être construit comme cross-Moller rather than the exact constant radiation involution.
+## NG-112 — Les équations FLRW fixed-constant publiées contiennent déjà l'instabilité primordiale spontanée annoncée
+**Statut : REFUTED** — En variable relative `q=(1/2)log(a/b)`, un `E` signé non nul force directement `q=0`; pour `E=0`, les équations donnent `A^2 q_dot=const` sans Hessien potentiel négatif. L'instabilité exponentielle du précurseur symétrique doit donc venir d'une dynamique couplée supplémentaire de la phase à constantes variables.
+
+## NG-113 — Nouvelle paire scalaire homogène pure-gravity comme porteur minimal de l'instabilité primordiale
+**Statut : REFUTED** — Le Dirac count homogène déjà établi donne zéro paire pure-gravity réduite après la contrainte scalaire régulière. Le porteur survivant doit être relationnel gravity+matter, inhomogène physique, ou global/boundary sans nouvelle paire gravitationnelle locale.
+
+## NG-114 — Les lois de generalized gauge à elles seules produisent l'instabilité physique
+**Statut : REFUTED** — Si elles sont interprétées comme de vraies symétries indépendantes des deux secteurs, la direction relative est gauge/plate avant couplage. Le signe physique ne peut apparaître qu'après réduction au groupe diagonal et via le couplage/readout contraint. Les lois de scaling publiées ne fixent donc pas ce signe.
+
+## NG-115 — Une instabilité primordiale saine exige nécessairement un nouveau mode canonique homogène tachyonique
+**Statut : REFUTED** — Le reduced radiation gravity+fluid pair `(D,tau)` déjà existant permet un readout impair `Q_rel(D,tau)` dont le Jacobi coefficient `partial_D Q_rel|_0` peut croître exponentiellement sans nouvelle paire homogène. Un Hessien potentiel négatif reste un mécanisme suffisant, pas nécessaire.

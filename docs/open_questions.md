@@ -248,3 +248,48 @@ Paused as a completion claim.  No classical PASS is promoted to vacuum stability
 ## Do not reopen without changing an assumption
 
 Already `REFUTED` in documented classes include: two independent EH/GR spin-2 kinetics without degeneracy; metric-only local natural antipode; inverse-soldering/deck as unique nonlinear dynamics; regular finite-jet same-slice gauge-even/physical-odd lift; arbitrary horizontal momentum-dependent mixed-matter repair; direct cross-matter density in the minimal architecture; frozen cubic readout commutator as the exact full-FP selector; naked preferred-clock radiation normal jet; naked global multiplicative York coefficient as the complete mixed-mode repair; and differentiable one-variable configuration involution through a nontrivial radiation fixed point.
+---
+
+## P0-F — primordial variable-constants odd Hessian (2026-09-11 delta)
+
+### OQ-027 — Derive the physical odd quadratic form
+
+The published fixed-constant dust/radiation FLRW equations have now been reduced exactly in `q=(1/2)log(a/b)`: nonzero signed `E` directly drives `q=0`, while `E=0` gives a neutral/damped first integral rather than the source-stated exponential instability.
+
+Construct the **variable-constants one-parent** reduced quadratic action/Hamiltonian around the fully symmetrical precursor and calculate, rather than assume,
+
+`H_odd^(2) = (A_kin/2) P^2 + (B_pot/2) Q^2`.
+
+Required PASS: `A_kin>0`, `B_pot<0` during the instability interval, with `Q` physical after all scalar/Diff/Lorentz constraints.
+
+**Falsifier:** `A_kin<0`, `Q` pure gauge, or `B_pot>=0` with no other physical linear instability.
+
+### OQ-028 — Derive the instability shutoff
+
+The later source says the exponential divergence stops when the constants stabilize. Derive the shutoff from the same parent dynamics (Hessian sign change, nonlinear stabilization, or another explicit constrained mechanism), rather than switching branches by hand.
+
+### OQ-029 — Identify the odd total-sector eigenvector before assigning it a gravitational interpretation
+
+The strict homogeneous pure-gravity reduced block has zero dimension after the scalar constraint. Therefore OQ-027 must be evaluated on the **total gravity+matter reduced system**. Determine the deck-odd eigenvector composition across parent geometry and the two matter sectors, then compute its kinetic norm and reduced Hessian.
+
+**Falsifier:** the only negative eigenvalue lies in a gauge/constraint direction, or obtaining a physical odd scalar requires adding a new pure-gravity canonical pair.
+
+### OQ-030 — Compute the constrained Schur complement
+
+At the fully symmetric variable-constants background, calculate the gauge-fixed normal block `K`, coupling block `L`, and matter/relational block `M`, then the reduced operator `M_eff=M-L^T K^-1 L` (or the exact Dirac-bracket analogue). Test whether a deck-odd eigenvalue is negative while the reduced kinetic norm is positive.
+
+## P0-F — Primordial relational Jacobi amplifier
+
+### OQ-027 — Derive the variable-constants Jacobi operator
+
+Use the fully symmetric variable-constants precursor and the existing coupled reduced pair `(D,tau)` to derive the linear relational equation for
+
+`Q_rel=(1/2)log(a_+/a_-)`.
+
+The minimal target is `Q_rel'=alpha(tau)Q_rel+beta(tau)D` (or its second-order Hamiltonian equivalent), with coefficients derived from the parent/readout action rather than fitted.
+
+### OQ-028 — Match to the fixed-radiation branch
+
+Under a no-surface-layer transition, require the primordial Jacobi coefficient and its first normal derivative to match the exact fixed-radiation result `f1=1/(2u^2)`.
+
+**Falsifier:** no coefficient-complete parent law can both amplify in the variable-constants interval and satisfy the outgoing radiation junction conditions without a new independent gravitational datum.

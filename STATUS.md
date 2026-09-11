@@ -487,3 +487,60 @@ Vacuum stability, unitarity, positive-energy representation et soft-graviton con
 - `research/derivations/2026-09-11_radiation_common_time_quadrature_explicit_endpoint_family_28_iteration_pass.md`
 
 Older frozen Fourier/Hodge diagnostics remain mathematically valid but are not the immediate full-FP physical `O_3` selector.
+---
+
+## 15. Primordial symmetry-breaking delta — fixed-era equations are not the missing instability
+
+Testing the source-stated primordial instability against the published fixed-constant homogeneous equations gives a sharp separation. With
+
+`A=sqrt(ab)`, `q=(1/2)log(a/b)`, `H=dot A/A`, `C=4pi G/c^2`,
+
+matter gives exactly
+
+`q_ddot+2H q_dot=-CE A^(-3) cosh(3q)`,
+
+and radiation gives
+
+`q_ddot+2H q_dot=-CE A^(-2) cosh(2q)`.
+
+`PROVED_HERE`.
+
+For `E!=0`, `q=0` is directly driven and is not a symmetric equilibrium. For `E=0`, both reduce to `A^2 q_dot=const`; the displayed fixed-era source dynamics contains no negative quadratic odd Hessian. Therefore the exponential instability explicitly anticipated by Petit--Margnat--d'Agostini must, if the completion is to reproduce it, arise from genuinely additional **variable-constants coupled parent dynamics**.
+
+`REFUTED`: the published fixed-constant FLRW equations already realize that spontaneous symmetric exponential instability.
+
+The new P0 calculation is therefore coefficient-complete: derive the constrained one-parent odd quadratic form
+
+`H_odd^(2)=A_kin P^2/2+B_pot Q^2/2`
+
+on the fully symmetric variable-constants background, prove `Q` is physical rather than gauge, require `A_kin>0`, and determine the sign of `B_pot`. The desired instability requires `B_pot<0` (or another explicitly derived physical unstable eigenvalue) and a dynamical shutoff when constants stabilize.
+
+Mechanism: `CONJECTURE`; source statement of exponential instability/shutoff: `SOURCE_JANUS`.
+
+### 15.1 Homogeneous DOF correction
+
+The new odd-Hessian target must **not** be read as a new pure-gravity FLRW scalar. The existing homogeneous Dirac audit gives zero reduced pure-gravity isotropic phase-space dimension after one regular scalar constraint.
+
+`REFUTED`: adding a new reduced pure-gravity homogeneous `(Q,P)` as the minimal instability carrier while preserving the one-graviton architecture.
+
+The surviving minimal target is a deck-odd eigenmode of the **total reduced gravity+matter system**. The two own-sheet matter sectors provide relational homogeneous degrees without a second graviton. On a regular gauge-fixed quadratic patch, constrained gravitational elimination can contribute through the Schur complement `M_eff=M-L^T K^-1 L`, so a negative odd physical eigenvalue can in principle be gravity-mediated without any primitive direct cross-matter action.
+
+Dirac count: `PROVED_HERE`; Schur-complement mechanism: `KNOWN_THEOREM`; actual negative eigenvalue in Born--Janus: `CONJECTURE`/`OPEN`.
+
+Immediate P0 is now to compute that total-sector odd eigenvector and its reduced kinetic/Hessian signs on the fully symmetric variable-constants precursor.
+
+### 15.2 Primordial amplification can be relational, not a new canonical mode
+
+The already-derived radiation reduced phase space provides a physical gravity+fluid pair `(D,tau)` with anti-symplectic deck `(D,tau)->(-D,tau)`. Therefore the primordial relative geometry may be reconstructed as a deck-odd readout
+
+`Q_rel(D,tau)=D f1(tau)+O(D^3)`
+
+without introducing any new homogeneous gravitational pair.
+
+For a generic variable-constants relational law `Q_rel'=alpha Q_rel+beta D`, the Jacobi coefficient obeys `f1'=alpha f1+beta`. Exponential growth of `exp(int alpha)` gives the source-stated amplification while preserving the one-parent DOF count.
+
+`PROVED_HERE` as a normal-form/readout theorem; actual `alpha,beta` from Born-Janus remain `OPEN`.
+
+The fixed-radiation fold gives exactly `f1=1/(2u^2)`, so the known post-transition sensitivity is algebraic rather than exponential. Under a no-surface-layer junction, the variable-constants amplifier must land continuously on this coefficient and its first normal derivative.
+
+`REFUTED`: a negative homogeneous pure-gravity potential Hessian is necessary for the primordial instability. It is only one sufficient realization.
