@@ -519,3 +519,17 @@ The hard-TT DeWitt benchmark already calibrates this candidate to `mu_TT=1/2`.
 **PASS:** the curvature-intertwining identity `R_A(DrX,DrY)DrZ=Dr(R_P(X,Y)Z)` holds on the mixed TT--scalar/source-rich benchmark, the reconstructed scalar jet lies in the healthy regular class, the exact homogeneous FLRW endpoint/source architecture is preserved, and no new canonical pair appears.
 
 **Falsifier:** any independently computed mixed curvature mismatch, scalar jet outside the healthy class, failure of the exact FLRW/TT anchors, or need for a new propagating normal/bending field.
+### OQ-064 — Fix the reduced coupled connection and relational FLRW readout before testing total geodesy
+
+The first attempted exact-FLRW shortcut exposed a scope trap: `b(a;D)` is non-affine in the bare DeWitt radial coordinate, but the varying radial parameter at fixed charge is an evolution/gauge-history direction, not automatically a coordinate on the reduced physical radiation manifold. The exact reduced pair is `(D,tau)` with `Omega_red=-(3/kappa)dD wedge d tau`, and the sheet fold is linear there.
+
+A constant Darboux symplectic form does not uniquely select the connection required by `II_r=0`. The next prerequisite is therefore to derive a reduced coupled/Born connection and a fixed relational-clock section from upstream one-Holst + matter + source-target/FP or boundary data.
+
+**PASS:** an independently selected connection allows the exact dust/radiation observable readouts to be tested invariantly and passes them without fitting; then evaluate the mixed TT--scalar curvature intertwiner of OQ-063.
+
+**Falsifier:** every natural upstream connection fails an exact homogeneous anchor, becomes singular, or can agree only after being transported/fitted from the desired readout.
+#### Update OQ-064 — direct-product reduced connection REFUTED
+
+At fixed relational clock the exact radiation observable is now explicit: `r_+=D^(3/4) cosh^(3/2)(T_0-tau)`. The full observable embedding `(r_+,D,tau)` rules out the simplest connection choice: bare DeWitt on the metric radial component plus a flat direct-product connection on the reduced matter pair. The identity matter components force a flat source connection, but the radial observable has nonzero Hessian.
+
+The surviving target is narrower: derive a genuinely coupled/non-product reduced observable connection from upstream one-Holst + matter + source-target/Born or boundary data, with no fitting to `r_+`, and then test both sheets plus dust before returning to mixed TT--scalar curvature.

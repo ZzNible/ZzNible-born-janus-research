@@ -733,3 +733,13 @@ The failure of ordinary Born isometry to fix the readout second fundamental form
 This candidate has a nontrivial calibration PASS on hard TT: the stored ADM DeWitt geodesic calculation gives exactly `mu_TT=1/2`. It also has a sharp integrability falsifier, the curvature intertwining identity `R_A(DrX,DrY)DrZ=Dr(R_P(X,Y)Z)`. The physical identification of total geodesy with Born--Janus remains `CONJECTURE`; it must now be tested on the mixed TT--scalar/source-rich block and the exact homogeneous endpoint deck before any promotion.
 
 Current P0: OQ-063 mixed-curvature/scalar test. Do not return to fitting `mu_S` by stability.
+## 35. FLRW total-geodesy shortcut corrected: history radial non-affinity is not a reduced-space no-go
+
+The exact radiation relation gives a useful warning rather than the hoped-for immediate falsifier. In the bare DeWitt radial coordinate `u=a^(3/2)`, the synchronized endpoint map `J_D(u)=(u^(4/3)-2D)^(3/4)` is indeed non-affine for `D!=0`. However, at fixed radiation charge this varies the cosmological history/time parameter. The stored exact covariant reduction shows that the physical radiation phase-space pair is `(D,tau)`, with the coordinate-time-origin phase removed as gauge and `Omega_red=-(3/kappa)dD wedge d tau`; the sheet fold is simply `(D,tau)->(-D,tau)`.
+
+Therefore `J_D''!=0` is not yet the physical readout second fundamental form and cannot refute OQ-063. A second correction follows: the constant reduced symplectic form does not select a unique affine/Born connection. The next P0 is OQ-064: derive the reduced coupled connection and relational observable section independently, then re-run the exact FLRW and mixed TT--scalar total-geodesy tests. This preserves the hard-TT calibration while preventing a gauge-history quantity from being promoted to a physical no-go.
+### OQ-064 refinement — the simplest reduced direct-product connection fails
+
+Using the exact reduced radiation pair removes the gauge-history ambiguity. At fixed relational clock `T_0`, the physical metric observable is `a=sqrt(D) cosh(T_0-tau)`, hence DeWitt radial `r_+=D^(3/4) cosh^(3/2)(T_0-tau)`. For the full observable embedding `(r_+,D,tau)`, a direct-product ambient connection with bare DeWitt radial and flat reduced-matter coordinates forces the source connection flat through the identity components; the nonzero Hessian of `r_+` then violates total geodesy. `REFUTED` / NG-160.
+
+So total geodesy is not dead, but its minimal product realization is. Any surviving selector must supply a genuinely coupled metric-matter observable connection independently of the desired readout. That connection must pass exact radiation and dust before the mixed TT--scalar curvature test can be meaningful.

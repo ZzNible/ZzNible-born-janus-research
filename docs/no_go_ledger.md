@@ -345,3 +345,13 @@
 ## NG-157 — Mean-curvature/minimal-immersion extremality alone selects the full nonlinear readout
 
 **Status:** REFUTED. `tr II=0` constrains only the mean curvature. For a physical tangent of dimension greater than one, tracefree normal-valued symmetric second-fundamental-form components remain. A stronger extrinsic law such as total geodesy, a fixed normal connection, or boundary/scattering data is required.
+## NG-158 — Non-affinity of the synchronized FLRW radial relation alone refutes total geodesy
+
+**Status:** REFUTED. The nonzero second derivative of `b(a;D)` in the bare DeWitt radial coordinate is computed along a fixed-charge synchronized history. The history/time direction is not automatically a tangent coordinate on the reduced physical radiation phase space. The exact covariant reduction instead has physical pair `(D,tau)` and gauge time-origin phase `c`. A valid total-geodesy falsifier must first specify the reduced parent/ambient connections and a relational readout section.
+
+## NG-159 — The constant reduced radiation symplectic form uniquely selects the flat connection needed for total geodesy
+
+**Status:** REFUTED. `Omega_red=-(3/kappa)dD wedge d tau` fixes the reduced symplectic structure but not a unique torsion-free symplectic/Born connection. Choosing the flat Darboux connection merely by coordinates would be an extra convention. The connection must be selected independently by the action/Born/source-target geometry or boundary data before OQ-063 can be tested invariantly.
+## NG-160 — Bare DeWitt radial plus flat reduced-matter direct-product total geodesy fits the exact radiation observable
+
+**Status:** REFUTED. At fixed relational clock `T_0`, the exact reduced observable is `r_+(D,tau)=D^(3/4) cosh^(3/2)(T_0-tau)`. In the full observable embedding `(r_+,D,tau)`, a flat target connection on the identity `(D,tau)` components forces the source connection to be flat, while `partial_D^2 r_+!=0`. Thus the simplest direct-product ambient connection fails on the exact radiation branch. A surviving total-geodesy selector must use an independently derived coupled/non-product observable connection.

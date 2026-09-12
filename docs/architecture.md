@@ -614,3 +614,13 @@ An isometric/Born readout condition determines the tangential Levi-Civita part o
 Ordinary readout isometry fixes only the tangential connection and leaves the normal second fundamental form free. The minimal stronger local selector currently worth testing is `II_{r_sigma}=0` for a parent/ambient connection fixed independently of the unknown readout jet. This means the physical readout adds no extrinsic bending of its own; all common nonlinear response is transported from the curved one-parent constraint embedding plus the fixed connections.
 
 This rule adds no canonical pair and reproduces the stored hard-TT DeWitt midpoint/geodesic coefficient. It is not yet accepted physics. A totally-geodesic map must intertwine parent and ambient curvature tensors; use that identity as the next mixed TT--scalar falsifier. Failure closes this selector without refuting the broader one-parent graph architecture.
+## 33. Total-geodesy tests must live on the reduced relational manifold
+
+Do not test `II_r=0` by differentiating an endpoint relation along a coordinate-time or normal-gauge history and then interpreting that acceleration as the physical readout second fundamental form. In exact radiation minisuperspace, the synchronized relation is non-affine in the spatial DeWitt radial coordinate, but the corresponding history parameter contains the gauge time-origin direction. The exact physical reduced pair is `(D,tau)`.
+
+Also do not identify a constant Darboux symplectic form with a unique flat Born connection. Symplectic compatibility leaves an affine family of connections. The total-geodesy selector becomes predictive only after the parent/observable connection and relational section are fixed upstream of the nonlinear readout.
+
+Architectural order: derive that reduced coupled connection from one-Holst + own-sheet matter + source-target/FP or independent boundary geometry; test exact FLRW observables on a fixed relational-clock section; only then use the mixed TT--scalar curvature-intertwining identity as the local hard falsifier.
+### Reduced homogeneous consequence
+
+On the exact radiation reduced phase space, the metric readout alone does not fix a symplectic connection, but the full observable embedding constrains it more strongly. The simplest product geometry — bare DeWitt radial connection plus flat connection on the physical radiation pair `(D,tau)` — is incompatible with total geodesy of the exact relational metric observable. Therefore any surviving `II_r=0` principle must use a non-product metric-matter connection whose mixed Christoffel terms are fixed upstream, not tuned from the endpoint map.
