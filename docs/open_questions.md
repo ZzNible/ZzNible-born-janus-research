@@ -377,7 +377,7 @@ Using the coefficient-complete OQ-050 Jacobi operator, locate the first point wh
 
 ### OQ-052 — Derive a second-class zero-DOF dynamic-soldering normal jet
 
-Abandon the pure first-class clock/Stueckelberg dressing as physical mechanism: its full Legendre/Dirac reduction gives `C_red=P_T+h(1)` and is canonically trivial on the reduced source. Instead construct the smallest Diff/Lorentz-equivariant auxiliary soldering/localizer block
+Do not abandon the projective clock-normal transvection: the exact reduction gives both `C_red=P_T+h(1)` and `Pi=P_T+h_v(1)`, hence the original gravitational source is `h-h_v`. The transvection itself is a canonical image of the base HDA. Use a second-class soldering/localizer only as a possible **selector/reconstruction** of the physical readouts, not as a replacement forced by clock triviality. Construct the smallest Diff/Lorentz-equivariant auxiliary soldering/localizer block
 
 `p_s≈0,   F[s;z]≈0`
 
@@ -400,3 +400,13 @@ Once the completion fixes `c_2` and the primordial relative coefficient `kappa(T
 **PASS:** a regular zero occurs in the physically relevant transition interval and the full OQ-050 propagator turns over smoothly there.
 
 **Falsifier:** no zero exists for the independently derived coefficients, or the zero occurs only after a ghost/constraint singularity.
+
+### OQ-054 — Construct the exact base first-class parent before source transvection
+
+The projective source transvection is now a conditional HDA PASS: canonical automorphisms preserve the base first-class algebra. The unsolved object is therefore the **base** one-parent scalar/readout system prior to that transvection.
+
+Construct on one regular Cartan/Holst phase space two reconstructed coframes `e_pm[z]=(mfrak[z] +/- Kcal[z]/2)^-1` with no independent Cauchy data, the common-point gauge-even/physical-odd first jet, the forced common `O_2` geometry calibrated by Schwarzschild/Kerr, and one scalar constraint closing with the parent Gauss/Diff algebra.
+
+**PASS:** exact or coefficient-complete closure with no second graviton/extra scalar pair, after which the already-passed projective source transvection can be applied without creating a new HDA anomaly.
+
+**Falsifier:** every independently selected one-pair reconstruction either collapses to the refuted local `(a,K)` class, requires fitted/nonpredictive auxiliary data, adds a physical pair, or leaves an uncancelled scalar/HDA residual.

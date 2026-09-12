@@ -536,6 +536,15 @@ Current P0 order:
 
 ### First-class/second-class zero-DOF distinction
 
-Do not use a pure first-class clock/embedding/Stueckelberg normal velocity as the physical source-transvection carrier: full adapted Legendre/Dirac reduction returns `C_red=P_T+h(1)` and removes the apparent off-shell source modification. First-class zero-DOF variables remain gauge scaffolding.
+Do not infer physical triviality from the canonical form `C_red=P_T+h(1)`. The same adapted reduction gives `Pi=P_T+h_v(1)`, so the original gravitational scalar is `Pi+h-h_v=0`. A first-class clock/embedding variable remains gauge scaffolding, but a projective normal-velocity extension can encode a genuine source reaction through the matter-dependent canonical transvection between `Pi` and `P_T`. The transvection is HDA-covariant if applied to the complete base constraint set; it does not by itself construct the missing base parent.
 
 The surviving minimal zero-new-DOF carrier is a regular **second-class** compatibility/dynamic-soldering auxiliary `p_s≈0, F(s,z)≈0`. Its solution `s[z]` and forced jets `Ds,D2s` may change the reduced physical readouts without adding a canonical pair. Any accepted Janus radiation/primordial mechanism must therefore be expressed through this reduced constraint-normal second fundamental form, not a raw clock normal or chart coefficient.
+## 22. Source transvection layer versus base-parent layer
+
+Keep two layers conceptually distinct.
+
+**Layer T — projective source transvection.** In adapted variables the exact reduction gives `C_can=P_T+h(1)` and `Pi=P_T+h_v(1)`, so the original gravitational source is `h-h_v`. Implementing this by the canonical generator `G=int T h_v` is HDA-covariant conditional on a base first-class parent. This layer changes the constraint-normal embedding/source pullback but does not add a canonical pair.
+
+**Layer B — base Born-Janus reconstruction.** The actual unsolved dynamics is the one-pair reconstruction of `e_+` and `e_-` (equivalently even inverse midpoint `mfrak[z]` and odd inverse-coframe coordinate `Kcal[z]`) and the unique base scalar constraint before Layer T. This layer must carry the gauge-even/physical-odd tangent, forced common nonlinear geometry, and no independent second graviton.
+
+Do not count an arbitrary regular second-class graph as a solution of Layer B: normal jets can be fitted at will unless the graph equation is fixed independently. Also do not expect a regular local gravity-only auxiliary to create a new homogeneous direction; after elimination it reduces to the already-tested local one-pair variables. The minimal surviving selector is therefore nonlocal/global/reference-leaf/boundary or otherwise outside the regular instantaneous local class, while carrying zero new Cauchy data.

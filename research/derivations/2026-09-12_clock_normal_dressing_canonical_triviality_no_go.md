@@ -1,10 +1,10 @@
-# Clock-normal dressing canonical triviality and the first-class/second-class fork
+# SUPERSEDED — clock-normal dressing canonical triviality inference and the first-class/second-class fork
 
 **Date:** 2026-09-12
 
 ## Executive result
 
-A zero-DOF clock/Stueckelberg normal extension can change the **off-shell** source Jacobian, but if the clock remains a pure first-class gauge variable whose adapted constraint fixes its normalized normal velocity to `v=1`, the full Legendre/Dirac reduction removes that apparent physical modification.
+**SUPERSESSION NOTE.** The algebraic reduction in this note is retained, but its original physical interpretation is refuted by `2026-09-12_correction_clock_triviality_source_reaction_h_minus_hv.md`. The canonical scalar `C_can=P_T+h(1)` must be read together with `Pi=P_T+h_v(1)`. Therefore the original gravitational scalar sees `h-h_v`; the projective radiation source reaction is not erased.
 
 For the adapted homogeneous block
 
@@ -122,7 +122,7 @@ For isotropic dynamic soldering `s_sp=ab`, the source-audited radiation benchmar
 D_n\log s_{sp}=1-b/a.
 \]
 
-The present result changes its interpretation: `D_n` cannot be supplied merely by a first-class clock-direction dressing. It must arise from a reduced physical/second-class reconstruction if it is to survive the quotient.
+SUPERSEDED by `2026-09-12_correction_clock_triviality_source_reaction_h_minus_hv.md`: this inference confused the coupled Darboux momentum `P_T` with the original gravitational momentum `Pi`. The exact adapted reduction retains the source reaction as `Pi+h-h_v=0`.
 
 For `\mathcal F(s,z)=0`,
 
@@ -143,14 +143,14 @@ This is a genuine selection equation for the zero-DOF dynamic soldering law rath
 Within the adapted first-class clock block above,
 
 \[
-\boxed{\texttt{REFUTED: a pure first-class clock/embedding normal-velocity dressing alone generates the physical Janus radiation factor after complete Legendre/Dirac reduction.}}
+\boxed{\texttt{REFUTED: the canonical form }C_{can}=P_T+h(1)\texttt{ alone proves that the projective source reaction is physically trivial.}}
 \]
 
-The surviving minimal branch is a Diff/Lorentz-equivariant **second-class zero-DOF** soldering/localizer reconstruction whose normal second fundamental form survives on reduced phase space.## Claim-status summary
+A second-class soldering/localizer remains a useful reconstruction/selector candidate, but it is not forced by clock triviality. The projective canonical transvection remains viable and is HDA-covariant conditional on a base first-class parent.## Claim-status summary
 
 - `PROVED_HERE`: `P_T=Pi-h_v` and, on a regular nonlinear clock block, preservation of `p_Pi≈0` imposes `v=1`.
 - `PROVED_HERE`: the reduced adapted scalar is `C_red=P_T+h(1)`; pure off-shell clock derivatives do not change the physical reduced matter source.
 - `PROVED_HERE`: the affine radiation case obeys the same theorem directly; the apparent `Q_r/a` term is cancelled by the simultaneous clock-momentum shift, leaving `Q_r/b` after reduction.
-- `REFUTED`: the previously suggested pure first-class clock/Stueckelberg normal dressing by itself realizes the physical Janus radiation factor.
+- `REFUTED`: the inference that `C_can=P_T+h(1)` removes the projective source reaction; the corrected source in the original gravitational variable is `h-h_v`.
 - `PROVED_HERE`: a regular second-class auxiliary `F(s,z)=0` has forced first and second jets from the implicit-function theorem without adding a canonical pair.
 - `CONJECTURE`: the minimal surviving radiation-source completion is a Diff/Lorentz-equivariant second-class dynamic-soldering/localizer law satisfying the homogeneous target and the mixed zero/nonzero-mode HDA tests.

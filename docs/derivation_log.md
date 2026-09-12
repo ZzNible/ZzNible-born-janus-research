@@ -1301,6 +1301,22 @@ The embedding/Stueckelberg normal changes under the first-class refoliation gene
 
 Quadratic redefinitions `A->A exp(kappa q^2/2)` and `N->N exp(ell q^2/2)` shift `s_2->s_2-kappa`, `n_2->n_2-ell`, so the raw `Delta_2` is not invariant. The invariant common second jet is `D^2E(v,v)` modulo `Im(DE)`, equivalently its constraint-normal second fundamental form after the gauge/constraint geometry is fixed.
 
-## D-130 — First-class clock-normal dressing is canonically trivial after full reduction
+## D-130 — Adapted-clock reduction: canonical form versus original gravitational source
 
-For `L_T=Pi(dot T-N)-N h(v)`, `v=dot T/N`, one has `P_T=Pi-h_v`. On a regular nonlinear block, preserving `p_Pi≈0` imposes `v=1`, giving `C_red=P_T+h(1)`. The affine radiation case gives the same result directly: the apparent `Q_r/a-Q_r dot chi` rewriting is accompanied by the clock-momentum translation and reduces back to `Q_r/b`. Therefore a pure first-class clock/Stueckelberg normal extension cannot be the physical origin of the Janus radiation factor. The minimal zero-new-DOF survivor is a second-class soldering/localizer reconstruction `F(s,z)=0` whose forced jets survive the reduced readout.
+The exact reduction of `L=N[Pi(v-1)-h(v)]` gives both `C_can=P_T+h(1)` and `Pi=P_T+h_v(1)`. The previous inference that the first identity makes the source reaction trivial was over-broad. In the original gravitational scalar variable the equation is `Pi+h-h_v=0`. For the projective isotropic extension, `h_v=-(Omega-1)b^3S`, yielding the exact dust/radiation projector source law. Status: algebra `PROVED_HERE`; previous triviality inference `REFUTED`; 3+1 HDA realization `OPEN`.
+
+## D-131 — Constraint-normal source transvection is second-order visible
+
+A first normal coefficient multiplying the reference scalar constraint is invisible in the linear source law but feeds the reduced second-order source after solving the constraint. In `C=(1+epsilon A1)Pi+epsilon H1+epsilon^2H2+...`, one gets `Hphys=epsilon H1+epsilon^2(H2-A1 H1)+...`. This explains why the split-sensitive radiation mismatch first appears at `O(epsilon^2)` while the linear `T_+-T_-` source sign remains correct. Status: `PROVED_HERE`.
+
+## D-132 — Projective transvection HDA covariance
+
+For `U=exp(ad_G)` with `G=int T h_v`, canonicality gives `{UA,UB}=U{A,B}`. Hence a first-class base parent stays first class exactly; if `G` is spatial-Diff invariant the momentum constraint is unchanged and the scalar structure function is canonically transformed. The projective source reaction is therefore not an independent HDA anomaly. Status: `PROVED_HERE` conditional on the base parent.
+
+## D-133 — Regular local auxiliary collapse
+
+If a gravity-only zero-DOF auxiliary satisfies `F(a,K,s)=0`, `F_s!=0`, then `s=S(a,K)` locally and every reduced homogeneous readout belongs to the already-refuted instantaneous `(a,K)` class. A regular local first-order auxiliary does not create a new homogeneous transverse direction. Status: `PROVED_HERE` / NG-145.
+
+## D-134 — Second-class matching is nonpredictive without an independent selector
+
+Given a localizer `C=0`, `D_nC!=0`, the regular graph `log(s/s0)-lambda C=0` can realize any prescribed normal derivative by choosing `lambda`. Therefore matching the Janus radiation jet can be engineered and is not a prediction unless `lambda` is fixed independently by the parent geometry. Status: `PROVED_HERE` / NG-146.

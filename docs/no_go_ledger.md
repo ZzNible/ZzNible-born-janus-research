@@ -296,8 +296,13 @@
 ## NG-142 — Le seuil bare `Delta_2>1` est un critère invariant de l'instabilité primordiale
 **Statut : REFUTED** — `Delta_2=s_2-n_2` se déplace sous des redéfinitions quadratiques du common scale/clock. L'objet invariant est la classe du second jet modulo le tangent du premier jet, puis le Jacobi réduit après contraintes.
 
-## NG-143 — Un pur clock/Stueckelberg first-class normal dressing produit le facteur radiatif physique apres reduction
-**Statut : REFUTED** — Dans le bloc adapte `L=Pi(dot T-N)-N h(dot T/N)`, la reduction Legendre/Dirac impose `v=1` et donne `C_red=P_T+h(1)`. Le dressing hors-shell de la direction de clock est une reparametrisation/gauge et ne change pas la source reduite. Pour radiation, le terme apparent `Q_r/a-Q_r dot chi` redevient exactement `Q_r/b` apres le shift simultane du momentum du clock.
+## NG-143 — La forme canonique `C_can=P_T+h(1)` prouve que la transvection projective est physiquement triviale
+**Statut : REFUTED** — Cette inference confond le momentum Darboux couple `P_T` avec le momentum gravitationnel original `Pi`. La meme reduction impose `Pi=P_T+h_v(1)`, donc l equation gravitationnelle est `Pi+h-h_v=0`. Pour le readout projectif, `h-h_v` reproduit exactement le facteur radiatif `Omega=b/a` dans le benchmark homogene.
 
-## NG-144 — Toute structure zero-DOF est equivalente comme porteur possible du facteur Janus
-**Statut : REFUTED** — Un zero-DOF first-class est quotiente comme gauge et son dressing pur est canoniquement trivial dans le bloc adapte. Un zero-DOF second-class de soldering/localizer peut au contraire etre force par `F(s,z)=0` et modifier le readout reduit sans ajouter de paire canonique. Le canal survivant doit donc etre teste dans cette seconde classe, pas dans un simple clock dressing.
+## NG-144 — La forme canonique couplee permet d'identifier `P_T` et le momentum gravitationnel original `Pi`
+**Statut : REFUTED** — Le bloc adapte donne `Pi=P_T+h_v(1)`. Confondre `P_T` et `Pi` efface artificiellement la reaction `h-h_v`. La distinction first-class/second-class reste importante pour le comptage de DOF et la reconstruction, mais elle ne justifie pas de supprimer la transvection projective.
+## NG-145 — Un auxiliaire Cartan/soldering zero-DOF regulier et local suffit a echapper au no-go homogene `(a,K)`
+**Statut : REFUTED** — Si `F(a,K,s)=0` avec `F_s!=0`, l'IFT donne `s=S(a,K)` et tout readout reduit retombe dans la classe instantanee locale `(a,K)` deja refutee pour le quadruplet common Milne + dust + radiation + tangent odd.
+
+## NG-146 — Trouver un second-class graph qui reproduit `V=b/a` suffit comme selection predictive
+**Statut : REFUTED** — Sur tout patch avec un localizer `C=0`, `D_nC!=0`, on peut engineerer un bloc second-class regulier dont le jet normal prend une valeur prescrite arbitraire. Le match radiation ne vaut comme prediction que si l'equation du graph est fixee independamment par la geometrie parentale.
