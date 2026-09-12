@@ -1359,3 +1359,11 @@ For opposite first jets `D E_+=L`, `D E_-=-L` and a common even Hessian `B_2`, d
 ## D-145 — Moller complex structure / Born metric TT PASS and scalar-kernel limit
 
 For a free hard-TT oscillator complex structure `J_0` and Janus reflection `R_0(Q,P)=(-Q,P)`, `J_0R_0=-R_0J_0`. Symplectic Moller transport gives `J_sigma=W_sigma J_0 W_sigma^-1` and `G_sigma=Omega_sigma(.,J_sigma .)`. Hence the cross-Moller deck `W_-R_0W_+^-1` is anti-symplectic and a `G`-isometry. This concretely realizes the Born-metric selector hypothesis on hard TT. It does not constrain `ker L` directions, so a full coupled gravity+matter/constraint complex structure or another independent selector is still required for the scalar modulus. Status: `PROVED_HERE` / NG-151.
+
+## D-146 — Coupled scalar Kähler no-go and complex/para spectral split
+
+A positive compatible complex structure `J` with `[A,J]=0` makes a Hamiltonian generator `A` skew-adjoint for `g=Omega(.,J.)`, hence excludes nonzero real spectrum. The healthy reduced scalar dust+radiation block contains the physical dust pair `s=+-1`, so a single positive Kähler extension of the TT Born metric is impossible on the whole scalar system. Hyperbolic directions instead admit a natural para-complex involution; on a gapped autonomous block `S=A|A^2|^-1/2` gives a complex/para split. The prescription loses regularity/selection when the dust gap closes at the Dollard/free asymptotic. Status: `PROVED_HERE` / NG-152.
+
+## D-147 — Graded Born full-observable embedding local rescue
+
+A pseudo-Riemannian Born selector needs nondegeneracy on the physical tangent, not positivity. The full dust canonical plane is nondegenerate for the natural para-metric. Replacing the metric-only map by the full observable embedding `(g_sigma,psi_+,psi_-)` with identity on the two independent matter sectors removes the pure-matter kernel without constraining `psi_+=psi_-`. On the primitive gapped scalar asymptotic, the direct sum of radiation complex metric and dust para-metric is nondegenerate, so a conditional isometric-immersion normal-graph theorem survives locally. The coefficient-complete equality with the Dirac constraint normal remains `OPEN`.

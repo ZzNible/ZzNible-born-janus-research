@@ -453,3 +453,17 @@ A precise conditional selector now exists: if the one-Holst reduced horizontal p
 The asymptotic positive-frequency complex structure transported by the existing hard-TT Moller operators now gives an explicit compatible pairing for which the Janus hard-TT deck is an isometry. Thus the pairing hypothesis is no longer empty on the radiative gravitational fiber.
 
 The obstruction has narrowed: the TT pairing cannot see directions in the kernel of the gravitational first readout jet, including pure matter tangents that feed the constrained scalar reconstruction. The next test is to construct a non-arbitrary compatible structure on the full coupled reduced gravity+matter/constraint bundle, or derive an equivalent variational normality principle, and ask whether it fixes the healthy scalar normal graph.
+
+### OQ-059 — Construct the graded coupled Born polarization across dust/radiation
+
+A single positive flow-invariant Kähler complex structure is now refuted on the complete coupled scalar block because the physical dust pair is hyperbolic. On a gapped autonomous approximation the dynamics instead selects a mixed polarization `S=A|A^2|^-1/2`: complex on elliptic radiation blocks and para-complex on hyperbolic dust blocks.
+
+**PASS:** derive this graded structure from the coefficient-complete reduced gravity+matter action and boundary prescription, prove compatibility with the reduced symplectic form and a nondegenerate constraint-normal complement, intertwine it with the Janus deck, and transport it regularly through the physical finite interval without introducing a new pair or fitting the scalar jet.
+
+**Falsifier:** the graded pairing becomes degenerate on the required constraint normal, cannot cross the physical transition/Dollard regime without arbitrary new boundary data, conflicts with the healthy scalar normal graph, or requires a new propagating polarization field.
+
+#### Update OQ-059 — local graded observable embedding is nonempty
+
+The indefinite-signature issue is not itself a local obstruction. The complete dust canonical plane is nondegenerate for its para-metric, and the full observable embedding `(g_sigma,psi_+,psi_-)` removes the pure-matter kernel while preserving independent matter sectors. Thus a local primitive graded Born selector exists as a mathematically nonempty class.
+
+The unresolved test is coefficient-complete and predictive: derive the ambient graded pairing from the actual reduced one-Holst + dust+radiation quadratic action, compute its orthogonal normal, and compare it with the stored Dirac/constraint normal without fitting `mu` or boundary data.

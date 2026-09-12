@@ -321,3 +321,7 @@
 ## NG-151 — Hard-TT Born/Moller metric alone cannot select the scalar modulus
 
 **Status:** REFUTED. The asymptotic positive-frequency complex structure transported by the hard-TT Moller maps gives a natural compatible metric and makes the TT Janus deck an isometry, but the corresponding immersion condition has no leverage on reduced directions annihilated by the gravitational readout first jet `L`. Therefore it cannot by itself determine the matter-dressed/constrained hard-scalar nonlinear readout.
+
+## NG-152 — One positive flow-invariant Kähler Born metric covers the full coupled scalar block
+
+**Status:** REFUTED. The healthy reduced dust+radiation scalar spectrum contains a physical hyperbolic dust pair with nonzero real exponents. A positive compatible complex structure commuting with the Hamiltonian generator would make that generator skew-adjoint in a positive metric and therefore forbid real nonzero eigenvalues. The full scalar selector, if Born-like, must be graded/para-complex on hyperbolic sectors or use another independently fixed principle.

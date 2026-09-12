@@ -574,3 +574,15 @@ At `O_2`, consistency alone leaves the common readout Hessian affine: `B_2=B_{2,
 ## 25. Hard-TT compatible complex structure and limit of the selector
 
 On the hard radiative fiber, the Moller construction provides more than an anti-symplectic deck. Choose the standard asymptotic positive-frequency complex structure `J_0`; the free Janus reflection anti-commutes with it. Symplectic Moller transport defines `J_sigma=W_sigma J_0 W_sigma^-1` and `G_sigma=Omega_sigma(.,J_sigma .)`, for which the cross-sheet deck is a metric isometry. This supplies a concrete Born/Kahler-type pairing on hard TT without adding a field or canonical pair. It does not extend automatically to matter-null/constrained scalar directions: a full coupled reduced compatible structure must be independently derived, not chosen to force `mu_S` into the healthy region.
+
+## 26. Graded Born polarization, not one global positive Kähler metric
+
+The hard-TT Born/Moller metric remains a valid positive Kähler-type structure on elliptic radiative fibers. It cannot be extended as one positive flow-invariant complex structure over the full scalar dust+radiation block because the physical dust mode is hyperbolic. The minimal Born-compatible architecture is therefore graded by dynamical type: complex on elliptic blocks, para-complex on hyperbolic blocks, with the constraint-normal complement checked independently for nondegeneracy.
+
+On an autonomous gapped reduced block a canonical candidate is `S=A|A^2|^-1/2`. This is not yet a global selector: the dust Dollard/free asymptotic closes the gap and propagator transport preserves an initial polarization choice instead of selecting it. Do not introduce a new dynamical polarization field merely to patch this; first test whether the existing coupled action plus boundary/scattering prescription fixes the graded structure as zero-new-DOF relational data.
+
+## 27. Full observable graded Born embedding
+
+For the scalar selector, do not restrict the immersion to the gravitational metric map alone. The physical reduced source-target observable map may be taken as `(g_sigma[z],psi_+,psi_-)`, identity on the two independent matter sectors. This preserves matter independence while making pure-matter tangents visible to the immersion geometry. On a primitive gapped dust+radiation block, use the direct-sum graded pairing: positive complex/Kähler on elliptic radiation pairs and neutral para-Kähler on hyperbolic dust pairs. An indefinite pairing is acceptable only when its restriction to the full physical tangent is nondegenerate, so that tangent plus orthogonal normal is a true direct sum.
+
+The next selector test is coefficient-complete: compute the graded orthogonal projector from the actual reduced quadratic action and compare its normal second fundamental form with the Dirac constraint normal. Do not choose the ambient matter pairing or scalar `mu` merely to make the equality hold.
