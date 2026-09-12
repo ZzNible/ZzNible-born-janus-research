@@ -558,4 +558,12 @@ Do not identify three different maps:
 
 This factorization is now mandatory. The old local `(a,K)` source no-go applies only when B and T are forced to be the same Jacobian. The exact homogeneous completion shows that this identification is unnecessarily restrictive.
 
-The remaining fundamental problem is 3+1 Layer B: construct `mfrak[z],Kcal[z]` from one Cartan/Holst phase space so that the homogeneous restriction is the exact synchronized deck, the anisotropic/hard restriction respects the existing coframe/Moller/BMS results, and the base scalar closes with one Diff/Lorentz group.
+The remaining fundamental problem is 3+1 Layer B: construct `mfrak[z],Kcal[z]` from one Cartan/Holst phase space so that the homogeneous restriction is the exact synchronized deck, the anisotropic/hard restriction respects the existing coframe/Moller/BMS results, and the base scalar closes with one Diff/Lorentz group.## 23. Cosmological reduced groupoid + tubular source extension
+
+On the cosmological stratum, treat the signed homogeneous charges/boundary labels as base coordinates and the hard radiative/scalar variables as reduced fibers. The exact synchronized FLRW deck acts on the base; the hard TT cross-Moller map acts anti-symplectically on the TT fiber. Their direct fibered combination is the current reduced sheet-exchange object, not one same-space stationary involution.
+
+The physical endpoint map and its off-constraint source extension are distinct pieces of data. A boundary/Moller rule may select `e_-` on the physical surface, while the inverse-coframe tubular path `e(v)^-1=e_+^-1-v(e_+^-1-e_-^-1)` fixes the local normal jet and hence the Janus source pullback. Do not reapply the finite-rank boundary-source no-go across these distinct jets.
+
+For hard scalar modes, use the reduced spectral/FP decomposition rather than a componentwise local mode-dependent rule. The `mu>3/2` family is a demonstrated regular existence region through `O_2`; `mu` is not selected by HDA, the exact homogeneous zero mode, or inverse-soldering kinematics alone. Its invariant replacement must be derived by OQ-057.
+
+A doubled auxiliary graph may be used as a bookkeeping representation only when its dynamic anti-symplectic relation preserves the parent constraint ideal. Second-class reduction then returns one gravitational phase space and the diagonal HDA. It is not a return to two independent EH/Holst kinetic sectors.

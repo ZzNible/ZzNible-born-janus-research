@@ -671,4 +671,12 @@ Therefore the audited 2021 dust and radiation homogeneous branches admit an exac
 
 A second result removes the artificial sharp radiation/dust era split in the completion. For independent dust+radiation components the source map is exactly linear: `rho_m+Omega rho_r`. The mixed equations `dot a^2=1-A/a-D/a^2`, `dot b^2=1+A/b+D/b^2` have elementary square-root/log phases and one generalized Dollard synchronization. This gives a smooth fixed-era radiation-to-dust dominance crossover with no branch reset.
 
-Current P0 is now OQ-056/OQ-054: lift this exact homogeneous endpoint deck into the single 3+1 Cartan/Holst base reconstruction and close the base scalar before the already-passed projective transvection.
+Current P0 is now OQ-056/OQ-054: lift this exact homogeneous endpoint deck into the single 3+1 Cartan/Holst base reconstruction and close the base scalar before the already-passed projective transvection.## 24. 3+1 integration update — background+TT groupoid PASS, scalar `O_2` obstruction downgraded to selector problem
+
+The exact finite-amplitude dust+radiation endpoint deck now combines with the hard linear TT cross-Moller family into an involutive fibered reduced groupoid over signed cosmological charges. No second gravitational pair is introduced. The projective source transvection also has an explicit one-Lorentz spatial 3-form current, while the tubular inverse-coframe extension shows how a global/boundary endpoint can coexist with a local constraint-normal source Jacobian without violating the finite-rank boundary no-go.
+
+A parametrized dynamic anti-symplectic graph preserving the parent constraint ideal has been shown to inherit the diagonal HDA/Gauss/Diff algebra exactly after second-class reduction. This closes the auxiliary-copy algebra issue conditionally on existence of the full deck.
+
+The strongest local inhomogeneous scalar concern is also narrower than previously stated. The healthy hard/subcurvature family `mu>3/2` already has a zero-DOF local Dirac one-Holst parent with scalar closure through `O_2`, and the exact finite section-map theorem supplies its local Diff/Lorentz-equivariant lift. Auxiliary rank and reduced kinetic signature persist for sufficiently small finite exact Janus background charges on compact regular intervals. Therefore there is no current scalar HDA/DOF no-go at `O_2`.
+
+Current P0 is OQ-057: derive the invariant hard-scalar second jet from the same physical Born/Cartan/source-target principle rather than choosing `mu` for stability. OQ-056 is now a partial PASS through exact background + linear TT; nonlinear hard modes, full finite-amplitude scalar/vector sectors, threshold/global issues and all-order constraint-ideal preservation remain open.

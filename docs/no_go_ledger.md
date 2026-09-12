@@ -307,4 +307,10 @@
 ## NG-146 — Trouver un second-class graph qui reproduit `V=b/a` suffit comme selection predictive
 **Statut : REFUTED** — Sur tout patch avec un localizer `C=0`, `D_nC!=0`, on peut engineerer un bloc second-class regulier dont le jet normal prend une valeur prescrite arbitraire. Le match radiation ne vaut comme prediction que si l'equation du graph est fixee independamment par la geometrie parentale.
 ## NG-147 — Le no-go local `(a,K)` interdit tout endpoint one-pair meme si la source est portee par une extension normale distincte
-**Statut : REFUTED** — Le theorem local reste valide quand le meme readout doit fournir a la fois endpoint physique et poids dust/radiation par son propre Jacobien normal. Dans l'architecture projective, l'endpoint synchronise `b=B(a,p)` et le jet normal `b(v)` sont distincts; dust et radiation passent exactement en minisuperspace.
+**Statut : REFUTED** — Le theorem local reste valide quand le meme readout doit fournir a la fois endpoint physique et poids dust/radiation par son propre Jacobien normal. Dans l'architecture projective, l'endpoint synchronise `b=B(a,p)` et le jet normal `b(v)` sont distincts; dust et radiation passent exactement en minisuperspace.## NG-148 — Le no-go finite-rank boundary interdit un endpoint boundary + un jet normal local
+
+**Statut : REFUTED** — le theorem finite-rank reste correct si le meme Frechet derivative du readout boundary doit produire la source locale. Il ne couvre pas un prolongement tubulaire dont la valeur endpoint est boundary/Moller alors que le jet constraint-normal est local/projectif.
+
+## NG-149 — Le secteur scalaire inhomogene constitue deja un no-go HDA/DOF a `O_2`
+
+**Statut : REFUTED** — sur le patch hard/subcurvature regulier, la famille `mu>3/2` possede un bloc scalaire reduit sain, un parent Dirac one-Holst zero-DOF et une fermeture scalaire jusqu'a `O_2`; le verrou restant est la selection physique du second jet et son prolongement global/nonlineaire.

@@ -425,3 +425,18 @@ The homogeneous physical endpoint reconstruction is now exact and one-pair. Cons
 **PASS:** one Diff/Lorentz-equivariant reconstruction has no extra Cauchy pair, reduces to the exact homogeneous deck, preserves Schwarzschild/Kerr and the hard TT boundary map, and closes the base HDA.
 
 **Falsifier:** no single reconstruction can realize both the homogeneous synchronized endpoint map and the hard/anisotropic one-pair constraints without extra data or an HDA defect.
+### Scope update for OQ-056 — PARTIAL PASS through exact background + linear TT
+
+The exact synchronized dust+radiation background now combines with the already-proved hard TT cross-Moller family into an involutive fibered groupoid with one gravitational fiber. Independently, the finite section-map theorem gives a local Diff/Lorentz-equivariant lift of any smooth physical-slice readout, and the dynamic anti-symplectic graph theorem shows exact inheritance of the diagonal constraint algebra if the full deck preserves the constraint ideal.
+
+Thus OQ-056 is no longer blocked by background/TT compatibility, local equivariant lifting, or auxiliary-copy DOF counting. It remains open for the nonlinear hard sector, full scalar/vector inhomogeneities at arbitrary finite amplitude, threshold/global modes, and proof that one physical reduced deck preserves the complete constraint ideal beyond the tested orders.
+
+### OQ-057 — Select and continue the invariant hard-scalar second jet
+
+The hard scalar sector has a nonempty healthy family (`mu>3/2` in the current reduced chart), a zero-DOF local Dirac parent with scalar closure through `O_2`, and a local Diff/Lorentz-equivariant lift. Rank and kinetic signature persist for sufficiently small finite exact Janus background charges on compact regular intervals.
+
+The missing physics is selection, not local existence: derive the invariant hard-scalar second fundamental form from the same Born/Cartan/source-target principle that fixes the endpoint deck, without fitting `mu` to stability.
+
+**PASS:** the independently derived invariant jet lands in the regular healthy region and continues over the required finite dust+radiation backgrounds without constraint-rank loss, extra pair or HDA defect.
+
+**Falsifier:** every independently selected jet lies outside the regular region, becomes singular/ghostlike on the physical background, or requires an additional propagating scalar/graviton datum.
