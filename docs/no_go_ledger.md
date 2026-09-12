@@ -337,3 +337,11 @@
 ## NG-155 — Standard ADM DeWitt orthogonality alone supplies the scalar normal projector
 
 **Status:** REFUTED. On the flat time-symmetric Hamiltonian-constraint benchmark, `L^{dag_DW} alpha=Hess(alpha)` and `L L^{dag_DW}=0`, so the DeWitt normal is null/tangent and no strict orthogonal complement exists. This does not create a physical scalar obstruction: regular ultralocal normal representatives differ only by HDA gauge, and the quotient class agrees with the stored York normal after full FP/gauge return.
+
+## NG-156 — Source-rich FP/Born isometry plus the parent Dirac normal uniquely selects the generic readout Hessian
+
+**Status:** REFUTED. In the graph-master architecture the physical readout factorizes as `E_sigma=r_sigma o iota`. The complete source-rich `J_2` fixes the parent constraint-surface acceleration `D2 iota` modulo HDA gauge, while `D2 r_sigma` is an independent zero-DOF extrinsic readout jet. Isometry fixes only its tangential Levi-Civita component; the normal second fundamental form remains free unless an additional upstream extrinsic/boundary principle is supplied. Ordinary minimality `tr II=0` is also insufficient.
+
+## NG-157 — Mean-curvature/minimal-immersion extremality alone selects the full nonlinear readout
+
+**Status:** REFUTED. `tr II=0` constrains only the mean curvature. For a physical tangent of dimension greater than one, tracefree normal-valued symmetric second-fundamental-form components remain. A stronger extrinsic law such as total geodesy, a fixed normal connection, or boundary/scattering data is required.

@@ -717,3 +717,19 @@ Using the full auxiliary Hessian does not solve predictivity because `M_aux` alr
 The first concrete OQ-061 candidate has now been computed. At the flat time-symmetric point the action-selected ADM DeWitt metric gives `L^{dag_DW}alpha=Hess(alpha)` for the linear Hamiltonian constraint and therefore `L L^{dag_DW}=0`: strict DeWitt orthogonality does not define a scalar normal projector. `REFUTED`: bare DeWitt mechanical normal as the missing selector.
 
 The stronger quotient calculation is positive. In the full ultralocal supermetric family, every regular scalar normal solving the same constraint source differs only by a spatial-Diff Hessian; the momentum-normal family differs only by a parent normal/Hamiltonian Hessian. Hence modulo the complete HDA gauge, the physical normal class is independent of the supermetric parameter and agrees with the stored York/`L^2` normal graph. `PROVED_HERE` on the flat nonzero-mode patch. This is a partial DeWitt+FP compatibility PASS, not yet selection of the scalar nonlinear readout. The next P0 is the source-rich FP-fixed isometry/extremality equation with the actual `J_2`.
+
+## 33. Source-rich FP/Born isometry does not yet select the generic readout extrinsic curvature
+
+A scope correction is now mandatory. The complete source-rich parent quadratic constraint can fix the second acceleration of the **one-parent constraint-surface embedding** modulo HDA gauge, and DeWitt+FP shows that this normal class is compatible with the stored York/Dirac representative. But the physical metric/coframe readout is a further map `E_sigma=r_sigma o iota`. Its second jet contains an independent term `D2 r_sigma(Diota,Diota)` that is not constrained by the parent Hamiltonian constraint because the readout coframes carry no autonomous EH/Holst equation.
+
+The Born-isometry theorem therefore has narrower physical content than previously stated: isometry fixes the tangential Levi-Civita component of the readout second derivative and makes the remaining Hessian a normal second fundamental form, but it does not fix the value of that normal form. A normal-valued quadratic deformation preserves the readout value, first jet and first nonlinear isometry equation. Even minimal-immersion extremality fixes only `tr II`. `PROVED_HERE` / NG-156.
+
+Current P0 is OQ-062: derive an independently fixed **extrinsic** readout second-fundamental-form law (or equivalent boundary/scattering condition). Completing `rho_eff^(2),j_eff^(2)` remains useful for parent/HDA regression but cannot, by itself, restore readout predictivity.
+
+## 34. First sharp extrinsic selector candidate — total geodesy
+
+The failure of ordinary Born isometry to fix the readout second fundamental form does not leave only arbitrary fitting. A stronger zero-new-DOF candidate is now isolated: require the physical reconstruction map `r_sigma` to be totally geodesic for independently fixed parent/ambient connections, `II_r=0`. This fixes the covariant second jet of `r_sigma` from its value and first jet while allowing nonzero common TT/scalar corrections inherited from the curved parent constraint embedding.
+
+This candidate has a nontrivial calibration PASS on hard TT: the stored ADM DeWitt geodesic calculation gives exactly `mu_TT=1/2`. It also has a sharp integrability falsifier, the curvature intertwining identity `R_A(DrX,DrY)DrZ=Dr(R_P(X,Y)Z)`. The physical identification of total geodesy with Born--Janus remains `CONJECTURE`; it must now be tested on the mixed TT--scalar/source-rich block and the exact homogeneous endpoint deck before any promotion.
+
+Current P0: OQ-063 mixed-curvature/scalar test. Do not return to fitting `mu_S` by stability.

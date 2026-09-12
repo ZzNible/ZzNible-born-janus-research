@@ -602,3 +602,15 @@ Also do not promote the invertible auxiliary Hessian `M_aux^(mu)` to an independ
 The standard ADM DeWitt metric is nondegenerate on metric tangents but the flat Hamiltonian-constraint hypersurface is null with respect to it: `L^{dag_DW}alpha=Hess(alpha)` lies again in `ker L`. Therefore bare DeWitt orthogonality cannot be used as the scalar normal projector. This failure is gauge-aligned rather than physical. For the regular ultralocal family `G_c`, all solved scalar normals differ only by spatial Diff gauge, while the momentum-normal dependence differs by normal/Hamiltonian gauge. The quotient class is the same as the existing York/`L^2` normal.
 
 Architectural consequence: if the Born selector uses the action-selected DeWitt geometry, it must be combined with the existing full FP/York gauge-return connection. The object to test is the FP-fixed **quotient normal class**, not a bare DeWitt representative. This bridge still does not determine the readout source `J_2` or tangential nonlinear modulus; that requires the next source-rich isometry/extremality calculation.
+
+## 31. Parent normal versus physical-readout extrinsic normal
+
+Keep two second-order geometries distinct. The one-parent constraint embedding `iota` has a source-rich normal acceleration fixed by `A D2iota + J_2=0` modulo HDA gauge. The physical sheet metric is a separate reconstruction `E_sigma=r_sigma o iota`, so `D2E_sigma=Dr_sigma D2iota + D2r_sigma(Diota,Diota)`. The second term is not an Einstein-constraint normal because the readout coframes have no autonomous Holst/EH kinetic equation.
+
+An isometric/Born readout condition determines the tangential Levi-Civita part of `D2r_sigma` but leaves its normal second fundamental form as extrinsic data. Therefore do not identify the DeWitt+FP parent normal with the physical readout Hessian without an extra constraint-preserving-readout hypothesis. The surviving selector frontier is an independently fixed normal connection/second-fundamental-form law or boundary/scattering prescription. Ordinary minimality is too weak because it fixes only the trace of the second fundamental form.
+
+## 32. Candidate extrinsic law: totally-geodesic physical reconstruction
+
+Ordinary readout isometry fixes only the tangential connection and leaves the normal second fundamental form free. The minimal stronger local selector currently worth testing is `II_{r_sigma}=0` for a parent/ambient connection fixed independently of the unknown readout jet. This means the physical readout adds no extrinsic bending of its own; all common nonlinear response is transported from the curved one-parent constraint embedding plus the fixed connections.
+
+This rule adds no canonical pair and reproduces the stored hard-TT DeWitt midpoint/geodesic coefficient. It is not yet accepted physics. A totally-geodesic map must intertwine parent and ambient curvature tensors; use that identity as the next mixed TT--scalar falsifier. Failure closes this selector without refuting the broader one-parent graph architecture.

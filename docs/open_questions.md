@@ -497,3 +497,25 @@ The standard action-selected ADM DeWitt supermetric fails as a stand-alone scala
 **Partial PASS:** upstream DeWitt geometry plus the already-required full FP/York gauge return is compatible with the current normal graph without introducing a physical scalar modulus.
 
 **Still open:** evaluate the complete FP-fixed source-rich isometry/extremality equation, including the actual `J_2` and mixed TT--scalar block, and determine whether it removes the residual nonlinear readout modulus rather than merely choosing a gauge representative.
+
+#### Update OQ-061 — generic-readout uniqueness REFUTED; parent-normal compatibility retained
+
+The flat DeWitt+FP quotient result remains a valid compatibility theorem for the **parent constraint embedding**: all regular ultralocal normal representatives lie in the same HDA quotient class as the stored York/Dirac normal. But a generic physical sheet readout is `E_sigma=r_sigma o iota`; the source-rich parent `J_2` fixes `D2 iota`, not the intrinsic Hessian `D2 r_sigma`. Isometric immersion fixes only the tangential Levi-Civita part of `D2r`; its normal second fundamental form remains an extrinsic modulus. Therefore OQ-061 does not by itself select the nonlinear physical readout.
+
+### OQ-062 — Select the physical readout second fundamental form independently
+
+Find an upstream, zero-new-DOF principle that fixes the normal second fundamental form `II_{r_sigma}` of the physical readout map itself, not merely the parent constraint normal. Candidate classes are: a source-target functional whose second variation is fixed independently of the readout coefficient; a boundary/scattering condition fixing the normal jet at two ends; or a genuinely specified Born/Souriau normal connection on the observable bundle.
+
+**PASS:** the principle is fixed before the nonlinear scalar coefficient, is Diff/Lorentz equivariant after full FP return, agrees with TT Moller/DeWitt and exact FLRW benchmarks, yields a healthy scalar jet without fitting, and adds no canonical pair.
+
+**Falsifier:** every admissible principle leaves a continuous normal-valued `II` modulus, is readout-dependent/circular, conflicts with TT/FLRW/source signs, or requires new propagating structure.
+
+### OQ-063 — Test the totally-geodesic readout selector
+
+Impose the stronger upstream rule `II_{r_sigma}=0` for independently fixed parent/ambient connections. This removes the generic extrinsic readout modulus without adding a field, while still allowing source-rich common nonlinear corrections through the curvature of the parent constraint embedding.
+
+The hard-TT DeWitt benchmark already calibrates this candidate to `mu_TT=1/2`.
+
+**PASS:** the curvature-intertwining identity `R_A(DrX,DrY)DrZ=Dr(R_P(X,Y)Z)` holds on the mixed TT--scalar/source-rich benchmark, the reconstructed scalar jet lies in the healthy regular class, the exact homogeneous FLRW endpoint/source architecture is preserved, and no new canonical pair appears.
+
+**Falsifier:** any independently computed mixed curvature mismatch, scalar jet outside the healthy class, failure of the exact FLRW/TT anchors, or need for a new propagating normal/bending field.
