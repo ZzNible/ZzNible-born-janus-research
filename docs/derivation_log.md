@@ -1352,3 +1352,10 @@ For a parametrized anti-symplectic involution preserving the constraint ideal, i
 ## D-143 — Hard-scalar `O_2` lift and small finite-background continuation
 
 The healthy `mu>3/2` hard-scalar family combines with the explicit zero-DOF local Dirac parent and exact section-map equivariant lift, so there is no scalar HDA/DOF obstruction through `O_2` on the regular nonzero-mode patch. By continuity, auxiliary rank and reduced kinetic signature persist for sufficiently small finite exact Janus charges on compact regular time intervals. The unresolved quantity is the independently selected invariant hard-scalar second jet.
+## D-144 — Born-metric normal-graph selector theorem
+
+For opposite first jets `D E_+=L`, `D E_-=-L` and a common even Hessian `B_2`, differentiating the isometric-immersion condition `E_sigma^* G_A=G_B+O(x^2)` gives `T(u,v,w)=G_A(B_2(u,v),Lw)` symmetric in `(u,v)` and antisymmetric in `(v,w)`, hence `T=0`. Thus `B_2` is normal to the physical tangent image. If this is the same normal splitting as the constraint adjoint, the affine solution `B_2=-A^dagger(AA^dagger)^-1J_2+k_2` collapses to `k_2=0`. Status: implication `PROVED_HERE`; existence/physical selection of the required Born/Souriau pairing `CONJECTURE`.
+
+## D-145 — Moller complex structure / Born metric TT PASS and scalar-kernel limit
+
+For a free hard-TT oscillator complex structure `J_0` and Janus reflection `R_0(Q,P)=(-Q,P)`, `J_0R_0=-R_0J_0`. Symplectic Moller transport gives `J_sigma=W_sigma J_0 W_sigma^-1` and `G_sigma=Omega_sigma(.,J_sigma .)`. Hence the cross-Moller deck `W_-R_0W_+^-1` is anti-symplectic and a `G`-isometry. This concretely realizes the Born-metric selector hypothesis on hard TT. It does not constrain `ker L` directions, so a full coupled gravity+matter/constraint complex structure or another independent selector is still required for the scalar modulus. Status: `PROVED_HERE` / NG-151.

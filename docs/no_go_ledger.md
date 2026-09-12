@@ -314,3 +314,10 @@
 ## NG-149 — Le secteur scalaire inhomogene constitue deja un no-go HDA/DOF a `O_2`
 
 **Statut : REFUTED** — sur le patch hard/subcurvature regulier, la famille `mu>3/2` possede un bloc scalaire reduit sain, un parent Dirac one-Holst zero-DOF et une fermeture scalaire jusqu'a `O_2`; le verrou restant est la selection physique du second jet et son prolongement global/nonlineaire.
+## NG-150 — JSG grading alone does not select the nonlinear tangential readout
+
+**Status:** REFUTED. At quadratic order, `B_2 -> B_2+k_2` with sheet-even equivariant `k_2 in ker A` preserves the established odd/even deck grading and the tested `O_2` HDA closure. Therefore charge parity/grading alone cannot remove the tangential reconstruction modulus. An independent metric/connection/extremality/boundary selector is required.
+
+## NG-151 — Hard-TT Born/Moller metric alone cannot select the scalar modulus
+
+**Status:** REFUTED. The asymptotic positive-frequency complex structure transported by the hard-TT Moller maps gives a natural compatible metric and makes the TT Janus deck an isometry, but the corresponding immersion condition has no leverage on reduced directions annihilated by the gravitational readout first jet `L`. Therefore it cannot by itself determine the matter-dressed/constrained hard-scalar nonlinear readout.

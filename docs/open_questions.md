@@ -440,3 +440,16 @@ The missing physics is selection, not local existence: derive the invariant hard
 **PASS:** the independently derived invariant jet lands in the regular healthy region and continues over the required finite dust+radiation backgrounds without constraint-rank loss, extra pair or HDA defect.
 
 **Falsifier:** every independently selected jet lies outside the regular region, becomes singular/ghostlike on the physical background, or requires an additional propagating scalar/graviton datum.
+### OQ-058 — Does a Born/Souriau pairing physically select the normal graph?
+
+A precise conditional selector now exists: if the one-Holst reduced horizontal phase space admits an independently motivated nondegenerate compatible pairing and the two physical readouts are isometric immersions for that pairing, their common covariant second jet is forced to be normal. If that normal is the constraint-adjoint normal, the tangential modulus vanishes and the Moore--Penrose/normal-graph `B_2` is unique.
+
+**PASS:** derive such a pairing from the existing one-Holst symplectic/JSG/Born structure without new propagating fields, verify the first nonlinear isometry equation on TT and mixed TT--scalar witnesses, and recover the healthy scalar normal response.
+
+**Falsifier:** every natural compatible pairing either fails the nonlinear readout isometry, selects a normal incompatible with the constraint solve/healthy scalar sector, is degenerate on required modes, or requires a new physical pair.
+
+#### Update OQ-058 — hard-TT pairing PASS, coupled scalar selector still OPEN
+
+The asymptotic positive-frequency complex structure transported by the existing hard-TT Moller operators now gives an explicit compatible pairing for which the Janus hard-TT deck is an isometry. Thus the pairing hypothesis is no longer empty on the radiative gravitational fiber.
+
+The obstruction has narrowed: the TT pairing cannot see directions in the kernel of the gravitational first readout jet, including pure matter tangents that feed the constrained scalar reconstruction. The next test is to construct a non-arbitrary compatible structure on the full coupled reduced gravity+matter/constraint bundle, or derive an equivalent variational normality principle, and ask whether it fixes the healthy scalar normal graph.
