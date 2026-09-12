@@ -475,3 +475,25 @@ Transporting a polarization with the same unknown readout-dependent dynamics is 
 **PASS:** the independent condition `W_lambda^* G_out=G_*` or `S_out S_lambda=S_lambda S_in` has a unique/discrete regular solution in the healthy scalar class, with no new canonical pair and compatibility with the exact FLRW/TT benchmarks.
 
 **Falsifier:** every admissible pairing is only transport-defined, the boundary polarizations retain a continuous unfixed symplectic modulus, or the independent intertwining condition has no healthy solution.
+
+#### Update OQ-060 — principal-action pairing route REFUTED
+
+The direct parent-action attempt has now been tested. In the hard scalar benchmark the unknown second jet acts in the algebraic lapse/shift normal block, while the one-Holst + matter principal Legendre form is null on those multiplier directions. The reduced symplectic/Born structure therefore cannot by itself reconstruct that extrinsic normal. Using the `mu`-dependent auxiliary Hessian as the pairing is circular unless compared with independently fixed data.
+
+So OQ-060 remains open only for genuinely independent zero-new-DOF structures: a pre-specified field-space supermetric/connection, source-target extremality functional, or independently fixed in/out graded polarization.
+
+### OQ-061 — Independent ambient connection versus Dirac normal
+
+Choose the smallest physically motivated ambient field-space structure that is fixed before the nonlinear readout: preferably a Singer--DeWitt/mechanical spatial supermetric plus the already-existing York/full-FP normal connection, or an equivalent source-target extremality Hessian. Compute its orthogonal normal projector on the explicit hard scalar and mixed TT--scalar witnesses and compare it with `-A^dagger(AA^dagger)^-1 J_2`.
+
+**PASS:** the independently fixed ambient connection reproduces the same normal graph, lands in the healthy scalar class, preserves the TT Moller/Born anchor and adds no canonical pair.
+
+**Falsifier:** every natural upstream supermetric/connection leaves a continuous modulus, disagrees with the Dirac normal, becomes degenerate/singular on the physical patch, or requires new propagating structure.
+
+#### Update OQ-061 — flat DeWitt/FP quotient compatibility PARTIAL PASS
+
+The standard action-selected ADM DeWitt supermetric fails as a stand-alone scalar mechanical connection at the flat time-symmetric point: the Hamiltonian-constraint normal is null, `L L^{dag_DW}=0`. However this nullity is gauge-aligned. In the regular ultralocal supermetric family, solved scalar normals differ only by spatial Diff gauge, and solved longitudinal momentum normals differ only by parent normal/Hamiltonian gauge. Therefore the full HDA quotient class coincides with the existing York/`L^2` Dirac normal on the flat nonzero-mode benchmark.
+
+**Partial PASS:** upstream DeWitt geometry plus the already-required full FP/York gauge return is compatible with the current normal graph without introducing a physical scalar modulus.
+
+**Still open:** evaluate the complete FP-fixed source-rich isometry/extremality equation, including the actual `J_2` and mixed TT--scalar block, and determine whether it removes the residual nonlinear readout modulus rather than merely choosing a gauge representative.

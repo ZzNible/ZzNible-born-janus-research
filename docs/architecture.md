@@ -590,3 +590,15 @@ The next selector test is coefficient-complete: compute the graded orthogonal pr
 ## 28. Independence rule for any Born selector
 
 Never count a compatible pairing as a selector when it is defined by transporting a fixed structure with the same unknown readout-dependent dynamics. For `S_lambda=W_lambda S0 W_lambda^-1`, the required intertwining/isometry is automatic and supplies no equation for `lambda`. A predictive Born/Souriau principle must be fixed upstream of the nonlinear readout, or at two boundaries independently of it. This is now a mandatory anti-circularity rule for OQ-059/OQ-060.
+
+## 29. Principal kinetic geometry is not the missing scalar ambient metric
+
+Do not identify the one-Holst/matter principal Legendre form with the Born selector metric on the full readout ambient space. Lapse, shift and zero-DOF constraint-normal auxiliaries have no independent velocities, hence lie in the radical of that kinetic form before reduction; after Dirac reduction they are absent altogether. The hard scalar common second jet acts precisely through this algebraic normal block. Therefore the intrinsic reduced Born metric can organize physical propagation but cannot alone determine the extrinsic scalar readout normal.
+
+Also do not promote the invertible auxiliary Hessian `M_aux^(mu)` to an independent selector: it already depends on the unknown nonlinear readout coefficient. The next admissible selector must be upstream of that coefficient and zero-new-DOF: a fixed field-space supermetric/connection, source-target extremality Hessian, or independent boundary polarization. Its normal projector must be tested directly against the Dirac normal graph.
+
+## 30. DeWitt + FP, not bare DeWitt, is the viable ambient-normal pattern
+
+The standard ADM DeWitt metric is nondegenerate on metric tangents but the flat Hamiltonian-constraint hypersurface is null with respect to it: `L^{dag_DW}alpha=Hess(alpha)` lies again in `ker L`. Therefore bare DeWitt orthogonality cannot be used as the scalar normal projector. This failure is gauge-aligned rather than physical. For the regular ultralocal family `G_c`, all solved scalar normals differ only by spatial Diff gauge, while the momentum-normal dependence differs by normal/Hamiltonian gauge. The quotient class is the same as the existing York/`L^2` normal.
+
+Architectural consequence: if the Born selector uses the action-selected DeWitt geometry, it must be combined with the existing full FP/York gauge-return connection. The object to test is the FP-fixed **quotient normal class**, not a bare DeWitt representative. This bridge still does not determine the readout source `J_2` or tangential nonlinear modulus; that requires the next source-rich isometry/extremality calculation.

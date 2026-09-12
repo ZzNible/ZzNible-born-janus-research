@@ -329,3 +329,11 @@
 ## NG-153 — A readout-dependent transported Born pairing selects that same readout
 
 **Status:** REFUTED. If `S_lambda` is defined by symplectic transport with the same `lambda`-dependent evolution, the intertwining/isometry equation is an identity for every regular `lambda`. Predictive content requires an independently fixed parent pairing or independently fixed boundary polarizations.
+
+## NG-154 — The parent principal kinetic geometry alone selects the scalar readout normal
+
+**Status:** REFUTED. In the documented dust+radiation scalar benchmark, the unknown common second jet changes the algebraic lapse/shift auxiliary block while those multiplier directions have zero principal Legendre norm and are removed by Dirac reduction. A readout-dependent auxiliary Hessian is not an independent selector. A separate zero-new-DOF ambient connection/supermetric/extremality or boundary polarization datum is required.
+
+## NG-155 — Standard ADM DeWitt orthogonality alone supplies the scalar normal projector
+
+**Status:** REFUTED. On the flat time-symmetric Hamiltonian-constraint benchmark, `L^{dag_DW} alpha=Hess(alpha)` and `L L^{dag_DW}=0`, so the DeWitt normal is null/tangent and no strict orthogonal complement exists. This does not create a physical scalar obstruction: regular ultralocal normal representatives differ only by HDA gauge, and the quotient class agrees with the stored York normal after full FP/gauge return.
