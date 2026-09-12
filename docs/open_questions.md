@@ -533,3 +533,17 @@ A constant Darboux symplectic form does not uniquely select the connection requi
 At fixed relational clock the exact radiation observable is now explicit: `r_+=D^(3/4) cosh^(3/2)(T_0-tau)`. The full observable embedding `(r_+,D,tau)` rules out the simplest connection choice: bare DeWitt on the metric radial component plus a flat direct-product connection on the reduced matter pair. The identity matter components force a flat source connection, but the radial observable has nonzero Hessian.
 
 The surviving target is narrower: derive a genuinely coupled/non-product reduced observable connection from upstream one-Holst + matter + source-target/Born or boundary data, with no fitting to `r_+`, and then test both sheets plus dust before returning to mixed TT--scalar curvature.
+#### Update OQ-064 — radiation para-Kahler connection exact PASS; dust extension OPEN
+
+The standard homogeneous radiation clock benchmark now supplies the required non-product reduced connection upstream of the endpoint deck. Deparametrization gives a quadratic `H_T`, whose constant para-complex Hamiltonian generator is exactly the equal-relational-clock Janus charge flip. In `(D,tau)` this becomes the charge-dressed connection demanded by the previous direct-product no-go. Thus OQ-064 has an exact radiation PASS in minisuperspace without fitting Christoffels to the readout.
+
+However the same simple `eta=D^2H_T` prescription degenerates identically for dust. The next falsifier is therefore multi-EOS: derive a dust-compatible connection from the same upstream Born/source-target principle, or prove that no single regular connection can contain both the exact dust and radiation folds. Only after that should the mixed TT--scalar curvature intertwiner be promoted back to P0.
+### OQ-065 — Select a single dust+radiation reduced Born connection
+
+Radiation now has an exact minisuperspace para-Kahler connection derived from its deparametrized quadratic clock Hamiltonian, and the exact sheet fold is affine for it. Dust does not admit the same simple Hessian metric: `det D^2H_T^dust=0` in the same natural scale-factor chart.
+
+A broader Hamilton--Jacobi flat connection exists for dust, but is not unique because even phase shears preserve both the Darboux form and the linear charge-reflection deck.
+
+**PASS:** derive one boundary/source-target normalization that fixes the HJ phase independently, yields a regular dust connection, reproduces the radiation para-Kahler connection on overlap, and extends to the mixed dust+radiation branch without fitting the endpoint deck.
+
+**Falsifier:** every common connection is singular, EOS-specific with no compatible overlap, or remains ambiguous under an unfixed even phase shear/boundary modulus.

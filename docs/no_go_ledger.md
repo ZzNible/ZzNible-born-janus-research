@@ -355,3 +355,9 @@
 ## NG-160 — Bare DeWitt radial plus flat reduced-matter direct-product total geodesy fits the exact radiation observable
 
 **Status:** REFUTED. At fixed relational clock `T_0`, the exact reduced observable is `r_+(D,tau)=D^(3/4) cosh^(3/2)(T_0-tau)`. In the full observable embedding `(r_+,D,tau)`, a flat target connection on the identity `(D,tau)` components forces the source connection to be flat, while `partial_D^2 r_+!=0`. Thus the simplest direct-product ambient connection fails on the exact radiation branch. A surviving total-geodesy selector must use an independently derived coupled/non-product observable connection.
+## NG-161 — One universal deparametrized-Hamiltonian Hessian selector covers dust and radiation
+
+**Status:** REFUTED. In the natural homogeneous scale-factor canonical chart the radiation clock Hamiltonian is exactly quadratic and gives a nondegenerate neutral Hessian/para-complex connection, but the dust clock Hamiltonian `H_T=3a/kappa-kappa p_a^2/(12a)` has identically vanishing Hessian determinant. The simple rule `eta=D^2H_T` therefore cannot be the universal multi-EOS Born selector. This does not refute other upstream dust-compatible symplectic/Born connections.
+## NG-162 — Hamilton--Jacobi deck linearity uniquely selects the reduced Born connection
+
+**Status:** REFUTED. Even after passing to regular canonical constants `(E,tau)` where the sheet deck is the linear reflection `(E,tau)->(-E,tau)`, the canonical phase shear `tau->tau+f(E)` leaves the symplectic form unchanged. For even `f`, it also leaves the deck exactly linear while changing the affine connection declared flat. A predictive HJ/scattering selector therefore needs an independently fixed phase/boundary normalization.

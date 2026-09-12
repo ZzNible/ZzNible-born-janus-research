@@ -624,3 +624,10 @@ Architectural order: derive that reduced coupled connection from one-Holst + own
 ### Reduced homogeneous consequence
 
 On the exact radiation reduced phase space, the metric readout alone does not fix a symplectic connection, but the full observable embedding constrains it more strongly. The simplest product geometry — bare DeWitt radial connection plus flat connection on the physical radiation pair `(D,tau)` — is incompatible with total geodesy of the exact relational metric observable. Therefore any surviving `II_r=0` principle must use a non-product metric-matter connection whose mixed Christoffel terms are fixed upstream, not tuned from the endpoint map.
+## 34. Homogeneous reduced connection must be phase-space/relational, not metric-only
+
+The exact radiation sector shows the correct pattern. After deparametrization by the own-sheet fluid clock, the coupled homogeneous phase space `(a,p_a)` carries a natural neutral para-Kahler candidate from the quadratic radiation Hamiltonian, and the exact charge-reflection sheet map is the same para-complex involution. Expressed in Dirac observables `(D,tau)`, this becomes a non-product charge-dressed connection while preserving the exact reduced symplectic form.
+
+Therefore future homogeneous Born tests should use the **full canonical readout** (metric plus its reconstructed momentum/extrinsic-curvature datum), just as the hard-TT Born/Moller construction already does. A metric-only direct-product target can create a false obstruction.
+
+Do not, however, elevate `D^2H_T` to a universal rule: it degenerates for dust in the same natural chart. The broader HJ/scattering affine construction has a phase-shear modulus. A common dust+radiation connection is acceptable only if its phase/boundary normalization is fixed upstream of the endpoint deck and agrees with the exact radiation para-Kahler anchor.
