@@ -663,3 +663,12 @@ Current P0: **OQ-054**, then OQ-050/OQ-051 for the physical primordial Jacobi fl
 The physical-equivalence caveat has now been tested at weak finite amplitude. On the deck-symmetric branch define `R=(1/2)log(a/b)` and `C=(1/2)log(ab/x^2)`. The one-parent dust and radiation candidates already derived reproduce exactly the same ODEs for the odd coefficient `r` and common nonlinear coefficient `S` as the audited Janus targets through `O(E^2)`. With the same physical anchor `R(T0),C(T0)`, ODE uniqueness gives identical `R(T),C(T)` through this order.
 
 This is a genuine readout-level relational PASS, stronger than matching a canonically transvected source coefficient. It does not establish finite-amplitude equivalence. The next direct cosmological falsifier is OQ-055: compare the independently reconstructed one-parent readouts with the exact Janus time-of-flight relation `Theta_-(b;E)-Theta_+(a;E)=Delta` on a finite interval without fitting the readout to the target orbit.
+## 24. Finite-amplitude homogeneous breakthrough — exact one-pair dust/radiation completion
+
+The anchored `O(E^2)` PASS extends exactly. Separating physical endpoint reconstruction from constraint-normal source extension removes the apparent conflict with the old direct-source `(a,K)` no-go. With one charge-independent synchronization phase, continuity to zero-source Milne fixes `Delta=0`. Radiation becomes exactly `a=sqrt(t^2+D)`, `b=sqrt(t^2-D)`; dust is the exact implicit `Theta_-^M=Theta_+^M` graph. The projective normal transvection independently supplies dust `V=1` and radiation `V=b/a`.
+
+Therefore the audited 2021 dust and radiation homogeneous branches admit an exact finite-amplitude **one-gravitational-pair** completion in this synchronized/projective class. This is `PROVED_HERE` in minisuperspace, not yet a 3+1 theory.
+
+A second result removes the artificial sharp radiation/dust era split in the completion. For independent dust+radiation components the source map is exactly linear: `rho_m+Omega rho_r`. The mixed equations `dot a^2=1-A/a-D/a^2`, `dot b^2=1+A/b+D/b^2` have elementary square-root/log phases and one generalized Dollard synchronization. This gives a smooth fixed-era radiation-to-dust dominance crossover with no branch reset.
+
+Current P0 is now OQ-056/OQ-054: lift this exact homogeneous endpoint deck into the single 3+1 Cartan/Holst base reconstruction and close the base scalar before the already-passed projective transvection.

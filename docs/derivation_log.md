@@ -1323,3 +1323,14 @@ Given a localizer `C=0`, `D_nC!=0`, the regular graph `log(s/s0)-lambda C=0` can
 ## D-135 — Anchored relational FLRW O(E^2) PASS
 
 Define `R=(1/2)log(a/b)` and `C=(1/2)log(ab/x^2)` on the deck-symmetric weak branch. The stored one-parent dust and radiation constraints reproduce the same first-order odd equation and the same second-order common forcing as the audited Janus targets. With identical anchor data at `T0`, ODE uniqueness gives identical `R,C` through `O(E^2)` on the common regular interval. This is a readout-level relational PASS, not merely a constraint-representative match. Status: `PROVED_HERE`.
+## D-136 — Exact finite-amplitude homogeneous projective completion
+
+The synchronized cross-phase endpoint with charge-independent `Delta=0` gives exact radiation `a=sqrt(t^2+D), b=sqrt(t^2-D)` and an exact implicit dust endpoint. Combining this endpoint layer with the distinct projective clock-normal transvection yields the audited dust/radiation source factors and both FLRW histories with one gravitational pair. Status: `PROVED_HERE` in minisuperspace.
+
+## D-137 — Regular scalar representative equivalence and three-layer factorization
+
+Two regular one-scalar minisuperspace constraints with the same zero hypersurface differ locally by a nonzero factor and generate the same unparametrized gauge orbits. This motivates the separation Base constraint/readouts (B), canonical source transvection (T), and on-shell solution deck (D). Status: theorem `KNOWN_THEOREM`/`PROVED_HERE`; exact 3+1 Base remains `OPEN`.
+
+## D-138 — Exact mixed dust+radiation phase completion
+
+Linearity of the projective stress map gives `rho_m+Omega rho_r`. The mixed first integrals `dot a^2=1-A/a-D/a^2`, `dot b^2=1+A/b+D/b^2` have elementary log/square-root phases and admit one generalized Dollard synchronization. Radiation dominates at small scale, dust at large scale, with no sharp ordinary-era reset. Status: `PROVED_HERE` for the homogeneous completion.

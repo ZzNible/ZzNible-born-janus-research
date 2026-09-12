@@ -306,3 +306,5 @@
 
 ## NG-146 — Trouver un second-class graph qui reproduit `V=b/a` suffit comme selection predictive
 **Statut : REFUTED** — Sur tout patch avec un localizer `C=0`, `D_nC!=0`, on peut engineerer un bloc second-class regulier dont le jet normal prend une valeur prescrite arbitraire. Le match radiation ne vaut comme prediction que si l'equation du graph est fixee independamment par la geometrie parentale.
+## NG-147 — Le no-go local `(a,K)` interdit tout endpoint one-pair meme si la source est portee par une extension normale distincte
+**Statut : REFUTED** — Le theorem local reste valide quand le meme readout doit fournir a la fois endpoint physique et poids dust/radiation par son propre Jacobien normal. Dans l'architecture projective, l'endpoint synchronise `b=B(a,p)` et le jet normal `b(v)` sont distincts; dust et radiation passent exactement en minisuperspace.

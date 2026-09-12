@@ -548,3 +548,14 @@ Keep two layers conceptually distinct.
 **Layer B — base Born-Janus reconstruction.** The actual unsolved dynamics is the one-pair reconstruction of `e_+` and `e_-` (equivalently even inverse midpoint `mfrak[z]` and odd inverse-coframe coordinate `Kcal[z]`) and the unique base scalar constraint before Layer T. This layer must carry the gauge-even/physical-odd tangent, forced common nonlinear geometry, and no independent second graviton.
 
 Do not count an arbitrary regular second-class graph as a solution of Layer B: normal jets can be fitted at will unless the graph equation is fixed independently. Also do not expect a regular local gravity-only auxiliary to create a new homogeneous direction; after elimination it reduces to the already-tested local one-pair variables. The minimal surviving selector is therefore nonlocal/global/reference-leaf/boundary or otherwise outside the regular instantaneous local class, while carrying zero new Cauchy data.
+## 23. Three-layer completion architecture after the finite-amplitude FLRW PASS
+
+Do not identify three different maps:
+
+1. **Base endpoint layer B:** one parent phase space reconstructs the two physical endpoint coframes/metrics. In homogeneous dust/radiation this layer is now exact at finite amplitude via the synchronized cross-phase deck with `Delta=0` in the minimal charge-independent class.
+2. **Source-normal layer T:** the off-slice projective interpolation in normalized clock velocity and its canonical transvection choose the Janus source representative `h-h_v`. This layer supplies dust weight `1` and radiation weight `b/a` and is HDA-covariant when applied to the complete base constraints.
+3. **Solution/deck layer D:** after solving the dynamics, the reciprocal cross-phase/Moller map relates the two sheet histories and boundary fibers. It is not the fundamental variational source map.
+
+This factorization is now mandatory. The old local `(a,K)` source no-go applies only when B and T are forced to be the same Jacobian. The exact homogeneous completion shows that this identification is unnecessarily restrictive.
+
+The remaining fundamental problem is 3+1 Layer B: construct `mfrak[z],Kcal[z]` from one Cartan/Holst phase space so that the homogeneous restriction is the exact synchronized deck, the anisotropic/hard restriction respects the existing coframe/Moller/BMS results, and the base scalar closes with one Diff/Lorentz group.

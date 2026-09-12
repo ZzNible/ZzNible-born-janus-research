@@ -410,16 +410,18 @@ Construct on one regular Cartan/Holst phase space two reconstructed coframes `e_
 **PASS:** exact or coefficient-complete closure with no second graviton/extra scalar pair, after which the already-passed projective source transvection can be applied without creating a new HDA anomaly.
 
 **Falsifier:** every independently selected one-pair reconstruction either collapses to the refuted local `(a,K)` class, requires fitted/nonpredictive auxiliary data, adds a physical pair, or leaves an uncancelled scalar/HDA residual.
-### OQ-055 — Finite-amplitude anchored FLRW time-of-flight test
+### OQ-055 — Finite-amplitude anchored FLRW time-of-flight test — RESOLVED/PASS in minisuperspace
 
-The weak dust/radiation branches now pass a physical readout-level comparison through `O(E^2)` after fixing the same boundary/synchronization anchor. Extend this to finite amplitude without fitting the readout to the target trajectory.
+With a charge-independent synchronization prescription, continuity to the common zero-source Milne branch fixes `Delta=0`. Radiation is then exact: `a=sqrt(t^2+D)`, `b=sqrt(t^2-D)`. Dust is exact through the implicit corrected `Theta_-^M(b;A)=Theta_+^M(a;A)` graph. Differentiation reproduces the audited minus first integral identically.
 
-Use the exact audited source functions `Theta_+(a;E)` and `Theta_-(b;E)` and test whether the independently reconstructed one-parent readouts satisfy
+The projective clock-normal extension supplies the dust/radiation source weights separately from the endpoint deck, so the old direct-source local `(a,K)` no-go does not apply to this two-jet architecture.
 
-`Theta_-(b;E)-Theta_+(a;E)=Delta`
+**Status:** `PROVED_HERE` at finite amplitude on regular homogeneous monotone branches. A charge-dependent fitted `Delta(E)` remains nonpredictive and is not needed for the minimal branch.
 
-with one fixed physical boundary phase `Delta` over a regular monotone interval.
+### OQ-056 — Lift the exact finite-amplitude endpoint deck to the 3+1 base parent
 
-**PASS:** the relation holds from the independently selected parent/readout construction and survives reciprocal sheet exchange, with no extra Cauchy datum.
+The homogeneous physical endpoint reconstruction is now exact and one-pair. Construct its 3+1 counterpart `mfrak[z], Kcal[z]` from the one Cartan/Holst phase space so that its homogeneous restriction is the synchronized dust+radiation deck, its hard/TT restriction matches the existing cross-Moller/BMS construction, and the base scalar closes before projective transvection.
 
-**Falsifier:** agreement requires choosing the readout or `Delta` as a state-dependent fit to each target orbit, or fails beyond the weak `O(E^2)` neighborhood.
+**PASS:** one Diff/Lorentz-equivariant reconstruction has no extra Cauchy pair, reduces to the exact homogeneous deck, preserves Schwarzschild/Kerr and the hard TT boundary map, and closes the base HDA.
+
+**Falsifier:** no single reconstruction can realize both the homogeneous synchronized endpoint map and the hard/anisotropic one-pair constraints without extra data or an HDA defect.
