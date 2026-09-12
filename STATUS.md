@@ -658,3 +658,8 @@ The inverse-coframe projective variable `Kcal=e_+^-1-e_-^-1` already passes exac
 Two new falsifiers narrow that base reconstruction. A regular locally eliminable gravity-only auxiliary collapses by IFT to the already-refuted instantaneous `(a,K)` class. Conversely an arbitrary regular second-class graph can be engineered to fit any normal jet, so existence of a matching auxiliary is nonpredictive. The surviving minimal route must therefore use an independently selected nonlocal/global/reference-leaf or boundary reconstruction with zero new Cauchy data.
 
 Current P0: **OQ-054**, then OQ-050/OQ-051 for the physical primordial Jacobi flow. QCD remains downstream as a possible stabilizer once the parent fixes the invariant constitutive coefficients.
+## 23. Anchored relational FLRW comparison passes through second order
+
+The physical-equivalence caveat has now been tested at weak finite amplitude. On the deck-symmetric branch define `R=(1/2)log(a/b)` and `C=(1/2)log(ab/x^2)`. The one-parent dust and radiation candidates already derived reproduce exactly the same ODEs for the odd coefficient `r` and common nonlinear coefficient `S` as the audited Janus targets through `O(E^2)`. With the same physical anchor `R(T0),C(T0)`, ODE uniqueness gives identical `R(T),C(T)` through this order.
+
+This is a genuine readout-level relational PASS, stronger than matching a canonically transvected source coefficient. It does not establish finite-amplitude equivalence. The next direct cosmological falsifier is OQ-055: compare the independently reconstructed one-parent readouts with the exact Janus time-of-flight relation `Theta_-(b;E)-Theta_+(a;E)=Delta` on a finite interval without fitting the readout to the target orbit.

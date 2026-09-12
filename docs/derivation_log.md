@@ -1320,3 +1320,6 @@ If a gravity-only zero-DOF auxiliary satisfies `F(a,K,s)=0`, `F_s!=0`, then `s=S
 ## D-134 — Second-class matching is nonpredictive without an independent selector
 
 Given a localizer `C=0`, `D_nC!=0`, the regular graph `log(s/s0)-lambda C=0` can realize any prescribed normal derivative by choosing `lambda`. Therefore matching the Janus radiation jet can be engineered and is not a prediction unless `lambda` is fixed independently by the parent geometry. Status: `PROVED_HERE` / NG-146.
+## D-135 — Anchored relational FLRW O(E^2) PASS
+
+Define `R=(1/2)log(a/b)` and `C=(1/2)log(ab/x^2)` on the deck-symmetric weak branch. The stored one-parent dust and radiation constraints reproduce the same first-order odd equation and the same second-order common forcing as the audited Janus targets. With identical anchor data at `T0`, ODE uniqueness gives identical `R,C` through `O(E^2)` on the common regular interval. This is a readout-level relational PASS, not merely a constraint-representative match. Status: `PROVED_HERE`.
