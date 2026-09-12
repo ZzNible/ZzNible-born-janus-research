@@ -325,3 +325,7 @@
 ## NG-152 — One positive flow-invariant Kähler Born metric covers the full coupled scalar block
 
 **Status:** REFUTED. The healthy reduced dust+radiation scalar spectrum contains a physical hyperbolic dust pair with nonzero real exponents. A positive compatible complex structure commuting with the Hamiltonian generator would make that generator skew-adjoint in a positive metric and therefore forbid real nonzero eigenvalues. The full scalar selector, if Born-like, must be graded/para-complex on hyperbolic sectors or use another independently fixed principle.
+
+## NG-153 — A readout-dependent transported Born pairing selects that same readout
+
+**Status:** REFUTED. If `S_lambda` is defined by symplectic transport with the same `lambda`-dependent evolution, the intertwining/isometry equation is an identity for every regular `lambda`. Predictive content requires an independently fixed parent pairing or independently fixed boundary polarizations.

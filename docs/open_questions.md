@@ -467,3 +467,11 @@ A single positive flow-invariant Kähler complex structure is now refuted on the
 The indefinite-signature issue is not itself a local obstruction. The complete dust canonical plane is nondegenerate for its para-metric, and the full observable embedding `(g_sigma,psi_+,psi_-)` removes the pure-matter kernel while preserving independent matter sectors. Thus a local primitive graded Born selector exists as a mathematically nonempty class.
 
 The unresolved test is coefficient-complete and predictive: derive the ambient graded pairing from the actual reduced one-Holst + dust+radiation quadratic action, compute its orthogonal normal, and compare it with the stored Dirac/constraint normal without fitting `mu` or boundary data.
+
+### OQ-060 — Independent Born boundary/parent selector test
+
+Transporting a polarization with the same unknown readout-dependent dynamics is now known to be tautological and cannot select the scalar jet. Construct instead either (A) a graded parent pairing from the one-Holst + two-matter source-target action before choosing the nonlinear readout, or (B) independently fixed in/out graded polarizations and the scalar scattering map.
+
+**PASS:** the independent condition `W_lambda^* G_out=G_*` or `S_out S_lambda=S_lambda S_in` has a unique/discrete regular solution in the healthy scalar class, with no new canonical pair and compatibility with the exact FLRW/TT benchmarks.
+
+**Falsifier:** every admissible pairing is only transport-defined, the boundary polarizations retain a continuous unfixed symplectic modulus, or the independent intertwining condition has no healthy solution.
