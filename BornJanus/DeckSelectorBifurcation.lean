@@ -63,7 +63,8 @@ theorem pitchfork_at_critical (k : ℝ) :
 theorem pitchfork_critical_zero_unique {k : ℝ}
     (h : pitchforkPhi 0 k = 0) : k = 0 := by
   rw [pitchfork_at_critical] at h
-  exact pow_eq_zero h
+  by_contra hk
+  exact pow_ne_zero 3 hk h
 
 /-- Algebraic derivative of the toy normal form with respect to `k`. -/
 def pitchforkDk (lambda k : ℝ) : ℝ := 3 * k^2 - lambda
