@@ -36,8 +36,7 @@ theorem broken_branch_hessian
     {B C Q : ℝ} (h : C * Q^2 = -B) :
     quarticHessian B C Q = -2 * B := by
   unfold quarticHessian
-  rw [h]
-  ring
+  linear_combination 3 * h
 
 /-- A negative quadratic potential coefficient makes the broken-branch
 Hessian positive whenever the branch relation holds. -/
