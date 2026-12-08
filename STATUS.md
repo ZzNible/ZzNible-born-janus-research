@@ -1,5 +1,13 @@
 # STATUS — Born–Janus
 
+> **Passe externe 2026-12-08 (branche `research/sgr-selector`, non fusionnée).** Candidat de
+> sélecteur off-shell du second jet : *Sectorial GR Recovery* (RG exacte dans chaque secteur pur,
+> lue dans les équations Janus 2007/2024). Il équivaut à `S_EH[J g] = S_EH[g]`, fixe `J_2` modulo
+> une classe triviale et exclut la famille `mu`-shift du handoff du 05-09. Voir
+> `research/derivations/2026-12-08_sectorial_GR_recovery_selector_and_morse_dressed_antipode.md`
+> (BJ-C313–C321) et `docs/claim_deltas/2026-12-08_mu_gauge_check_solar_system_vs_cosmology_delta.md`.
+> Calcul GR non fait : statut global `CONJECTURE`.
+
 **Date canonique : 2026-09-11**
 
 ## État en une phrase
