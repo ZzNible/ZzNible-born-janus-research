@@ -1,0 +1,112 @@
+import Mathlib
+
+namespace BornJanus
+
+/-!
+# Stress-flux no-go, rotation and cross-Moller deck: algebraic kernels
+
+Second pass of 2026-12-09.  These are only the algebraic kernels of
+`research/derivations/2026-12-09_followup_stress_flux_no_go_rotation_and_cross_moller.md`.
+The differential statements (stationary reduction, Weyl quadrature, flux integral, Ernst
+potential of Kerr) are checked by `research/scripts/followup_checks.py`, not here.
+-/
+
+/-- Second-order source of the other sheet (convention `E_+ = -T`):
+`E_-^(2) = T_2 + 2 V + K J_2`. -/
+theorem other_sheet_second_order_source (Kh2 V T2 KJ2 : ℝ) (hplus : Kh2 + V = -T2) :
+    -Kh2 + KJ2 + V = T2 + 2 * V + KJ2 := by
+  linear_combination -hplus
+
+/-- Canonical weight `-2/3` acting on a non-conserved field stress: `d = (P_T - 1) V` is the
+gauge remnant that was missing in the first version of BJ-C337. -/
+theorem canonical_cross_source_with_remnant (V d : ℝ) :
+    2 * V + (-(2 / 3)) * (V + d) = (4 / 3) * V - (2 / 3) * d := by
+  ring
+
+/-- Stress-flux balance.  Through a closed surface around one body the other sheet needs the
+flux `-F`; matter stress enters with the tangent `c`, so the field stress carries `(c - 1) F`. -/
+theorem stress_flux_balance (c F Wflux : ℝ) (hbal : c * (-F) + Wflux = -F) :
+    Wflux = (c - 1) * F := by
+  linear_combination hbal
+
+/-- Vacuum mirrored exteriors for separated supports force the reciprocity sign `c = +1`. -/
+theorem vacuum_exterior_forces_reciprocity_sign (c F : ℝ) (hF : F ≠ 0)
+    (hvac : (c - 1) * F = 0) : c = 1 := by
+  rcases mul_eq_zero.mp hvac with h0 | h0
+  · linarith
+  · exact absurd h0 hF
+
+/-- The linear antipode (`c = -1`) leaves twice the force to the field stress. -/
+theorem antipode_leaves_twice_the_force (F : ℝ) : ((-1 : ℝ) - 1) * F = -2 * F := by
+  ring
+
+/-- Virial bookkeeping for the constant-density ball (`rho0 = 1`, `R = 1`, units of `pi^2`):
+`P = 16/45`, `|Omega| = 16/15`, remnant amplitude `8 P = (8/3) |Omega|`. -/
+theorem constant_density_virial : (3 : ℝ) * (16 / 45) = 16 / 15 := by
+  norm_num
+
+theorem constant_density_remnant : (8 : ℝ) * (16 / 45) = (8 / 3) * (16 / 15) := by
+  norm_num
+
+/-- An ultralocal linear map of the shift potential that is covariant under time shifts
+`w -> w + d` is the identity. -/
+theorem time_shift_covariance_forces_identity (c : ℝ)
+    (h : ∀ w d : ℝ, c * (w + d) = c * w + d) : c = 1 := by
+  have h1 := h 0 1
+  norm_num at h1
+  linarith
+
+/-- In particular the antipode of the shift potential is not time-shift covariant. -/
+theorem antipode_not_time_shift_covariant :
+    ¬ (∀ w d : ℝ, (-1 : ℝ) * (w + d) = (-1) * w + d) := by
+  intro h
+  have h1 := h 0 1
+  norm_num at h1
+
+/-- Kerr pair under the Ernst inversion: `Sigma * Sigma' = N^2 + 4 M^2 A`, `A = a^2 cos^2`. -/
+theorem kerr_ernst_modulus (r M A : ℝ) :
+    (r ^ 2 + A) * ((r - 2 * M) ^ 2 + A) = (r ^ 2 - 2 * M * r + A) ^ 2 + 4 * M ^ 2 * A := by
+  ring
+
+/-- The frame-dragging denominators of the pair coincide. -/
+theorem kerr_pair_denominator (r M A : ℝ) :
+    (r - 2 * M) ^ 2 + A - 2 * (-M) * (r - 2 * M) = r ^ 2 + A - 2 * M * r := by
+  ring
+
+/-- Numerators of `omega' = -(1 - 2M/r) omega`, cleared of denominators. -/
+theorem kerr_pair_numerator (r M a s : ℝ) :
+    r * (2 * (-M) * a * (r - 2 * M) * s) = -(r - 2 * M) * (2 * M * a * r * s) := by
+  ring
+
+/-- Cross-Moller deck at second order: `-h - 2 G_S V` sends the solution with in-field `f`
+(`h = f - G_R V`) to the solution with out-field `-f` (`-f - G_A V`). -/
+theorem cross_moller_second_order (f R A : ℝ) :
+    -(f - R) - 2 * ((R + A) / 2) = -f - A := by
+  ring
+
+/-- At second order the deck is an involution. -/
+theorem cross_moller_involution (h R A : ℝ) :
+    -(-h - 2 * ((R + A) / 2)) - 2 * ((R + A) / 2) = h := by
+  ring
+
+/-- Weight sum rule for a cubic vertex `b a^2`: the cubic variation of the action under
+`a -> -a - 2 la g G_a(ab)`, `b -> -b - lb g G_b(a^2)` is `(2 la + lb - 2) v`. -/
+theorem vertex_weight_sum_rule (la lb v : ℝ) (h : 2 * la + lb = 2) :
+    2 * la * v + lb * v - 2 * v = 0 := by
+  linear_combination v * h
+
+theorem vertex_weight_sum_rule_converse (la lb v : ℝ) (hv : v ≠ 0)
+    (h : 2 * la * v + lb * v - 2 * v = 0) : 2 * la + lb = 2 := by
+  have h' : (2 * la + lb - 2) * v = 0 := by linear_combination h
+  rcases mul_eq_zero.mp h' with h0 | h0
+  · linarith
+  · exact absurd h0 hv
+
+/-- If the action is quadratic in `b`, putting the whole weight on the `b` leg is an exact
+symmetry: reflection of `b` about its saddle point (`k * G = 1`, `q = a^2`). -/
+theorem quadratic_leg_reflection_exact (k G b g q : ℝ) (hk : k * G = 1) :
+    (1 / 2) * k * (-b - 2 * g * G * q) ^ 2 + g * (-b - 2 * g * G * q) * q
+      = (1 / 2) * k * b ^ 2 + g * b * q := by
+  linear_combination (2 * b * g * q + 2 * g ^ 2 * G * q ^ 2) * hk
+
+end BornJanus

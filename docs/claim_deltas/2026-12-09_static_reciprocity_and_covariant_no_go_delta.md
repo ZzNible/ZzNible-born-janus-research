@@ -25,7 +25,7 @@
 | BJ-C334 | PROVED_HERE | Canonical second jet with radiation: weights `(-2/3, -2, -2)` on (sourced-sourced, sourced-free, free-free). |
 | BJ-C335 | PROVED_HERE | Hook class: every compensated local shift `B(h,h) - G[B(h,.)^dagger K h]` is allowed by SGR. |
 | BJ-C336 | PROVED_HERE given KNOWN_THEOREM | SGR is incompatible with a finite-jet readout (non-vanishing on-shell three-graviton vertex). |
-| BJ-C337 | PROVED_HERE + NUMERICAL_EVIDENCE | Under SGR the other sheet is sourced by `+T + (4/3) V(s,s) + 2 V(s,f)` plus hook terms: field stress is a cross source. |
+| BJ-C337 | PROVED_HERE + NUMERICAL_EVIDENCE | Under SGR the other sheet is sourced by `+T + (4/3) V(s,s) + 2 V(s,f) - (2/3)(P_T - 1) V(s,s)` plus hook terms: field stress is a cross source. (Last term added in the second pass, BJ-C340.) |
 | BJ-C338 | PROVED_HERE | Spherical strictly odd deck `R`: exact opposite-mass exterior, non-local interior term `-4 (psi+chi)'/(r psi_-^5 chi_-)`. |
 | BJ-C339 | CONJECTURE | Programme reading: options A (covariant + SGR), B (static `P`), C (finite-jet), D (two gravitons); architecture is A. |
 
@@ -53,3 +53,6 @@
 - OQ-B: is the `(-2/3, -2, -2)` jet, restricted to solutions, the cross-Moller deck of BJ-C134/135?
 - OQ-C: sourced stationary identity for the Ernst inversion.
 - OQ-D: architecture decision between options A and B.
+
+Second pass (same day): OQ-A, OQ-B, OQ-C are treated in
+`docs/claim_deltas/2026-12-09_followup_stress_flux_rotation_cross_moller_delta.md`.

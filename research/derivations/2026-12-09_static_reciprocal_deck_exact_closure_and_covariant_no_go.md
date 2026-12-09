@@ -140,7 +140,9 @@ spherical case), not along equal areal radius: the areal radii are related by `r
 ### 2.6 Comparison with the published static interior
 
 **BJ-C328 - Status: SOURCE_JANUS** (arXiv:2412.04644 = EPJC 84:1226, read through an automatic text
-extraction; **re-check verbatim**). The paper writes the second field equation with a cross term
+extraction; second targeted read done on 2026-12-09, see the follow-up note, section 6: eqs. 117, 120, 125,
+126, 127 and the section-14 sentences are confirmed; overbars and radicals are lost in the extraction, so the
+radial identification of the two metrics cannot be confirmed from the text). The paper writes the second field equation with a cross term
 `sqrt(|g|/|gbar|) T` (eqs. 92-93); inside a positive-mass star it uses an interaction tensor with the pressure
 signs flipped, `diag(rho c^2, +p, +p, +p)` (eq. 125), sets the determinant ratio to about 1 (eq. 126), and
 obtains a second TOV-like equation (eq. 127) that agrees with the first only asymptotically in the Newtonian
@@ -154,7 +156,7 @@ would be imposed by the Bianchi identities.
 | pressure entries | `+p` | `+p` (derived, not postulated) |
 | energy entry | `rho c^2` | `rho c^2 + 6p` (in general `rho c^2 + 2 sigma`) |
 | determinant factor | about 1 | `e^{-4psi}` exactly |
-| identification of the sheets | equal areal radius | equal `ghat` (isotropic radius) |
+| identification of the sheets | same symbol `r` in both metrics as extracted (not confirmable) | equal `ghat` (isotropic radius) |
 | second hydrostatic equation | asymptotic | identical to the first |
 
 Evaluated on the reciprocal metric, the published `(rho, +p)` tensor with unit factor leaves the residual
@@ -168,7 +170,8 @@ Lean `kerr_delta_invariant`. With the Ernst potential `E = 1 - 2M/(r - i a cos t
 `1/E(M; r) = E(-M; r - 2M)` and `Delta` is invariant, so the conformal 3-metric is fixed. The Ernst inversion
 sends Kerr `(M, a)` to `(-M, a)`, i.e. `J -> -J`; composed with complex conjugation (time reversal) it gives
 `(-M, -a)`, i.e. `(M, J) -> (-M, +J)`, the benchmark of BJ-C031 / BJ-C104. The twist potential is non-local in
-the metric, so this stationary deck is not ultralocal. A sourced stationary identity is **OPEN**.
+the metric, so this stationary deck is not ultralocal. A sourced stationary identity was **OPEN** here; the
+follow-up note (BJ-C341 / NG-117) closes it negatively for local maps.
 
 ---
 
@@ -257,8 +260,13 @@ such as the change of Green function in 4.2). For **any** local bilinear `B`,
 Y_B(h,h) = B(h,h) - G [ B(h, .)^dagger K h ]
 ```
 
-belongs to this class. Outside matter `Y_B` is the local shift `B(h,h)` plus a solution of the homogeneous
-linear equation.
+belongs to this class.
+
+> **CORRECTION (2026-12-09, second pass).** An earlier version said that outside matter `Y_B` is the local
+> shift plus a solution of the homogeneous linear equation. That is true in the scalar toy, **not in GR**: the
+> compensator source `B(h,.)^dagger K h` is not conserved, and a gauge-fixed Green operator returns
+> `K G X = P_T X = X + Gamma^dagger zeta` on a non-conserved `X`. The gradient part reaches outside matter. See
+> the follow-up note, section 1 (BJ-C340). NG-115 and the algebraic membership in the hook class are unaffected.
 
 - **NG-115 - `BJ-C317` REFUTED as stated.** SGR excludes the *bare* shift `lambda R gbar^{-1} R` but allows the
   same shift with its compensator. SGR therefore does not fix the local second-order structure of the other
@@ -286,12 +294,17 @@ and a finite-jet readout excludes SGR-.
 For a pure-plus source (`E[g_+] = -T`), the canonical jet gives
 
 ```text
-E[g_-] = + T + (4/3) V(s,s) + 2 V(s,f) + O(3)      (plus hook terms).
+E[g_-] = + T + 2 V(h_1,h_1) + K J_2(h_1,h_1) + O(3)
+       = + T + (4/3) V(s,s) + 2 V(s,f) - (2/3) (P_T - 1) V(s,s) + O(3)      (plus hook terms).
 ```
 
+**Corrected 2026-12-09 (second pass):** the last term was missing. `V(s,s)` is not conserved inside matter
+(`div V` is the force density, check `G1` of `followup_checks.py`), so the canonical jet returns `P_T V`, not
+`V`. `T` includes its second-order part.
+
 The other sheet is sourced by the opposite matter **and** by the quadratic gravitational field stress `V`,
-which is non-zero outside matter. No hook choice removes this in general (3.2, 4.4); it can be removed in
-special sectors (4.6).
+which is non-zero outside matter. No hook choice removes this in general: the follow-up note proves it by a
+stress-flux argument (NG-116). It can be removed in special sectors (4.6).
 
 ### 4.6 The strictly odd spherical deck
 
@@ -361,7 +374,7 @@ sgr_toy_selector.py (seed 7)
 - No quantum statement: the 2026-08-27 trilemma stands.
 - Part III is formal at second order on a gauge slice; Lorentzian boundary terms and zero modes remain P0-D.
 - Uniqueness in 2.3 is within ultralocal maps; finite-jet static maps with derivatives are not classified.
-- BJ-C328 rests on an automatic extraction of the paper.
+- BJ-C328 rests on an automatic extraction of the paper (two reads; overbars and radicals are not recoverable).
 
 ## 8. Next P0
 
@@ -374,3 +387,8 @@ sgr_toy_selector.py (seed 7)
    the cross-Moller deck of BJ-C134/135 (former BJ-C319).
 4. **Sourced stationary identity** for the Ernst inversion (rotating fluids).
 5. Verbatim re-check of arXiv:2412.04644 eqs. 92-93, 117, 125-127 and section 14.
+
+**Status after the second pass (same day):** items 2 to 5 are treated in
+`research/derivations/2026-12-09_followup_stress_flux_no_go_rotation_and_cross_moller.md`
+(item 2: negative, NG-116; item 3: positive at second order, BJ-C343; item 4: negative for local maps, NG-117;
+item 5: done within the limits of the extraction). Item 1 is still a decision for the maintainer.

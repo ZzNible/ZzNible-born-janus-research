@@ -18,6 +18,19 @@
 >    croisées non locales, extérieurs statiques sphériques exacts, intérieurs publiés (flip de pression) non
 >    reproductibles au-delà de l'ordre newtonien.
 >
+> 5. **Seconde passe du 2026-12-09 (`PROVED_HERE` au second ordre).** (a) *No-go du flux de contrainte*
+>    (NG-116) : pour des corps statiques, l'autre feuillet ne voit du vide hors de la matière, quel que soit le
+>    support qui tient les corps, que si les contraintes entrent avec le même signe (`c = +1`, signe de la
+>    réciprocité et du flip de pression publié, BJ-C342). Avec l'antipode linéaire, le champ doit porter deux
+>    fois la force : halo de contrainte de champ inévitable dans l'option A, aucun choix de hook ne l'enlève.
+>    (b) *Rotation* (NG-117) : pas de clôture locale exacte ; dans le vide le partenaire est l'inversion d'Ernst
+>    (paire de Kerr exacte, BJ-C341). (c) *Rayonnement* : le jet canonique avec `G_S` est le deck cross-Moller
+>    au second ordre (BJ-C343) ; causalité du readout au second ordre `OPEN` (BJ-C344). (d) **Correction** :
+>    la contrainte de champ n'est pas conservée dans la matière ; `BJ-C337` et le texte de 4.3 sont amendés
+>    (BJ-C340). Voir `research/derivations/2026-12-09_followup_stress_flux_no_go_rotation_and_cross_moller.md`,
+>    `docs/claim_deltas/2026-12-09_followup_stress_flux_rotation_cross_moller_delta.md` (BJ-C340–C347,
+>    NG-116–117), `research/scripts/followup_checks.py`, `BornJanus/StressFluxFollowUp.lean`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,
