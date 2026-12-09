@@ -152,6 +152,30 @@ for e in [4e-2, 2e-2, 1e-2]:
     print(f"G src={e:.0e}: max|phi_SGR - phi_PetitExterior| = {np.max(np.abs(d)):.2e}, "
           f"outside source = {np.max(np.abs(d[outside])):.2e}")
 
+# H. (2026-12-09 correction to BJ-C317) A local second-jet shift IS allowed by SGR when it
+#    comes with its source-supported compensator:  Y = lam*[phi^2 - G(phi * K phi)]
+#    = 2*Omega(phi) K phi with Omega = (lam/2)(phi G - G phi) antisymmetric ("hook class").
+def J_hook(p, lam=0.7):
+    return J0(p) + lam * (p**2 - G @ (p * (K @ p)))
+
+
+pH, dSH = slope(J_hook)
+print(f"H compensated local shift : Delta S ~ eps^{pH:.2f}   (hook class; bare shift C is ~eps^3)")
+
+# I. Universal second-order cross source under SGR (canonical J0): for a pure-plus source t
+#    (E(phi) = -t, phi_1 = -G t) the other sheet obeys  E(J0 phi) = +t + (4/3) V(phi_1, phi_1) + O(t^3),
+#    i.e. it is sourced by the field stress V, not only by the matter t.
+res_I = []
+for e in [4e-2, 2e-2, 1e-2]:
+    t = e * src
+    p = -G @ t
+    for _ in range(30):
+        p = p - np.linalg.solve(K + 2 * g * np.diag(p), E(p) + t)
+    p1 = -G @ t
+    res_I.append(np.max(np.abs(E(J0(p)) - t - (4.0 / 3.0) * g * p1**2)))
+print(f"I cross-source formula    : residual ~ src^{np.polyfit(np.log([4e-2, 2e-2, 1e-2]), np.log(res_I), 1)[0]:.2f}"
+      f"  (at 1e-2: {res_I[-1]:.1e})")
+
 # sanity: the SGR map also maps solutions of the sourced base theory to solutions
 # with the expected Janus linear sign: DJ0 at 0 is -I
 h = 1e-6
