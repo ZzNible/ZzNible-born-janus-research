@@ -332,5 +332,8 @@ Lean: 17 theorems in `BornJanus/StressFluxFollowUp.lean` (algebraic kernels only
    `G_R`, `G_A`, `G_S` at second order.
 3. In option A, compute `W` explicitly for two bodies (the canonical weights fix it up to hook terms) and
    its effect on a minus test particle; this is the first cross-sheet observable that distinguishes A from B.
-4. Stationary sector of option A: check that the non-local readout reproduces the Ernst inversion on the
-   slow-Kerr exterior at second order.
+4. Stationary sector of option A: decide whether some hook choice reproduces the Ernst inversion on the
+   slow-Kerr exterior at order `M J`. The canonical weights do not: a vacuum-preserving antipodal map needs
+   the full weight 2 on the exterior fields (`Z_omega = 2 omega_2`, `Z_psi = 2 psi_2` up to homogeneous
+   solutions), whereas sourced fields carry the canonical weight 2/3. Unlike section 2 there is no flux
+   obstruction here, because the shift equation is identically conserved.
