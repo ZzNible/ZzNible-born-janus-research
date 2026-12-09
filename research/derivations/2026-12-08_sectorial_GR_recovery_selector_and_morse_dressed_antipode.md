@@ -1,5 +1,14 @@
 # Sectorial GR Recovery (SGR) as the off-shell selector of the Born–Janus readout
 
+> **CORRECTION 2026-12-09.** Read this note together with
+> `2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`.
+> - **BJ-C317 is REFUTED as stated.** SGR excludes only the *bare* `mu`-shift. The same local shift with its
+>   source-supported compensator belongs to the residual ("hook") class. SGR does not select `mu`.
+> - **BJ-C320 is superseded.** The second-order exterior of the other sheet depends on the hook choice; in the
+>   spherical static sector there is a choice with the exact opposite-mass exterior.
+> - **BJ-C316 is completed** by BJ-C334: with free radiation the canonical jet has weights `(-2/3, -2, -2)`.
+> - The title word "selector" is therefore too strong: SGR fixes the totally symmetric part of the second jet only.
+
 **Date:** 2026-12-08
 **Pass:** external review (Claude). Reproducible toy evidence: `research/scripts/sgr_toy_selector.py`.
 

@@ -316,6 +316,13 @@ def check_B6():
     print("B6 partner Einstein tensor moves along the source-preserving jet direction (tt, rr, thth):")
     print("   P (swap)      :", dP, "-> local source")
     print("   R (reflection):", [sp.N(v, 6) for v in dR], "-> source not a function of the plus-sheet matter")
+    # closed form of the non-local piece: with psi_- = 2 - psi, chi_- = 2 - chi,
+    #   G[R g]^r_r = (psi^5 chi / (psi_-^5 chi_-)) G[g]^r_r - 4 (psi + chi)' / (r psi_-^5 chi_-)
+    pm, cm = 2 - psi, 2 - chi
+    gR = sp.diag(-(cm / pm)**2, pm**4, pm**4 * r**2, pm**4 * r**2 * sp.sin(th)**2)
+    GR = einstein_mixed(gR, X)
+    closed = psi**5 * chi / (pm**5 * cm) * Gi[1, 1] - 4 * sp.diff(psi + chi, r) / (r * pm**5 * cm)
+    print("   closed form of G[R g]^r_r with the (psi+chi)' term:", sp.simplify(GR[1, 1] - closed) == 0)
 
 
 if __name__ == "__main__":

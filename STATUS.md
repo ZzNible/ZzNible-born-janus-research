@@ -1,12 +1,27 @@
 # STATUS — Born–Janus
 
-> **Passe externe 2026-12-08 (branche `research/sgr-selector`, non fusionnée).** Candidat de
-> sélecteur off-shell du second jet : *Sectorial GR Recovery* (RG exacte dans chaque secteur pur,
-> lue dans les équations Janus 2007/2024). Il équivaut à `S_EH[J g] = S_EH[g]`, fixe `J_2` modulo
-> une classe triviale et exclut la famille `mu`-shift du handoff du 05-09. Voir
-> `research/derivations/2026-12-08_sectorial_GR_recovery_selector_and_morse_dressed_antipode.md`
-> (BJ-C313–C321) et `docs/claim_deltas/2026-12-08_mu_gauge_check_solar_system_vs_cosmology_delta.md`.
-> Calcul GR non fait : statut global `CONJECTURE`.
+> **Passe externe 2026-12-08/09 (branche `research/static-reciprocity`, non fusionnée).**
+>
+> 1. **Clôture statique exacte (`PROVED_HERE`, calcul formel exact).** Sur les métriques statiques
+>    `g = -e^{2psi}dt^2 + e^{-2psi} ghat`, la réciprocité de Buchdahl `psi -> -psi`, `ghat` fixe
+>    (`g_tt -> 1/g_tt`, `g_ij -> g_tt^2 g_ij`) est l'unique deck ultralocal à source croisée locale. Elle donne
+>    un système Janus statique exact à un graviton, la paire Schwarzschild `+M/-M`, le soldering `s = (-1, ghat)`
+>    pour toute métrique statique (la calibration du 10-09 en est un cas particulier) et le tenseur
+>    d'interaction exact `diag(rho c^2 + 6p, +p, +p, +p) e^{-4psi}`.
+> 2. **Non-extension (`PROVED_HERE`).** Ce deck n'est pas la restriction d'un readout covariant (NG-114), et
+>    aucune source croisée algébrique covariante n'est conservée au second ordre (NG-112).
+> 3. **Classe covariante à un graviton.** SGR (RG exacte dans chaque secteur pur) équivaut à
+>    `S_EH[J g] = S_EH[g]` ; seule la partie totalement symétrique du second jet est fixée ; poids canoniques
+>    `(-2/3, -2, -2)` avec rayonnement ; incompatible avec un readout finite-jet (NG-113). **`BJ-C317`
+>    (« SGR sélectionne `mu` ») est réfuté tel qu'énoncé (NG-115).**
+> 4. **Lecture programme (`CONJECTURE`).** L'architecture actuelle est l'option A (covariant + SGR) : sources
+>    croisées non locales, extérieurs statiques sphériques exacts, intérieurs publiés (flip de pression) non
+>    reproductibles au-delà de l'ordre newtonien.
+>
+> Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
+> `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
+> les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,
+> quantique, bords lorentziens.
 
 **Date canonique : 2026-09-11**
 
