@@ -115,8 +115,9 @@ E5 far field of U: -(7m/4)/r
 - Point bodies of the Curzon type are singular idealisations; the statements are about the fields outside
   them. Extended weak-field bodies give the same results to the order where their structure matters.
 - "Exact Newtonian balance" is a property of this class in Weyl coordinates, not a general theorem.
-- Equilibrium is not stability. The middle body is confined along the axis but repelled sideways; no
-  stability is claimed.
+- Equilibrium is not stability. The middle body is confined along the axis but repelled sideways. At
+  Newtonian order the interaction energy is harmonic in the position of each body, so by Earnshaw's argument
+  the configuration cannot be stable: it is an equilibrium of the "pencil on its tip" kind.
 - Static only. Nothing is said about how such a configuration would form or evolve.
 
 ## 7. Next
