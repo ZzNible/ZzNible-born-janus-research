@@ -45,6 +45,14 @@
 >    `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`,
 >    `research/scripts/published_ansatz_checks.py`.
 >
+> 7. **Quatrième partie du 2026-12-09 : solutions statiques exactes avec les deux masses (`PROVED_HERE`).**
+>    Le système statique exact admet toute la classe de Weyl avec des sources signées ; sur l'axe, le défaut
+>    conique vaut `-4 somme q_i q_j / d_ij^2` : la loi de forces de Janus y est exacte (BJ-C354, BJ-C355).
+>    Équilibre sans support : impossible à deux corps, possible à trois si les signes alternent ; cas
+>    symétrique `(m, m/4, m)`, axe régulier partout (BJ-C356). Pour ces équilibres les options A et B
+>    coïncident au second ordre (BJ-C357). Voir
+>    `research/derivations/2026-12-09_exact_static_solutions_with_both_masses.md`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,

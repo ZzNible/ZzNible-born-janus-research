@@ -156,4 +156,36 @@ theorem hw_target_mixing_singular : (1 : ℝ) * 1 - (-1) * (-1) = 0 := by
 theorem published_linear_source_singular : (1 : ℝ) * (-1) - 1 * (-1) = 0 := by
   norm_num
 
+/-!
+## Fourth part (2026-12-09): exact static solutions with both kinds of mass
+
+Kernels of `research/derivations/2026-12-09_exact_static_solutions_with_both_masses.md`.
+`A`, `B`, `C` stand for `1/d_12^2`, `1/d_23^2`, `1/d_13^2`.
+-/
+
+/-- Two bodies: the conical defect `-4 q1 q2 / d^2` never vanishes. -/
+theorem two_body_axis_never_regular (q1 q2 dinv2 : ℝ) (h1 : q1 ≠ 0) (h2 : q2 ≠ 0)
+    (hd : dinv2 ≠ 0) : -4 * q1 * q2 * dinv2 ≠ 0 := by
+  have hne : q1 * q2 * dinv2 ≠ 0 := mul_ne_zero (mul_ne_zero h1 h2) hd
+  intro h
+  apply hne
+  linear_combination (-1 / 4 : ℝ) * h
+
+/-- Three collinear bodies: with `q2 A = -q3 C` and `q1 A = q3 B` both inner segments are regular. -/
+theorem three_body_axis_regular (q1 q2 q3 A B C : ℝ) (h2 : q2 * A = -(q3 * C))
+    (h1 : q1 * A = q3 * B) :
+    q1 * q2 * A + q1 * q3 * C = 0 ∧ (q2 * q3 * B + q1 * q3 * C) * A = 0 := by
+  constructor
+  · linear_combination q1 * h2
+  · linear_combination (q3 * B) * h2 + (q3 * C) * h1
+
+/-- Symmetric case `(m, -m/4, m)` at `(-L/2, 0, L/2)`, with `Linv = 1/L`. -/
+theorem three_body_symmetric_regular (m Linv : ℝ) :
+    m * (-(m / 4)) * (2 * Linv) ^ 2 + m * m * Linv ^ 2 = 0 := by
+  ring
+
+/-- Mass seen at infinity by the plus sheet, in units of `m`. -/
+theorem three_body_far_mass : (1 : ℝ) - 1 / 4 + 1 = 7 / 4 := by
+  norm_num
+
 end BornJanus
