@@ -31,6 +31,20 @@
 >    `docs/claim_deltas/2026-12-09_followup_stress_flux_rotation_cross_moller_delta.md` (BJ-C340–C347,
 >    NG-116–117), `research/scripts/followup_checks.py`, `BornJanus/StressFluxFollowUp.lean`.
 >
+> 6. **Troisième partie du 2026-12-09 : confrontation aux publications 2025-2026.** (a) L'article publié le
+>    2026-11-26 (J. Mod. Phys. 17, 1530) laisse la pression du tenseur d'interaction « à déterminer » et
+>    déclare la forme générale problème ouvert (BJ-C348). (b) Cet ansatz statique se ferme exactement
+>    (Schwarzschild intérieur de densité opposée) : l'étoile statique est sous-déterminée, pas incohérente ;
+>    la réciprocité est l'unique sélection *ultralocale*, et les deux sélections donnent des géométries
+>    différentes (BJ-C349 à BJ-C351). (c) *No-go de la chute libre* (NG-118) : pour de la matière en chute
+>    libre aucune source croisée localisée sur la matière ne convient ; il faut une contrainte de champ de
+>    flux `2F`, non nulle dans le vide, celle que contient l'option A. (d) Position face au théorème de
+>    Hohmann-Wohlfarth (BJ-C352). Voir
+>    `research/derivations/2026-12-09_published_ansatz_free_fall_no_go_and_hohmann_wohlfarth.md`,
+>    `docs/claim_deltas/2026-12-09_published_ansatz_free_fall_hohmann_wohlfarth_delta.md`,
+>    `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`,
+>    `research/scripts/published_ansatz_checks.py`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,

@@ -3,9 +3,10 @@
 Date : 2026-12-09. Statut des énoncés sur les articles : `SOURCE_JANUS`, lus par extraction automatique.
 Les énoncés sur nos propres résultats renvoient aux notes du 2026-12-09 (BJ-C322 à BJ-C347, NG-112 à NG-117).
 
-Aucune publication de 2025-2026 ne donne le tenseur d'interaction exact que l'article de 2024 laissait
-ouvert : la position publiée reste « exact en cosmologie homogène, approché dans une étoile ». Notre clôture
-statique exacte reste donc un apport par rapport au dossier publié. Trois choses changent pour nous. L'action
+Aucune publication de 2025-2026 ne donne de tenseur d'interaction général : l'article publié fin novembre
+2026 laisse sa composante de pression « à déterminer » dans une étoile et déclare la forme générale problème
+ouvert. Cet ansatz se ferme pourtant exactement dans le cas statique sphérique (BJ-C349) ; ce qui manque au
+dossier publié est une règle de sélection en statique, et un objet d'une autre nature en dynamique (NG-118). Trois choses changent pour nous. L'action
 que Petit écrit désormais comporte deux termes d'Einstein-Hilbert, ce qui est notre option D et non
 l'architecture du dépôt. Sa série sur les trous noirs travaille dans un régime de champ fort où
 l'approximation « rapport des déterminants voisin de 1 » ne tient plus. Une revue critique indépendante de
@@ -15,9 +16,10 @@ l'approximation « rapport des déterminants voisin de 1 » ne tient plus. Une r
 
 La production de 2025-2026 se répartit en trois lignes, toutes dans le *Journal of Modern Physics* (éditeur
 SCIRP, accès ouvert) sauf un article de théorie des groupes. La première ligne défend les équations de champ
-contre la critique de T. Damour ([Petit 2026](https://doi.org/10.4236/jmp.2026.1711064), non lu en entier :
-j'ai lu un manuscrit de juin 2025 sur le même sujet, signé Petit, D'Agostini et Debergh, et un manuscrit
-d'avril 2025, « The Janus Cosmological Model », signé Petit et D'Agostini, sans référence de revue). La
+contre la critique de T. Damour ([Petit 2026](https://doi.org/10.4236/jmp.2026.1711064), publié le
+2026-11-26 ; j'ai lu aussi un manuscrit de juin 2025 sur le même sujet, signé Petit, D'Agostini et Debergh, et
+un manuscrit d'avril 2025, « The Janus Cosmological Model », signé Petit et D'Agostini, sans référence de
+revue). La
 deuxième ligne conteste le modèle du trou noir et propose des « plugstars »
 ([Petit et D'Agostini 2025](https://doi.org/10.4236/jmp.2025.1610072) (non lu en entier),
 [Petit et D'Agostini 2026a](https://doi.org/10.4236/jmp.2026.172014) (non lu en entier),
@@ -39,9 +41,10 @@ ce qui suit. La revue critique est celle de J.-P. Luminet, en prépublication
 
 ### Tenseur d'interaction toujours ouvert
 
-Le point que nous avons traité n'a pas bougé dans les textes de Petit. Le manuscrit de juin 2025 donne les
-deux équations d'équilibre d'une étoile, une par secteur, et concède qu'elles ne coïncident que dans
-l'approximation newtonienne. Il maintient un rapport des déterminants « peu différent de 1 » et revendique une
+Le point que nous avons traité n'a pas bougé dans les textes de Petit. L'article publié écrit le tenseur
+d'interaction d'une étoile avec une fonction de pression « à déterminer », égale à la pression changée de
+signe dans la limite newtonienne, et dit que la seconde équation d'équilibre ne peut être identifiée à la
+première que dans l'approximation newtonienne. Le manuscrit de juin 2025 disait la même chose. Il maintient un rapport des déterminants « peu différent de 1 » et revendique une
 conservation exacte seulement pour la solution homogène et isotrope. Le manuscrit d'avril 2025 parle d'une
 satisfaction des identités de Bianchi « au second ordre » en régime stationnaire à symétrie sphérique, et ne
 définit pas le tenseur d'interaction à l'intérieur d'une étoile à neutrons. La réponse à Damour sur l'étoile à
@@ -63,17 +66,22 @@ la question du fantôme de Boulware-Deser, que la revue de Luminet soulève et q
 traitent pas. Le dépôt doit dire explicitement qu'il ne formalise pas l'action publiée, mais une autre
 complétion.
 
-### Conjecture des rapports de déterminants
+### Forme générale laissée ouverte
 
-Le manuscrit de juin 2025 avance, à titre de conjecture, un système général dont les coefficients scalaires
-sont des rapports de déterminants tirés de la solution cosmologique. Nos résultats la découpent en deux. Le
-facteur scalaire est confirmé dans le secteur statique, où il vaut exactement `e^{-4 psi}`. Le tenseur qu'il
-multiplie ne peut pas être une fonction covariante et algébrique du tenseur de matière de l'autre secteur
-(NG-112) : la forme exacte privilégie le repère où la matière est immobile. L'argument de bilan de force
-suggère où la conjecture cesse de tenir. Dans une configuration statique, les pressions équilibrent la gravité
-et peuvent porter le flux de quantité de mouvement avec le bon signe. Pour de la matière en chute libre, rien
-ne joue ce rôle, et une source croisée algébrique laisse un résidu égal à deux fois la densité de force. Ce
-dernier point est un argument à formaliser, pas encore un résultat vérifié du dépôt.
+Le manuscrit de juin 2025 avançait un système général à coefficients en rapports de déterminants ; la version
+publiée, telle que je l'ai lue, ne le reprend pas. Elle garde des coefficients de ce type en cosmologie
+seulement, dit qu'il n'a pas été possible de construire le tenseur d'interaction général non linéaire, et le
+présente comme un problème ouvert pour le géomètre.
+
+Nos calculs précisent ce problème en deux temps (note du même jour sur l'ansatz publié). En statique
+sphérique, l'ansatz publié n'est pas incohérent : la fonction « à déterminer » est la pression de la solution
+intérieure de Schwarzschild de densité opposée, et les deux identités de Bianchi sont alors exactes. Le cadre
+publié est donc sous-déterminé, et notre réciprocité est une sélection parmi d'autres, la seule ultralocale.
+Les deux sélections donnent des géométries différentes pour l'autre feuillet. En dynamique, pour de la matière
+en chute libre, aucun tenseur construit sur la matière ne convient : la continuité et le bilan de quantité de
+mouvement exigent des signes opposés, et il manque une contrainte de flux égal à deux fois la force, non nulle
+dans le vide entre deux corps (NG-118). L'objet cherché ne peut donc pas être un tenseur de matière ; dans une
+complétion à un graviton, c'est la contrainte du champ de gravité.
 
 ## Trous noirs et plugstars
 
@@ -118,7 +126,7 @@ La revue de Luminet reconnaît que la publication dans des revues à comité de 
 modèle, et liste ce qui manque : un principe d'action clair, le contrôle des degrés de liberté et du fantôme,
 une preuve covariante de cohérence avec les identités de Bianchi, une limite de champ faible dérivée avec la
 mention des hypothèses du théorème d'exclusion de Hohmann et Wohlfarth qui sont abandonnées
-([Hohmann et Wohlfarth 2009](https://doi.org/10.1103/PhysRevD.80.104011), non lu en entier), la stabilité, la
+([Hohmann et Wohlfarth 2009](https://doi.org/10.1103/PhysRevD.80.104011)), la stabilité, la
 confrontation quantitative aux observations, et la phénoménologie de Kerr. Elle qualifie d'hypothèse non
 vérifiée le rapport des déterminants pris égal à 1 et juge insuffisant l'argument sur les trous noirs.
 
@@ -127,29 +135,30 @@ vérifiée le rapport des déterminants pris égal à 1 et juge insuffisant l'ar
 | principe d'action | option A : une action d'Einstein-Hilbert et deux lectures ; option B : aucune |
 | degrés de liberté, fantôme | option A : un seul graviton ; causalité de la lecture au second ordre ouverte (BJ-C344) |
 | identités de Bianchi | option A : par construction ; option B : exact en statique (BJ-C324) |
-| champ faible, théorème d'exclusion | NG-112 et NG-114 sont de la même famille ; positionnement explicite à écrire |
+| champ faible, théorème d'exclusion | positionnement écrit (BJ-C352) : l'option A abandonne « deux équations de champ », le système publié abandonne « matrice de sources inversible » |
 | stabilité | non traité |
 | observations | non traité |
 | Kerr | paire exacte dans le vide (BJ-C341) ; pas de clôture locale avec source (NG-117) |
 
 ## Conséquences pour la suite
 
-La suite proposée hier, calculer le halo de contrainte de champ pour deux corps dans l'option A, reste
-valable mais passe au second plan : elle départage A et B, alors que la ligne publiée est de type D et
-travaille en statique fort et en cosmologie. L'ordre suivant répond mieux au dossier publié.
+Le théorème de Hohmann et Wohlfarth exclut les théories à deux métriques, à équations locales du second ordre
+et à sources propres à chaque métrique, qui donneraient des forces exactement opposées : la matrice de mélange
+visée est singulière. Des forces exactement opposées signifient un seul potentiel lu avec deux signes. Le
+dépôt l'obtient avec une seule équation de champ et une lecture ; le système publié l'obtient par une matrice
+de sources singulière et non diagonale, que des actions de matière couplées chacune à sa métrique ne
+produisent pas.
 
-1. Test de la conjecture de juin 2025 sur deux cas exacts : l'étoile statique, où notre clôture dit ce qui est
-   juste et ce qui manque, et deux corps en chute libre, où le bilan de force prévoit un échec à l'ordre de la
-   densité de force. Il faut d'abord lire la version publiée de la conjecture.
-2. Régime de champ fort : image exacte de l'intérieur de Schwarzschild par la réciprocité jusqu'à la criticité,
-   avec le facteur `(1 + z)^4`, pour dire précisément ce que la clôture exacte confirme ou non du scénario
-   plugstar.
-3. Note de positionnement : options A, B, D face aux sept points de la revue et aux hypothèses du théorème
-   d'exclusion, après lecture de ce dernier.
-4. Halo de deux corps dans l'option A (ancienne priorité).
+Les étapes 1 à 3 annoncées sont faites dans la note du même jour. L'ordre devient :
 
-Coverage : sauf la revue de Luminet, les textes de Petit ont été lus sous forme de manuscrits de son site et
-me sont parvenus comme un compte rendu automatique de leur texte, avec des équations en partie illisibles ;
-toute formule ou valeur est à vérifier dans l'article avant réutilisation. Les versions publiées au
-*Journal of Modern Physics* et l'article de Hohmann et Wohlfarth n'ont pas pu être ouverts. La recherche par
-auteur sur arXiv n'a renvoyé aucun dépôt de Petit pour 2025-2026.
+1. Règle de sélection en statique : trouver l'exigence physique qui départage la réciprocité et l'ansatz à
+   rayon aréal égal.
+2. Contrainte de champ pour deux corps dans l'option A, en équilibre puis en chute libre, et son effet sur une
+   particule de l'autre feuillet.
+3. Causalité de la lecture au second ordre (BJ-C344).
+
+Coverage : l'article publié de novembre 2026 et celui de Hohmann et Wohlfarth me sont parvenus comme un
+compte rendu automatique de leur texte, en plusieurs parties pour le premier, avec des équations en partie
+illisibles ; toute formule ou valeur est à vérifier dans l'article avant réutilisation. Les autres textes de
+Petit ont été lus sous forme de manuscrits de son site, et leurs versions publiées n'ont pas été ouvertes. La
+recherche par auteur sur arXiv n'a renvoyé aucun dépôt de Petit pour 2025-2026.

@@ -109,4 +109,51 @@ theorem quadratic_leg_reflection_exact (k G b g q : ℝ) (hk : k * G = 1) :
       = (1 / 2) * k * b ^ 2 + g * b * q := by
   linear_combination (2 * b * g * q + 2 * g ^ 2 * G * q ^ 2) * hk
 
+/-!
+## Third part (2026-12-09): published ansatz, free fall, Hohmann-Wohlfarth
+
+Kernels of `research/derivations/2026-12-09_published_ansatz_free_fall_no_go_and_hohmann_wohlfarth.md`.
+-/
+
+/-- Free fall of dust: continuity of the image needs `a = -1`, momentum balance needs `a = +1`. -/
+theorem free_fall_no_sign_assignment (a : ℝ) (hc : 1 + a = 0) (hm : 1 - a = 0) : False := by
+  linarith
+
+/-- With `a = b = -1` the missing stress has divergence `-2 rho grad Phi` (here `F = rho grad Phi`). -/
+theorem free_fall_missing_stress (a b K F : ℝ) (ha : a = -1) (hb : b = -1) :
+    (b - a) * K + (1 - a) * F = 2 * F := by
+  rw [ha, hb]
+  ring
+
+/-- Reciprocal image of a star: mass `-M = -C R / 2` at the surface areal radius `R (1 - C)`
+(`sinv` is the inverse of `1 - C`). -/
+theorem reciprocal_image_mass (C R sinv : ℝ) (h : sinv * (1 - C) = 1) :
+    (1 - C) * R * (1 - sinv) = -(C * R) := by
+  linear_combination (-R) * h
+
+/-- Determinant factor of the reciprocal closure at the redshift `1 + z = 3`. -/
+theorem determinant_factor_at_redshift_three : (3 : ℝ) ^ 4 = 81 := by
+  norm_num
+
+/-- Same value at the surface of a star at the Buchdahl limit `C = 8/9`. -/
+theorem buchdahl_surface_factor : ((1 : ℝ) - 8 / 9) ^ 2 * 81 = 1 := by
+  norm_num
+
+/-- First-order mass deficit when the determinant factor is kept with the published entries. -/
+theorem image_mass_deficit_first_order : (-(3 : ℝ) / 2) + (3 / 2) * (3 / 5) = -(3 / 5) := by
+  norm_num
+
+/-- Central pressures of the two descriptions agree at Newtonian order only. -/
+theorem central_values_agree_at_newtonian_order (C : ℝ) :
+    (C / 4 + C ^ 2 / 4) - (C / 4 - C ^ 2 / 4) = C ^ 2 / 2 := by
+  ring
+
+/-- Hohmann-Wohlfarth: the mixing matrix of exactly opposite forces is singular. -/
+theorem hw_target_mixing_singular : (1 : ℝ) * 1 - (-1) * (-1) = 0 := by
+  norm_num
+
+/-- The linear source matrix `[[1, 1], [-1, -1]]` of the published system is singular. -/
+theorem published_linear_source_singular : (1 : ℝ) * (-1) - 1 * (-1) = 0 := by
+  norm_num
+
 end BornJanus
