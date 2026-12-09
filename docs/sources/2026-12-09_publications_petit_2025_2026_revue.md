@@ -51,9 +51,10 @@ définit pas le tenseur d'interaction à l'intérieur d'une étoile à neutrons.
 neutrons est qu'aucune étoile à neutrons de masse négative n'est nécessaire, ce qui écarte le cas sans le
 résoudre.
 
-Notre clôture statique (BJ-C324, BJ-C326) fournit ce qui manque dans ce secteur : le facteur est exactement le
-rapport des déterminants `e^{-4 psi}`, l'entrée d'énergie est `rho c^2 + 6p`, et les pressions gardent leur
-signe. Le théorème du flux de contrainte (BJ-C342) montre en plus que ce signe des pressions est imposé.
+Notre clôture statique (BJ-C324, BJ-C326) fournit dans ce secteur une règle locale : le facteur est exactement
+le rapport des déterminants `e^{-4 psi}`, l'entrée d'énergie est `rho c^2 + 6p`, et les pressions gardent leur
+signe. Le théorème du flux de contrainte (BJ-C342) montre en plus que ce signe des pressions est imposé. Ce
+n'est pas la seule fermeture exacte possible : voir plus bas.
 
 ### Action à deux gravitons
 
