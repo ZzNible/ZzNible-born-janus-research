@@ -10,5 +10,17 @@ Checks: `research/scripts/kerr_two_sheet_cover.py`. Lean: `BornJanus/StressFluxF
 | BJ-C363 | PROVED_HERE | Schwarzschild, isotropic radius: `R: rho -> -rho` (mass sign) and `I: rho -> M^2/(4 rho)` (lapse sign) commute; four regions `(+-M, +-lapse)`. Reversing the lapse does not change the gravitational mass. |
 | BJ-C364 | CONJECTURE | For analytic static or stationary vacuum exteriors the Janus partner is the other branch of the analytic continuation of the same solution. |
 
-Open: motion through the Kerr disk versus the Janus force law; double-Kerr; relation to the PT-symmetric
-wormhole papers of the programme.
+## Third part: a particle through the disk
+
+Source note: `research/derivations/2026-12-14_particle_through_the_kerr_disk.md`.
+Checks: `research/scripts/kerr_disk_crossing.py`. Lean: seventh part of `BornJanus/StressFluxFollowUp.lean`.
+
+| ID | Status | Statement |
+|---|---|---|
+| BJ-C365 | PROVED_HERE | Axial geodesics of Kerr: `rdot^2 = E^2 - 1 - 2V`, `V = -M r/(r^2 + a^2)`, odd in `r`; well and hill of size `M/(2a)` at `r = +-a`; `V(0) = 0`. |
+| BJ-C366 | PROVED_HERE | Crossing iff `E^2 >= 1 + M/a`, i.e. speed at infinity `>= sqrt(M/(M+a))`; same speed at both infinities and on the disk; from rest the particle just reaches the disk. |
+| BJ-C367 | PROVED_HERE given BJ-C362 | The continued worldline is the worldline of a particle of the other sheet at the mirror point, with `V_- = M(r-2M)/((r-2M)^2+a^2)`; energy stays positive. |
+| BJ-C368 | CONJECTURE | Reading: exact counterpart of "matter passes to the other sheet and is expelled", with the stated limits. |
+
+Open: off-axis crossings; horizonless rotating bodies; double-Kerr; relation to the PT-symmetric wormhole
+papers of the programme.

@@ -247,4 +247,24 @@ theorem kerr_sigma_partner (r M A : ℝ) : (r - 2 * M) ^ 2 + A = (2 * M - r) ^ 2
 theorem isotropic_reflection_swaps (M u : ℝ) : 1 + M / 2 * (-u) = 1 - M / 2 * u := by
   ring
 
+/-!
+## Seventh part (2026-12-14): a particle through the Kerr disk
+
+Kernels of `research/derivations/2026-12-14_particle_through_the_kerr_disk.md`.
+-/
+
+/-- Top of the hill: `2 M r / (r^2 + a^2) = -M/a` at `r = -a`, cleared of denominators. -/
+theorem axis_hill_height (M a : ℝ) : 2 * M * (-a) * a = -M * ((-a) ^ 2 + a ^ 2) := by
+  ring
+
+/-- Threshold speed: with `E2 = 1 + M/a` (`ainv = 1/a`), `v^2 = 1 - 1/E2 = M/(M + a)`,
+cleared of denominators: `(E2 - 1)(M + a) = M E2`. -/
+theorem crossing_speed (M a ainv : ℝ) (h : ainv * a = 1) :
+    ((1 + M * ainv) - 1) * (M + a) = M * (1 + M * ainv) := by
+  linear_combination M * h
+
+/-- Static limit of the mirror potential: `(1 + 2M/(r - 2M)) (1 - 2M/r) = 1`, cleared. -/
+theorem mirror_reciprocity_static (r M : ℝ) : (r - 2 * M + 2 * M) * (r - 2 * M) = r * (r - 2 * M) := by
+  ring
+
 end BornJanus

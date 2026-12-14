@@ -59,8 +59,12 @@
 >    et Kerr, le second feuillet est la même solution lue au point miroir `(2M - r, pi - theta)` ; le deck
 >    de Janus (inversion d'Ernst) est `xi -> -xi` et laisse les coordonnées de Weyl inchangées ; le miroir de
 >    notre extérieur est le feuillet `r < 0` de masse `-M` (BJ-C361, BJ-C362). En Schwarzschild, inversion de
->    masse et inversion du temps sont deux involutions distinctes qui commutent (BJ-C363). Voir
->    `research/derivations/2026-12-14_two_sheet_cover_kerr_family.md`.
+>    masse et inversion du temps sont deux involutions distinctes qui commutent (BJ-C363). Sur l'axe de Kerr
+>    le potentiel `V = -M r/(r^2 + a^2)` est impair : une particule de vitesse à l'infini au moins
+>    `sqrt(M/(M+a))` traverse le disque et ressort repoussée ; sa trajectoire prolongée est celle d'une
+>    particule de l'autre feuillet (BJ-C365 à BJ-C367). Voir
+>    `research/derivations/2026-12-14_two_sheet_cover_kerr_family.md` et
+>    `research/derivations/2026-12-14_particle_through_the_kerr_disk.md`.
 >
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
