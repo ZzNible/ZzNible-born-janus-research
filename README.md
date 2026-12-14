@@ -25,6 +25,14 @@ collaborateurs.
 **Reproduce / Reproduire.** `python3 research/scripts/<name>.py` (Python 3, sympy, mpmath, numpy) for the exact
 checks; `lake build` for the Lean kernels in `BornJanus/`.
 
+**Licence.** Public domain: the contents of this repository are dedicated to the public domain under
+[CC0 1.0](LICENSE). You may copy, modify and reuse them for any purpose, without permission and without
+attribution. This does not extend to the works of others that are cited or briefly quoted here (published
+papers, their equations and wording), which remain under their own terms.
+
+Domaine public (CC0 1.0) : réutilisation libre, sans autorisation ni citation. Les travaux d'autrui cités ou
+brièvement repris ici restent soumis à leurs propres droits.
+
 ---
 
 Dépôt de recherche consacré à une possible complétion mathématique du programme Janus (Jean-Pierre Petit, Jean-Marie Souriau et collaborateurs), avec priorité à la falsification, au comptage des degrés de liberté et à la cohérence Hamiltonienne.
