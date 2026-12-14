@@ -50,8 +50,10 @@
 >    conique vaut `-4 somme q_i q_j / d_ij^2` : la loi de forces de Janus y est exacte (BJ-C354, BJ-C355).
 >    Équilibre sans support : impossible à deux corps, possible à trois si les signes alternent ; cas
 >    symétrique `(m, m/4, m)`, axe régulier partout (BJ-C356). Pour ces équilibres les options A et B
->    coïncident au second ordre (BJ-C357). Voir
->    `research/derivations/2026-12-09_exact_static_solutions_with_both_masses.md`.
+>    coïncident au second ordre (BJ-C357). Addendum du 2026-12-14 : pour des corps sphériques la masse du
+>    milieu vaut `m/4 - (9/16) m^3/L^2 - ...` (BJ-C358) ; à l'ordre newtonien l'équilibre a un mode axial
+>    stable (`omega^2 = 36 G m/L^3`) et un mode de flexion instable (`-18`), BJ-C359 ; famille de polygones
+>    (BJ-C360). Voir `research/derivations/2026-12-09_exact_static_solutions_with_both_masses.md`.
 >
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),

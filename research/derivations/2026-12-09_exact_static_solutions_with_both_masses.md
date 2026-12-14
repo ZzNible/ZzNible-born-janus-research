@@ -127,3 +127,75 @@ E5 far field of U: -(7m/4)/r
 2. Non-collinear unsupported equilibria (polygons with a central body of the other sheet).
 3. Small oscillations around the equilibrium need the dynamical theory: first quantitative target for
    architecture A beyond statics.
+
+---
+
+## 8. Addendum (2026-12-14): spherical bodies, small oscillations, polygons
+
+Checks: `research/scripts/equilibrium_extensions.py` (9 s). Lean: fifth part of
+`BornJanus/StressFluxFollowUp.lean`.
+
+### 8.1 Spherical bodies: first correction to the balance
+
+**BJ-C358 - Status: PROVED_HERE** (checks `X1`, `X2`; Lean `rod_balance_closed_form`).
+
+A body whose exterior is Schwarzschild is, in Weyl coordinates, a rod of half-length `m` and density `+1/2`.
+Seen from the other sheet the same rod has density `-1/2` (reciprocity keeps the Weyl coordinates). For rods
+`[a_i, b_i]` with densities `s_i`, on the axis between rods,
+
+```text
+k = sum over separated pairs (i left, j right) of  4 s_i s_j ln[ (a_j - b_i)(b_j - a_i) / ((a_j - a_i)(b_j - b_i)) ] ,
+```
+
+checked against a numerical integration of the quadrature for three rods with signs `(+,-,+)`, `(+,+,-)`,
+`(+,+,+)` (difference `3e-18`). For the symmetric configuration `(m, mu, m)` with centres at `-L/2, 0, L/2`
+the axis is regular iff
+
+```text
+mu = [ 2 m^2 - L^2 + L sqrt(L^2 - 3 m^2) ] / (2m) = m/4 - (9/16) m^3/L^2 - (27/32) m^5/L^4 - ...
+```
+
+The Newtonian ratio `1/4` receives a relativistic correction of relative size `(9/4)(m/L)^2`: the middle body
+must be slightly lighter. Example `m = 0.3`, `L = 2`: `mu = 0.07107` instead of `0.075`; with `mu = m/4` the
+axis carries `k = 0.0053`. `L` is the Weyl coordinate distance; the coefficient `9/16` does not change under
+redefinitions of `L` by multiples of `m`, because the Newtonian condition is scale-free.
+
+Limit: the rods are horizons on their own sheet and singular lines on the other sheet (the reciprocity is
+singular where `g_tt = 0`). For stars the formula holds outside the bodies up to tidal deformation.
+
+### 8.2 Small oscillations (Newtonian order)
+
+**BJ-C359 - Status: PROVED_HERE (Newtonian order).** Check `X3`; Lean `axial_mode_frequency`,
+`bending_mode_growth`, `dilation_is_neutral`, `centre_of_mass_condition`.
+
+Newtonian two-sheet dynamics (positive inertia for every body, like masses attract, unlike repel) around the
+equilibrium `(m, m/4, m)`. In units `G m / L^3` the squared frequencies are
+
+| mode | `omega^2` | multiplicity |
+|---|---|---|
+| translations, rotations, dilation | 0 | 6 |
+| axial: middle body against the outer pair | +36 | 1 |
+| bending: middle body leaves the axis | -18 | 2 |
+
+The dilation is neutral because the balance does not depend on `L`. The axial mode is a stable oscillation;
+the bending mode grows as `exp(t sqrt(18 G m / L^3))`. For one solar mass and `L` = 1 AU: axial period 60.9
+days, e-folding time 13.7 days. This is the quantitative form of the Earnshaw remark of section 6.
+
+### 8.3 Polygons (Newtonian order)
+
+**BJ-C360 - Status: PROVED_HERE (Newtonian order).** Check `X4`.
+
+`N` equal masses `m` on a regular `N`-gon with a body of the other sheet at the centre are in equilibrium iff
+
+```text
+mu / m = sum_{k=1}^{N-1} 1 / (4 sin(pi k / N)) :   1/4 (N = 2),  1/sqrt(3) (N = 3),  1/4 + 1/sqrt(2) (N = 4),  1.376 (N = 5),  1.827 (N = 6).
+```
+
+These are not axisymmetric and are not exact solutions of section 1; they are the Newtonian members of the
+same family.
+
+### 8.4 Next
+
+1. Bending instability beyond Newtonian order: first place where the dynamical completion (architecture A,
+   with its field stress) would give a number that statics cannot.
+2. Exact axisymmetric analogue of 8.3: a ring of one sheet around a central body of the other.

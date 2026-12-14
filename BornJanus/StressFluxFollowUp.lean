@@ -188,4 +188,36 @@ theorem three_body_symmetric_regular (m Linv : ℝ) :
 theorem three_body_far_mass : (1 : ℝ) - 1 / 4 + 1 = 7 / 4 := by
   norm_num
 
+/-!
+## Fifth part (2026-12-14): spherical bodies and small oscillations
+
+Kernels of section 8 of
+`research/derivations/2026-12-09_exact_static_solutions_with_both_masses.md`.
+-/
+
+/-- Exact balance of three Schwarzschild-type bodies `(m, mu, m)`: with `w = 2 m mu` and
+`s = sqrt(L^2 - 3 m^2)`, the closed form `w = 2 m^2 - L^2 + L s` solves the balance equation
+`m mu^2 + (L^2 - 2 m^2) mu + m^3 - m L^2 / 4 = 0` (multiplied by `4 m`). -/
+theorem rod_balance_closed_form (m L s w : ℝ) (hs : s ^ 2 = L ^ 2 - 3 * m ^ 2)
+    (hw : w = 2 * m ^ 2 - L ^ 2 + L * s) :
+    w ^ 2 + 2 * (L ^ 2 - 2 * m ^ 2) * w + 4 * m ^ 4 - m ^ 2 * L ^ 2 = 0 := by
+  rw [hw]
+  linear_combination L ^ 2 * hs
+
+/-- Centre of mass at rest: outer bodies displaced by `u`, middle body (mass `m/4`) by `-8 u`. -/
+theorem centre_of_mass_condition (u : ℝ) : 2 * u + (1 / 4 : ℝ) * (-8 * u) = 0 := by
+  ring
+
+/-- Axial mode: restoring force `-36 u` on an outer body, so `omega^2 = 36 G m / L^3`. -/
+theorem axial_mode_frequency (u : ℝ) : -2 * (u - u) + 4 * (-8 * u - u) = -36 * u := by
+  ring
+
+/-- Bending mode: transverse force `+18 u` on an outer body, so `omega^2 = -18 G m / L^3`. -/
+theorem bending_mode_growth (u : ℝ) : -2 * (-8 * u - u) = 18 * u := by
+  ring
+
+/-- The dilation (outer bodies displaced by `-s` and `+s`) is neutral. -/
+theorem dilation_is_neutral (s : ℝ) : -2 * (s - (-s)) + 4 * (0 - (-s)) = 0 := by
+  ring
+
 end BornJanus
