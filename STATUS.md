@@ -64,7 +64,10 @@
 >    `sqrt(M/(M+a))` traverse le disque et ressort repoussée ; sa trajectoire prolongée est celle d'une
 >    particule de l'autre feuillet (BJ-C365 à BJ-C367). Voir
 >    `research/derivations/2026-12-14_two_sheet_cover_kerr_family.md` et
->    `research/derivations/2026-12-14_particle_through_the_kerr_disk.md`.
+>    `research/derivations/2026-12-14_particle_through_the_kerr_disk.md`. **Le passage ne survit pas pour un
+>    corps ordinaire** (NG-119) : le disque a pour rayon `a = J/(Mc) <= R` et se trouve dans la matière ; lu
+>    sur un seul feuillet, il équivaut à une couche de densité négative (BJ-C370). Voir
+>    `research/derivations/2026-12-14_kerr_door_and_real_bodies.md`.
 >
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),

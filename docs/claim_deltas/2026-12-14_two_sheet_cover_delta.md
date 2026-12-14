@@ -22,5 +22,20 @@ Checks: `research/scripts/kerr_disk_crossing.py`. Lean: seventh part of `BornJan
 | BJ-C367 | PROVED_HERE given BJ-C362 | The continued worldline is the worldline of a particle of the other sheet at the mirror point, with `V_- = M(r-2M)/((r-2M)^2+a^2)`; energy stays positive. |
 | BJ-C368 | CONJECTURE | Reading: exact counterpart of "matter passes to the other sheet and is expelled", with the stated limits. |
 
-Open: off-axis crossings; horizonless rotating bodies; double-Kerr; relation to the PT-symmetric wormhole
-papers of the programme.
+## Fourth part: real rotating bodies
+
+Source note: `research/derivations/2026-12-14_kerr_door_and_real_bodies.md`.
+Checks: `research/scripts/kerr_door_and_real_bodies.py`. Lean: eighth part of `BornJanus/StressFluxFollowUp.lean`.
+
+| ID | Status | Statement |
+|---|---|---|
+| BJ-C369 | PROVED_HERE + KNOWN_THEOREM | Kerr: `E = 1 + 2 Phi_c`, `Phi_c = -M/sqrt(w^2 + (z - i a)^2)`; `g_tt = -(1 + 2 Re Phi_c)` exactly; the two sheets are the two branches of the square root. |
+| BJ-C370 | PROVED_HERE (potential level) | One-sheet reading: the disk is a layer of surface density `-M a/(2 pi (a^2 - w^2)^(3/2))`; axis potential even instead of odd. |
+| BJ-C371 | CONJECTURE | Reading: the passage is equivalent to negative mass seen from one side; ordinary matter does not create it. |
+
+| ID | Status | Statement |
+|---|---|---|
+| NG-119 | PROVED_HERE (Newtonian kinematics) | `a = J/(Mc) = k (v_eq/c) R <= R`: for a body rotating slower than light the disk lies inside the matter, so there is no passage; the sheet of a particle is conserved. |
+
+Open: off-axis crossings; double-Kerr; rigorous relativistic size bound; relation to the PT-symmetric
+wormhole papers of the programme.

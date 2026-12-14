@@ -267,4 +267,26 @@ theorem crossing_speed (M a ainv : ℝ) (h : ainv * a = 1) :
 theorem mirror_reciprocity_static (r M : ℝ) : (r - 2 * M + 2 * M) * (r - 2 * M) = r * (r - 2 * M) := by
   ring
 
+/-!
+## Eighth part (2026-12-14): the Kerr door and real bodies
+
+Kernels of `research/derivations/2026-12-14_kerr_door_and_real_bodies.md`.
+-/
+
+/-- Real part of `w^2 + (z - i a)^2 = (r - i a c)^2` with `w^2 = (r^2 + a^2)(1 - c^2)`, `z = r c`. -/
+theorem appell_branch_identity (r a c : ℝ) :
+    (r ^ 2 + a ^ 2) * (1 - c ^ 2) + (r * c) ^ 2 - a ^ 2 = r ^ 2 - a ^ 2 * c ^ 2 := by
+  ring
+
+/-- The disk lies inside the body: with `I <= M R^2` and `w R <= c`, `J = I w <= M c R`,
+i.e. `a = J/(M c) <= R`. -/
+theorem ring_inside_body (M R I w c : ℝ) (hM : 0 ≤ M) (hR : 0 ≤ R) (hw : 0 ≤ w)
+    (hI : I ≤ M * R ^ 2) (hv : w * R ≤ c) : I * w ≤ M * c * R := by
+  have h1 : I * w ≤ M * R ^ 2 * w := mul_le_mul_of_nonneg_right hI hw
+  have h2 : M * R * (w * R) ≤ M * R * c := mul_le_mul_of_nonneg_left hv (mul_nonneg hM hR)
+  calc I * w ≤ M * R ^ 2 * w := h1
+    _ = M * R * (w * R) := by ring
+    _ ≤ M * R * c := h2
+    _ = M * c * R := by ring
+
 end BornJanus
