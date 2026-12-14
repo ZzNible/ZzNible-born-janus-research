@@ -1,6 +1,33 @@
 # Born–Janus Research
 
-Dépôt privé de recherche consacré à une possible complétion mathématique du programme Janus (Jean-Pierre Petit, Jean-Marie Souriau et collaborateurs), avec priorité à la falsification, au comptage des degrés de liberté et à la cohérence Hamiltonienne.
+## Start here / Commencer ici
+
+**English.** This repository studies what a mathematically consistent version of the Janus cosmological model
+(J.-P. Petit and collaborators) can and cannot be. The most readable entry point is the synthesis of the
+December 2026 pass: [`docs/SYNTHESIS_2026-12_external_pass.md`](docs/SYNTHESIS_2026-12_external_pass.md).
+It gives the results in plain words on its first page, then the derivations, the checks, the errors corrected
+along the way, and the open questions.
+
+**Français.** Ce dépôt étudie ce que peut être, et ce que ne peut pas être, une version mathématiquement
+cohérente du modèle cosmologique Janus (J.-P. Petit et collaborateurs). Le point d'entrée le plus lisible est la
+synthèse de la passe de décembre 2026 :
+[`docs/SYNTHESE_2026-12_passe_externe.md`](docs/SYNTHESE_2026-12_passe_externe.md).
+
+**Status / Statut.** Independent work, produced with AI assistance (OpenAI Codex for the notes of
+August-September 2026, Claude for the December 2026 pass). Not peer-reviewed. Not endorsed by J.-P. Petit or his
+collaborators. Every important claim carries a status (see below); claims marked `SOURCE_JANUS` report what the
+published papers say and must not be confused with results derived here. Corrections and criticism are welcome
+through issues.
+
+Travail indépendant, réalisé avec l'aide d'IA, non relu par des pairs, non approuvé par J.-P. Petit ni ses
+collaborateurs.
+
+**Reproduce / Reproduire.** `python3 research/scripts/<name>.py` (Python 3, sympy, mpmath, numpy) for the exact
+checks; `lake build` for the Lean kernels in `BornJanus/`.
+
+---
+
+Dépôt de recherche consacré à une possible complétion mathématique du programme Janus (Jean-Pierre Petit, Jean-Marie Souriau et collaborateurs), avec priorité à la falsification, au comptage des degrés de liberté et à la cohérence Hamiltonienne.
 
 ## Règle fondamentale
 
@@ -32,6 +59,8 @@ Commencer toute nouvelle passe par :
 6. `docs/architecture.md`
 
 ## Ligne de recherche actuelle
+
+État au 2026-09-11 ; pour l'état de décembre 2026, voir la synthèse citée en tête et `STATUS.md`.
 
 Le candidat le plus robuste est :
 
