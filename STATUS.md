@@ -1,5 +1,7 @@
 # STATUS — Born–Janus
 
+> **Synthèse lisible de la passe externe de décembre 2026 : `docs/SYNTHESE_2026-12_passe_externe.md`.**
+
 > **Passe externe 2026-12-08/09 (branche `research/static-reciprocity`, non fusionnée).**
 >
 > 1. **Clôture statique exacte (`PROVED_HERE`, calcul formel exact).** Sur les métriques statiques

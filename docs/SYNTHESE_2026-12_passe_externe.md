@@ -1,0 +1,346 @@
+# Complétion mathématique du modèle Janus : synthèse de la passe de décembre 2026
+
+Branche `research/static-reciprocity` (non fusionnée). Passe externe du 8 au 14 décembre 2026.
+Ce document rassemble les résultats des huit notes de la branche pour un lecteur qui ne les a pas suivies.
+Chaque énoncé porte son identifiant (`BJ-C…` pour un résultat, `NG-…` pour une impossibilité) et son statut ;
+la table de la section 11 renvoie aux notes et aux scripts.
+
+Statuts : `PROVED_HERE` (démontré ici et vérifié par calcul formel), `KNOWN_THEOREM` (résultat classique),
+`SOURCE_JANUS` (énoncé d'un article du programme Janus, tel que lu), `CONJECTURE`, `OPEN`.
+
+---
+
+## 1. En une page
+
+Le modèle Janus de J.-P. Petit décrit deux populations de matière, de masses opposées, qui n'interagissent que
+par la gravitation : les semblables s'attirent, les contraires se repoussent. Ses équations de champ couplées
+contiennent un « tenseur d'interaction » dont la forme générale n'est pas connue ; l'article publié fin
+novembre 2026 le déclare problème ouvert. La question traitée ici est : que peut être, et que ne peut pas
+être, une version mathématiquement cohérente de ces équations ?
+
+Résultats principaux, en langage courant (Alice et Chloé vivent sur notre feuillet, Bob sur l'autre) :
+
+1. **Pour des corps immobiles, il existe une règle exacte et locale.** La métrique de l'autre feuillet se
+   déduit de la nôtre par une opération simple (la réciprocité de Buchdahl). Elle donne le tenseur
+   d'interaction exact dans ce secteur, avec le signe de pression que Petit avait choisi, un terme
+   supplémentaire `6p` dans l'entrée d'énergie et un facteur qui est exactement le rapport des déterminants.
+2. **Ce signe de pression est imposé.** Si une barre tient Alice et Chloé écartées, l'autre feuillet doit
+   voir cette barre avec le même signe, parce que la force entre deux corps dépend du produit de leurs
+   masses, qui ne change pas quand les deux changent de signe.
+3. **Cette règle ne s'étend ni au mouvement ni à la rotation.** Elle n'est pas compatible avec la relativité
+   restreinte hors du cas immobile, et aucune règle locale du même type n'existe pour une source en rotation.
+4. **En chute libre, aucun tenseur construit sur la matière ne convient.** Il manque deux fois la force, et ce
+   manque doit se trouver dans le vide entre les corps. L'objet cherché est une tension du champ de gravité,
+   pas un tenseur de matière.
+5. **Des solutions exactes avec les deux types de masse existent.** La loi de forces de Janus y est exacte.
+   Deux masses `m` de notre feuillet et une masse `m/4` de l'autre, placée au milieu, sont en équilibre sans
+   aucun support.
+6. **Les « deux feuillets » existent déjà dans la relativité générale pour un astre en rotation idéal.** Le
+   second feuillet est la même solution lue en un point miroir. Mais pour un astre fait de matière ordinaire,
+   le passage entre feuillets est toujours enfoui dans la matière et n'existe pas.
+
+Ce que ces résultats ne sont pas : ils ne contiennent aucune prédiction observable, ne disent rien de la
+cosmologie ni du quantique, et n'ont été relus par personne d'extérieur.
+
+---
+
+## 2. Le problème de départ
+
+### 2.1 Ce que le programme Janus publie
+
+`SOURCE_JANUS` (articles lus par extraction automatique ; les équations y sont en partie illisibles).
+
+- [Petit, Margnat et Zejli 2024](https://doi.org/10.1140/epjc/s10052-024-13569-w) écrivent deux équations de
+  champ couplées, à constantes d'Einstein opposées, avec des termes croisés pondérés par la racine du rapport
+  des déterminants. Dans une étoile, le tenseur d'interaction a ses entrées de pression de signe retourné
+  (leur éq. 125 face à 117), le rapport des déterminants est pris voisin de 1 (éq. 126), et la seconde
+  équation d'équilibre (éq. 127) ne rejoint la première (éq. 120) que dans l'approximation newtonienne.
+- [Petit 2026](https://doi.org/10.4236/jmp.2026.1711064) écrit ce tenseur avec une fonction de pression
+  « à déterminer », redit que les deux équations d'équilibre ne coïncident que dans l'approximation
+  newtonienne, et déclare la forme générale non linéaire problème ouvert. En cosmologie homogène, la
+  conservation est exacte.
+
+### 2.2 Les objections
+
+- Critique de T. Damour (notes de 2019 et 2022, connues ici par le compte rendu qu'en donne Petit 2026) : le
+  second membre de la seconde équation doit être conservé, ce qui imposerait à une même matière de suivre les
+  géodésiques des deux métriques.
+- [Hohmann et Wohlfarth 2009](https://doi.org/10.1103/PhysRevD.80.104011) : aucune théorie à deux métriques,
+  à équations locales du second ordre, où chaque matière ne se couple qu'à sa métrique, ne donne des forces
+  exactement opposées dans la limite newtonienne.
+- [Luminet 2026](https://doi.org/10.48550/arXiv.2609.26834) (prépublication) liste sept manques : principe
+  d'action, degrés de liberté et fantôme, cohérence covariante, limite de champ faible et hypothèses du
+  théorème précédent, stabilité, observations, phénoménologie de Kerr.
+
+### 2.3 Trois lectures possibles
+
+| | Description | Statut dans ce dépôt |
+|---|---|---|
+| Option A | une seule métrique dynamique, lue de deux façons ; action à un graviton | architecture du dépôt |
+| Option B | réciprocité statique : exacte et locale, sans extension dynamique | étalon exact |
+| Option D | deux métriques dynamiques, deux termes d'Einstein-Hilbert | forme des articles de 2025-2026 |
+
+Conventions : `G = c = 1`, signature `(-+++)`, métriques statiques
+`g = -e^{2 psi} dt^2 + e^{-2 psi} ghat`, `sigma` = trace des contraintes spatiales (`3p` pour un fluide),
+`tau_ij = psi_i psi_j - ghat_ij |grad psi|^2 / 2`, `C = 2M/R`.
+
+---
+
+## 3. Résultat 1 : la règle exacte pour les corps immobiles
+
+`PROVED_HERE` (BJ-C322 à BJ-C327) ; la réciprocité elle-même est un `KNOWN_THEOREM` (Buchdahl 1954, cité de
+mémoire, non relu).
+
+Les équations d'Einstein statiques se réduisent à
+
+```text
+Lap psi = 4 pi e^{-2 psi} (rho + sigma) ,        Ghat_ij = 2 tau_ij + 8 pi T_ij .
+```
+
+La réciprocité `P : (psi, ghat) -> (-psi, ghat)`, soit `g_tt -> 1/g_tt` et `g_ij -> g_tt^2 g_ij`, envoie toute
+solution du vide sur une solution du vide. Avec sources, on a l'identité exacte
+
+```text
+G[P g]^t_t = e^{-4 psi} ( -G^t_t + 2 G^k_k ) ,        G[P g]^i_j = e^{-4 psi} G^i_j .
+```
+
+Conséquences :
+
+- **Système Janus statique exact**, à un seul potentiel lu avec deux signes :
+  `Lap psi = 4 pi [ e^{-2 psi}(rho_+ + sigma_+) - e^{2 psi}(rho_- + sigma_-) ]`,
+  `Ghat_ij = 2 tau_ij + 8 pi (T^+_ij + T^-_ij)`.
+- **Tenseur d'interaction exact** dans la notation de Petit :
+  `diag(rho c^2 + 6p, +p, +p, +p)` multiplié par `sqrt(|g|/|gbar|) = e^{-4 psi}`.
+- Paire de Schwarzschild `+M / -M`, les deux feuillets étant identifiés à rayon isotrope égal (rayons aréaux
+  `r` et `r - 2M`).
+- **Unicité** : `P` est la seule règle statique ultralocale à source croisée locale (BJ-C325).
+
+Comparaison avec le dossier publié (BJ-C328, BJ-C329, BJ-C346, BJ-C348 à BJ-C351) :
+
+| | Publié | Règle exacte locale |
+|---|---|---|
+| entrées de pression | signe retourné, puis fonction « à déterminer » | `+p`, démontré |
+| entrée d'énergie | `rho c^2` | `rho c^2 + 6p` |
+| facteur | voisin de 1 | `e^{-4 psi}` exactement |
+| seconde équation d'équilibre | accord newtonien seulement | identique à la première |
+
+Rapport des deux équations d'équilibre publiées pour une étoile de densité constante : `(1 - C)/(1 + C)` en
+surface, soit 0,999992 pour le Soleil et 0,43 pour `C = 0,4` (0,23 au centre).
+
+**Nuance importante (BJ-C349).** L'ansatz publié n'est pas incohérent dans le cas statique sphérique : sa
+fonction « à déterminer » existe toujours, c'est la pression de la solution intérieure de Schwarzschild de
+densité opposée. Le cadre publié est donc *sous-déterminé* dans ce secteur, et la réciprocité est une
+sélection parmi d'autres, la seule ultralocale. Les deux sélections donnent des géométries différentes pour
+l'autre feuillet : même masse `-M`, compacité `C` pour l'une et `C/(1 - C)` pour l'autre (BJ-C350). Sur la
+règle exacte, le facteur vaut `(1 + z)^4`, soit 81 au décalage `1 + z = 3` utilisé dans les articles de
+2025-2026 sur les trous noirs (BJ-C351).
+
+---
+
+## 4. Résultat 2 : ce que cette règle ne peut pas faire
+
+`PROVED_HERE`.
+
+- **NG-114.** `P` n'est pas la restriction d'une règle compatible avec les changements de repère en mouvement
+  (témoin : une métrique statique invariante par un boost).
+- **NG-112.** Au second ordre, aucune source croisée qui soit une fonction algébrique et covariante du tenseur
+  de matière n'est conservée (témoin : une boule de poussière).
+- **NG-117.** Aucune règle locale du même type n'existe pour une source en rotation. Dans le vide, le
+  partenaire d'un objet en rotation est donné par l'inversion d'Ernst : la paire de Kerr
+  `(M, a; r) -> (-M, a; r - 2M)` est exacte, avec `omega' = -(1 - 2M/r) omega` pour l'entraînement des
+  repères (BJ-C341).
+
+---
+
+## 5. Résultat 3 : le flux de contrainte et la chute libre
+
+`PROVED_HERE` au second ordre (NG-116, BJ-C342) et à l'ordre newtonien (NG-118).
+
+**Corps tenus par des supports.** Soit une règle qui agit sur la métrique spatiale par un facteur `c`
+(`c = -1` : tout change de signe ; `c = +1` : réciprocité). L'autre feuillet voit les contraintes de matière
+comme `c T_ij`, plus une contrainte de champ `W_c` qui ne dépend que des masses et de leurs positions, et qui
+doit porter le flux `(c - 1) F` autour de chaque corps (`F` = force sur ce corps). Deux façons de tenir les
+mêmes masses (une barre entre elles, ou deux câbles vers l'extérieur) ont le même `W_c` ; il ne peut pas être
+nul hors de la matière dans les deux cas, sauf si `c = +1`. Donc :
+
+- du vide de l'autre côté, pour toute façon de tenir les corps, impose le signe de la réciprocité, qui est
+  celui du retournement de pression publié ;
+- avec la règle covariante (`c = -1`), l'autre feuillet voit nécessairement un halo de contrainte de champ
+  autour des systèmes non sphériques. Sa taille relative est de l'ordre de `GM/(r c^2)`, soit `10^-8` à la
+  distance Terre-Soleil.
+
+**Chute libre.** Pour de la poussière en chute libre, la source vue par l'autre feuillet a la densité `-rho`,
+une quantité de mouvement `a rho v` et une contrainte `b rho v v + W`. La conservation donne
+
+```text
+continuité :              (1 + a) div(rho v) = 0 ,
+quantité de mouvement :   (b - a) div(rho v v) + (1 - a) rho grad Phi + div W = 0 .
+```
+
+La première exige `a = -1`, la seconde exigerait `a = +1` si `W` était nul. Il reste
+`div W = -2 rho grad Phi` : `W` porte le flux `2F` autour de chaque corps et n'est pas nul dans le vide entre
+deux corps. C'est la partie de l'objection de Damour à laquelle la réponse publiée (chaque espèce suit sa
+métrique) ne touche pas, et c'est exactement la contrainte de champ que contient l'option A.
+
+---
+
+## 6. Résultat 4 : solutions exactes avec les deux types de masse
+
+`PROVED_HERE` (BJ-C354 à BJ-C360).
+
+- Le système statique exact admet toute la classe de Weyl avec des sources **signées** : un corps de masse
+  propre `m` entre dans le potentiel commun comme `-m/r` s'il est sur notre feuillet, `+m/r` sinon. Les deux
+  feuillets sont des métriques du vide exactes ; chacun voit ses corps comme positifs.
+- Sur l'axe, le défaut conique entre deux corps vaut `-4` fois la somme des `q_i q_j / d_ij^2` sur les paires
+  séparées. Deux corps du même feuillet demandent une barre (ils s'attirent), deux corps de feuillets
+  différents une corde (ils se repoussent). **La loi de forces de Janus est exacte** dans cette classe.
+- **Équilibre sans support.** Impossible à deux corps. À trois corps alignés, possible si et seulement si les
+  signes alternent ; cas symétrique : deux masses `m` distantes de `L` et une masse `m/4` de l'autre feuillet
+  au milieu. L'axe est régulier partout. Vu de loin : masse `7m/4` pour un feuillet, `-7m/4` pour l'autre.
+- Pour des corps sphériques, correction exacte : `mu = [2m^2 - L^2 + L sqrt(L^2 - 3m^2)] / (2m)`
+  `= m/4 - (9/16) m^3/L^2 - ...`.
+- À l'ordre newtonien, cet équilibre a un mode stable le long de l'axe (`omega^2 = 36 G m/L^3`), un mode
+  instable sur le côté (`omega^2 = -18 G m/L^3`) et une dilatation neutre. Pour une masse solaire et
+  `L` = 1 unité astronomique : période 61 jours, temps de croissance 14 jours.
+- Pour ces équilibres sans support, les options A et B coïncident au second ordre (BJ-C357) : c'est un cas
+  test indépendant de l'architecture.
+
+---
+
+## 7. Résultat 5 : les deux feuillets dans la famille de Kerr
+
+`PROVED_HERE` ; les briques (potentiel d'Ernst de Kerr, région de masse négative, source en disque) sont des
+`KNOWN_THEOREM` cités de mémoire, non relus.
+
+- **BJ-C361, BJ-C362.** Pour Schwarzschild et Kerr, le second feuillet n'est pas une nouvelle métrique :
+  `g_-(t, r, theta, phi) = g_Kerr(M, a)(t, 2M - r, pi - theta, phi)`. La règle de Janus est la réflexion
+  `(r - M, cos theta) -> -(r - M, cos theta)`. Elle laisse les coordonnées de Weyl inchangées : l'espace
+  complet recouvre deux fois le demi-plan de Weyl, et les deux antécédents d'un point sont partenaires. Le
+  miroir de notre extérieur est la région `r < 0`, au-delà de l'anneau, où la masse apparaît négative.
+- **BJ-C363.** Pour Schwarzschild, en rayon isotrope, deux involutions commutent : `rho -> -rho` change le
+  signe de la masse ; `rho -> M^2/(4 rho)` (le pont d'Einstein-Rosen) change le sens du temps sans changer la
+  masse. Inverser le temps ne suffit donc pas à inverser la masse gravitationnelle.
+- **BJ-C365 à BJ-C367.** Sur l'axe de Kerr, le mouvement obéit au potentiel exact
+  `V(r) = -M r / (r^2 + a^2)`, impair : un creux de notre côté, une bosse de même taille de l'autre. Une
+  particule traverse le disque et ressort repoussée si sa vitesse à l'infini vaut au moins
+  `sqrt(M/(M + a))` fois celle de la lumière. Sa trajectoire prolongée est celle d'une particule de l'autre
+  feuillet ; son énergie reste positive.
+- **BJ-C369, BJ-C370.** Le champ de Kerr est le potentiel newtonien décalé dans le complexe ; les deux
+  feuillets sont les deux branches d'une racine carrée. Lu sur un seul feuillet, le disque est une couche de
+  densité négative `-M a / (2 pi (a^2 - w^2)^(3/2))`.
+- **NG-119.** Le disque a pour rayon `a = J/(M c)`, toujours inférieur au rayon d'un corps qui tourne moins
+  vite que la lumière (Terre : 3,3 m ; Soleil : 320 m ; pulsar milliseconde : 0,7 km). Il est donc dans la
+  matière, où il n'y a qu'un feuillet. **Le passage n'existe pas pour un corps ordinaire** ; établi avec la
+  cinématique newtonienne, conjectural en relativité générale complète.
+
+---
+
+## 8. La classe covariante à un graviton (option A)
+
+`PROVED_HERE` au second ordre, formel (BJ-C333 à BJ-C337, BJ-C343) ; `OPEN` pour la causalité (BJ-C344).
+
+- Exiger la relativité générale exacte dans chaque secteur pur équivaut à une symétrie cachée de l'action
+  d'Einstein-Hilbert sous la règle de lecture. Seule une partie du second ordre de cette règle est fixée ; le
+  reste (la « classe hook ») est libre.
+- Cette exigence est incompatible avec une règle de lecture locale (NG-113) : la lecture est nécessairement
+  non locale au second ordre.
+- La source vue par l'autre feuillet contient la contrainte du champ :
+  `E[g_-] = T + (4/3) V(s,s) + 2 V(s,f) - (2/3)(P_T - 1) V(s,s)`. La section 5 montre que ce terme est
+  nécessaire.
+- Pour le rayonnement, la règle canonique avec la fonction de Green symétrique en temps est le « deck
+  cross-Møller » des notes d'août 2026 : une onde entrante `f` chez nous correspond à une onde sortante `-f`
+  chez eux.
+- Question ouverte : avec de la matière qui rayonne sur l'autre feuillet, la lecture au second ordre est soit
+  retardée d'un côté et avancée de l'autre, soit symétrique en temps.
+
+---
+
+## 9. Position face au dossier publié
+
+Face au théorème de Hohmann et Wohlfarth (BJ-C352) : des forces exactement opposées exigent une matrice de
+mélange singulière, c'est-à-dire un seul potentiel lu avec deux signes. L'option A l'obtient en abandonnant
+« deux équations de champ » ; l'option B aussi, en statique seulement ; le système publié l'obtient par une
+matrice de sources singulière et non diagonale, que des actions de matière couplées chacune à sa métrique ne
+produisent pas.
+
+Face aux sept points de la revue de Luminet :
+
+| Point | État |
+|---|---|
+| principe d'action | option A : une action ; option B : action réduite en statique ; système publié : non établi ici |
+| degrés de liberté, fantôme | option A : un graviton ; non traité pour deux métriques |
+| identités de Bianchi | option A : par construction ; option B : exact en statique ; matière en chute libre : NG-118 |
+| champ faible, théorème d'exclusion | BJ-C352 |
+| stabilité | non traité (sauf l'équilibre à trois corps, newtonien) |
+| observations | non traité |
+| Kerr | paire exacte dans le vide ; pas de règle locale avec source ; passage inexistant pour un corps ordinaire |
+
+---
+
+## 10. Fiabilité et limites
+
+**Ce qui est vérifié, et comment.**
+
+- Douze scripts de calcul formel exact (`research/scripts/`), tous relancés le 2026-12-14 : tous se terminent
+  sans erreur. Trois lignes y affichent `False` ; ce sont des témoins négatifs attendus (non-invariance par
+  boost de NG-114, une règle concurrente écartée pour l'unicité, et le contrôle de jauge de `mu`).
+- 60 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45),
+  compilés par l'intégration continue. **Ils ne couvrent que les noyaux algébriques.** Les énoncés
+  différentiels (réduction des équations d'Einstein, quadrature de Weyl, intégrales de flux) sont vérifiés par
+  les scripts, pas par Lean. Les raisonnements de physique (sections 5 et 7) ne sont vérifiés par aucun des
+  deux au-delà de leurs identités.
+
+**Erreurs commises en route, corrigées et tracées.**
+
+1. Une comparaison du paramètre `mu` avec les tests du système solaire, annoncée avant vérification des jauges
+   (réfutée, BJ-C311).
+2. L'affirmation que l'exigence de la section 8 « sélectionne `mu` » (réfutée, NG-115).
+3. Une phrase fausse sur les décalages compensés et un terme manquant dans la formule de la section 8 : la
+   contrainte de champ n'est pas conservée dans la matière (BJ-C340).
+4. La présentation de la règle exacte comme « le » tenseur manquant, alors que l'ansatz publié se ferme aussi
+   exactement en statique sphérique (BJ-C349).
+
+**Limites générales.**
+
+- Aucune relecture extérieure.
+- Aucune prédiction observable ; rien sur la cosmologie, le quantique, la formation des structures.
+- Les sections 5, 6 (oscillations) et 8 sont au second ordre ou à l'ordre newtonien.
+- Les articles sources ont été lus par extraction automatique ; plusieurs résultats classiques sont cités de
+  mémoire. Toute formule attribuée à un article est à vérifier dans l'article.
+- Les solutions de la section 6 utilisent des corps ponctuels idéalisés ; celles de la section 7, la solution
+  du vide idéale et éternelle.
+
+---
+
+## 11. Table des énoncés
+
+| Énoncés | Sujet | Note (`research/derivations/`) | Script (`research/scripts/`) |
+|---|---|---|---|
+| BJ-C322 à C339, NG-112 à 115 | réciprocité, non-extension, classe covariante | `2026-12-09_static_reciprocal_deck_…` | `static_reciprocity_checks.py`, `covariant_no_go_checks.py`, `sgr_toy_selector.py` |
+| BJ-C340 à C347, NG-116, NG-117 | flux de contrainte, rotation, cross-Møller | `2026-12-09_followup_stress_flux_…` | `followup_checks.py` |
+| BJ-C348 à C353, NG-118 | ansatz publié, chute libre, théorème d'exclusion | `2026-12-09_published_ansatz_…` | `published_ansatz_checks.py` |
+| BJ-C354 à C360 | solutions exactes, équilibre à trois corps | `2026-12-09_exact_static_solutions_…` | `exact_static_janus_solutions.py`, `equilibrium_extensions.py` |
+| BJ-C361 à C364 | deux feuillets dans Kerr | `2026-12-14_two_sheet_cover_…` | `kerr_two_sheet_cover.py` |
+| BJ-C365 à C368 | particule à travers le disque | `2026-12-14_particle_through_…` | `kerr_disk_crossing.py` |
+| BJ-C369 à C371, NG-119 | corps réels en rotation | `2026-12-14_kerr_door_and_real_bodies.md` | `kerr_door_and_real_bodies.py` |
+
+Revue des publications de 2025-2026 : `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
+Deltas d'énoncés : `docs/claim_deltas/2026-12-0*` et `2026-12-14_*`. État courant : `STATUS.md`.
+
+Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, numpy) ; `lake build` pour Lean.
+
+---
+
+## 12. Questions ouvertes, par ordre
+
+1. **Théorie avec mouvement.** Causalité de la lecture au second ordre (BJ-C344) ; calcul explicite de la
+   contrainte de champ pour deux corps, en équilibre puis en chute libre ; instabilité de l'équilibre à trois
+   corps au-delà de l'ordre newtonien. C'est la seule question dont la réponse changerait l'ensemble.
+2. **Règle de sélection en statique.** Quelle exigence physique départage la réciprocité et l'ansatz à rayon
+   aréal égal ?
+3. **Choix d'architecture.** Covariance avec halo (A) ou vide propre sans covariance (B) : décision du
+   mainteneur, à inscrire dans `docs/architecture.md`.
+4. **Temps inversé et énergie négative.** Situer les articles du programme sur les trous de ver à symétrie PT
+   par rapport à BJ-C363.
+5. **Masses négatives dans les grands vides.** Simulations à N corps avec la loi newtonienne à deux feuillets.
+6. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.
