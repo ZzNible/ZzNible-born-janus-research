@@ -5,6 +5,12 @@ Ce document rassemble les résultats des huit notes de la branche pour un lecteu
 Chaque énoncé porte son identifiant (`BJ-C…` pour un résultat, `NG-…` pour une impossibilité) et son statut ;
 la table de la section 11 renvoie aux notes et aux scripts.
 
+Version anglaise : `docs/SYNTHESIS_2026-12_external_pass.md`.
+
+**Avertissement.** Ce travail a été produit avec l'aide d'IA (les notes antérieures du dépôt avec OpenAI
+Codex, cette passe avec Claude). Il n'a pas été relu par des pairs. Il est indépendant de J.-P. Petit et
+de ses collaborateurs, et n'est pas approuvé par eux.
+
 Statuts : `PROVED_HERE` (démontré ici et vérifié par calcul formel), `KNOWN_THEOREM` (résultat classique),
 `SOURCE_JANUS` (énoncé d'un article du programme Janus, tel que lu), `CONJECTURE`, `OPEN`.
 

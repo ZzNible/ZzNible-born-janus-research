@@ -1,6 +1,7 @@
 # STATUS — Born–Janus
 
-> **Synthèse lisible de la passe externe de décembre 2026 : `docs/SYNTHESE_2026-12_passe_externe.md`.**
+> **Synthèse lisible de la passe externe de décembre 2026 : `docs/SYNTHESE_2026-12_passe_externe.md`
+> (anglais : `docs/SYNTHESIS_2026-12_external_pass.md`).**
 
 > **Passe externe 2026-12-08/09 (branche `research/static-reciprocity`, non fusionnée).**
 >
