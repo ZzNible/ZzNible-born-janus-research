@@ -39,3 +39,19 @@ Checks: `research/scripts/kerr_door_and_real_bodies.py`. Lean: eighth part of `B
 
 Open: off-axis crossings; double-Kerr; rigorous relativistic size bound; relation to the PT-symmetric
 wormhole papers of the programme.
+
+## Fifth part: the Janus void
+
+Source note: `research/derivations/2026-12-14_janus_void_exact_equilibrium_and_lensing.md`.
+Checks: `research/scripts/janus_void.py`. Lean: ninth part of `BornJanus/StressFluxFollowUp.lean`.
+
+| ID | Status | Statement |
+|---|---|---|
+| BJ-C372 | PROVED_HERE | Thin dust shell of our matter around a body of the other sheet, exact static equilibrium: `m_out = mu R/(R + 2mu)`, `M_p = 2mu sqrt(R/(R+2mu))`; Newtonian ratio 2 to 1; minus body's own mass `mu R^2/(R+2mu)^2`. |
+| BJ-C373 | PROVED_HERE | Exact shell motion `Rdot^2 = E(1 - R/R_t)^2`, `E = mu^2/(R(R+2mu))`; unstable, rate `M_p/(2R^2)` (about `g/c`), negligible for voids. |
+| BJ-C374 | PROVED_HERE (thin lens) | Seen from our sheet: umbra of radius `beta_u` (about `2 theta_E`) behind a compact negative centre; `Delta Sigma = -mu/(pi xi^2)` inside, `+mu/(pi xi^2)` outside the wall. |
+| BJ-C375 | PROVED_HERE (weak field) | Lensing degeneracy: negative mass of the other sheet = deficit of our matter. Stacked void lensing locates the negative mass (compact: `1/xi^2` cusp; spread: cored, maximum at its edge) but cannot confirm or refute the picture by sign or amplitude. |
+| BJ-C376 | CONJECTURE (order of magnitude) | With baryons only and the usual reading of void lensing, the walls are 4 to 8 times too light for static equilibrium: Janus voids must expand. |
+
+Open: fit of measured void-lensing profiles; expanding Janus void; umbra statistics.
+

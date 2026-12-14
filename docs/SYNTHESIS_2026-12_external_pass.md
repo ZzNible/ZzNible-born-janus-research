@@ -331,7 +331,23 @@ To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath,
 
 ---
 
-## 12. Open questions, in order
+## 12. Addendum (2026-12-14): the Janus void
+
+`PROVED_HERE` unless stated (BJ-C372 to BJ-C376; note `research/derivations/2026-12-14_janus_void_exact_equilibrium_and_lensing.md`).
+
+- A thin shell of ordinary dust around a body of the other sheet is in exact static equilibrium: Newtonian
+  ratio 2 to 1 (shell mass `2 mu` around a negative mass `mu`), exact relation `m_out = mu R/(R + 2 mu)`.
+- The equilibrium is unstable, but the e-folding time is thousands of Gyr for void scales.
+- Seen from our sheet, a compact negative centre dims and hides background sources (an "umbra" of about twice
+  the Einstein angle, about 2 arcmin for `10^15` solar masses at 1 Gpc).
+- For weak lensing, negative mass of the other sheet is indistinguishable from a deficit of our matter: void
+  lensing locates the negative mass but cannot confirm or refute the picture by sign or amplitude. Published
+  void-lensing profiles are described as cored, which in the Janus reading points to negative mass filling the
+  void rather than a compact conglomerate.
+- `CONJECTURE`, order of magnitude: with baryons only, the walls are 4 to 8 times too light for static
+  equilibrium, so Janus voids must expand.
+
+## 13. Open questions, in order
 
 1. **Theory with motion.** Causality of the second-order readout (BJ-C344); explicit field stress for two
    bodies, in equilibrium and then in free fall; instability of the three-body equilibrium beyond Newtonian

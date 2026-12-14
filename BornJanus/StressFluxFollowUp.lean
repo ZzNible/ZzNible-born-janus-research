@@ -289,4 +289,41 @@ theorem ring_inside_body (M R I w c : ℝ) (hM : 0 ≤ M) (hR : 0 ≤ R) (hw : 0
     _ ≤ M * R * c := h2
     _ = M * c * R := by ring
 
+/-!
+## Ninth part (2026-12-14): the Janus void
+
+Kernels of `research/derivations/2026-12-14_janus_void_exact_equilibrium_and_lensing.md`.
+-/
+
+/-- The squared dust condition factorises: `(1-x)^2 (1-2y) - (1-y)^2 (1-2x) = (x-y)(x+y-2xy)`. -/
+theorem dust_shell_factorisation (x y : ℝ) :
+    (1 - x) ^ 2 * (1 - 2 * y) - (1 - y) ^ 2 * (1 - 2 * x) = (x - y) * (x + y - 2 * x * y) := by
+  ring
+
+/-- `m_in = -mu`, `m_out = mu R/(R + 2 mu)` solves `x + y = 2xy` (cleared of denominators,
+`y (R + 2 mu) = mu`, `x R = -mu` in units where the shell radius is `R`). -/
+theorem dust_shell_solution (mu R : ℝ) :
+    -mu * (R + 2 * mu) + mu * R = 2 * (-mu) * mu := by
+  ring
+
+/-- `m_out^2 = mu * mu_own` with `m_out (R + 2 mu) = mu R` and `mu_own (R + 2 mu)^2 = mu R^2`. -/
+theorem own_mass_relation (mu R mout muown : ℝ) (h1 : mout * (R + 2 * mu) = mu * R)
+    (h2 : muown * (R + 2 * mu) ^ 2 = mu * R ^ 2) :
+    (mout ^ 2 - mu * muown) * (R + 2 * mu) ^ 2 = 0 := by
+  linear_combination (mout * (R + 2 * mu) + mu * R) * h1 - mu * h2
+
+/-- Shell motion: `E + s u + k u^2 = E (1 - R u)^2` with `u = 1/R_t`, `s = -2 E R`, `k = E R^2`. -/
+theorem shell_motion_closed_form (E R u : ℝ) :
+    E + (-2 * E * R) * u + (E * R ^ 2) * u ^ 2 = E * (1 - R * u) ^ 2 := by
+  ring
+
+/-- Negative point lens, `beta = theta + 1/theta`: `theta (beta - 2) = (theta - 1)^2 >= 0`,
+so no image with `0 < theta` has `beta < 2` (the umbra). -/
+theorem negative_point_lens_umbra (t : ℝ) (ht : 0 < t) : 2 ≤ t + 1 / t := by
+  have h1 : t * (1 / t) = 1 := mul_one_div_cancel ht.ne'
+  by_contra hlt
+  push_neg at hlt
+  have h2 : t * (t + 1 / t) < t * 2 := mul_lt_mul_of_pos_left hlt ht
+  nlinarith [sq_nonneg (t - 1), h1, h2]
+
 end BornJanus

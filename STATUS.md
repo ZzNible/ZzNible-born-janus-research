@@ -72,6 +72,12 @@
 >    sur un seul feuillet, il équivaut à une couche de densité négative (BJ-C370). Voir
 >    `research/derivations/2026-12-14_kerr_door_and_real_bodies.md`.
 >
+> 9. **2026-12-14 : le vide de Janus.** Équilibre statique exact d'une coquille de poussière ordinaire autour
+>    d'une masse négative (rapport 2 à 1, `m_out = mu R/(R + 2mu)`), instable mais sur des milliers de Gyr ;
+>    ombre de lentille derrière un centre négatif compact ; dégénérescence masse négative / déficit pour la
+>    lentille faible ; avec les seuls baryons, les parois sont trop légères et les vides doivent s'étendre
+>    (BJ-C372 à BJ-C376). Voir `research/derivations/2026-12-14_janus_void_exact_equilibrium_and_lensing.md`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,

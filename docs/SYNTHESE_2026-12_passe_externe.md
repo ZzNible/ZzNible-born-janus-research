@@ -337,7 +337,25 @@ Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, n
 
 ---
 
-## 12. Questions ouvertes, par ordre
+## 12. Addendum (2026-12-14) : le vide de Janus
+
+`PROVED_HERE` sauf mention (BJ-C372 à BJ-C376 ; note `research/derivations/2026-12-14_janus_void_exact_equilibrium_and_lensing.md`).
+
+- Une coquille mince de poussière ordinaire autour d'un corps de l'autre feuillet est en équilibre statique
+  exact : rapport newtonien de 2 à 1 (coquille de masse `2 mu` autour d'une masse négative `mu`), relation
+  exacte `m_out = mu R/(R + 2 mu)`.
+- L'équilibre est instable, mais le temps de croissance se compte en milliers de milliards d'années pour des
+  vides.
+- Vu de notre feuillet, un centre négatif compact assombrit et cache les sources d'arrière-plan (une « ombre »
+  d'environ deux fois l'angle d'Einstein, soit environ 2 minutes d'arc pour `10^15` masses solaires à 1 Gpc).
+- En lentille faible, une masse négative de l'autre feuillet est indiscernable d'un déficit de notre matière :
+  la lentille des vides localise la masse négative mais ne peut ni confirmer ni réfuter l'image par son signe
+  ou son amplitude. Les profils publiés sont décrits comme ayant un cœur aplati, ce qui, lu avec Janus, indique
+  une masse négative qui remplit le vide plutôt qu'un conglomérat compact.
+- `CONJECTURE`, ordre de grandeur : avec les seuls baryons, les parois sont 4 à 8 fois trop légères pour
+  l'équilibre statique ; les vides de Janus doivent donc s'étendre.
+
+## 13. Questions ouvertes, par ordre
 
 1. **Théorie avec mouvement.** Causalité de la lecture au second ordre (BJ-C344) ; calcul explicite de la
    contrainte de champ pour deux corps, en équilibre puis en chute libre ; instabilité de l'équilibre à trois
