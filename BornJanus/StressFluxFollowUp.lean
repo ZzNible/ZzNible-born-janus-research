@@ -220,4 +220,31 @@ theorem bending_mode_growth (u : ℝ) : -2 * (-8 * u - u) = 18 * u := by
 theorem dilation_is_neutral (s : ℝ) : -2 * (s - (-s)) + 4 * (0 - (-s)) = 0 := by
   ring
 
+/-!
+## Sixth part (2026-12-14): two-sheet cover in the Kerr family
+
+Kernels of `research/derivations/2026-12-14_two_sheet_cover_kerr_family.md`.
+-/
+
+/-- `Delta` is invariant under the reflection `r -> 2M - r`. -/
+theorem kerr_reflection_delta (r M a : ℝ) :
+    (2 * M - r) ^ 2 - 2 * M * (2 * M - r) + a ^ 2 = r ^ 2 - 2 * M * r + a ^ 2 := by
+  ring
+
+/-- The Weyl coordinate `z = (r - M) cos theta` is invariant (`c = cos theta -> -c`). -/
+theorem kerr_reflection_weyl_z (r M c : ℝ) : (2 * M - r - M) * (-c) = (r - M) * c := by
+  ring
+
+/-- Real part of `xi -> -xi`. -/
+theorem kerr_reflection_xi (r M : ℝ) : (2 * M - r) - M = -(r - M) := by
+  ring
+
+/-- `Sigma` of the Janus partner equals `Sigma` at the mirror point (`A = a^2 cos^2 theta`). -/
+theorem kerr_sigma_partner (r M A : ℝ) : (r - 2 * M) ^ 2 + A = (2 * M - r) ^ 2 + A := by
+  ring
+
+/-- Isotropic Schwarzschild, `u = 1/rho`: the reflection `u -> -u` swaps `psi` and `chi`. -/
+theorem isotropic_reflection_swaps (M u : ℝ) : 1 + M / 2 * (-u) = 1 - M / 2 * u := by
+  ring
+
 end BornJanus

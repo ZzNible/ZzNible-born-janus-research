@@ -55,6 +55,13 @@
 >    stable (`omega^2 = 36 G m/L^3`) et un mode de flexion instable (`-18`), BJ-C359 ; famille de polygones
 >    (BJ-C360). Voir `research/derivations/2026-12-09_exact_static_solutions_with_both_masses.md`.
 >
+> 8. **2026-12-14 : revêtement à deux feuillets dans la famille de Kerr (`PROVED_HERE`).** Pour Schwarzschild
+>    et Kerr, le second feuillet est la même solution lue au point miroir `(2M - r, pi - theta)` ; le deck
+>    de Janus (inversion d'Ernst) est `xi -> -xi` et laisse les coordonnées de Weyl inchangées ; le miroir de
+>    notre extérieur est le feuillet `r < 0` de masse `-M` (BJ-C361, BJ-C362). En Schwarzschild, inversion de
+>    masse et inversion du temps sont deux involutions distinctes qui commutent (BJ-C363). Voir
+>    `research/derivations/2026-12-14_two_sheet_cover_kerr_family.md`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,
