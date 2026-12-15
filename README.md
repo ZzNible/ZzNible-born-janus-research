@@ -22,8 +22,8 @@ through issues.
 Travail indépendant, réalisé avec l'aide d'IA, non relu par des pairs, non approuvé par J.-P. Petit ni ses
 collaborateurs.
 
-**Reproduce / Reproduire.** `python3 research/scripts/<name>.py` (Python 3, sympy, mpmath, numpy) for the exact
-checks; `lake build` for the Lean kernels in `BornJanus/`.
+**Reproduce / Reproduire.** `python3 research/scripts/<name>.py` (Python 3, sympy, mpmath, numpy, scipy;
+matplotlib for the figures) for the checks; `lake build` for the Lean kernels in `BornJanus/`.
 
 **Licence.** Public domain: the contents of this repository are dedicated to the public domain under
 [CC0 1.0](LICENSE). You may copy, modify and reuse them for any purpose, without permission and without

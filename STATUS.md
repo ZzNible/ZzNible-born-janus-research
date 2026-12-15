@@ -84,6 +84,17 @@
 >    déficit de lentille doit remplir une boule d'au moins un tiers du rayon, ou être décalé d'au moins 0,16 rayon
 >    (BJ-C377 à BJ-C380). Voir `research/derivations/2026-12-15_void_lensing_bound_on_compact_negative_mass.md`.
 >
+> 11. **2026-12-15 : la masse négative ne remplace pas la matière noire (NG-120).** Le flux de gravité à travers
+>    une surface fermée mesure notre matière intérieure moins celle de l'autre feuillet (Gauss) ; version exacte
+>    statique : masse de Komar = Tolman(+) - Tolman(-), et `M_K[g_-] = -M_K[g_+]` pour toute surface (BJ-C381 à
+>    BJ-C383). Une marée extérieure gonfle une masse viriel au plus d'un facteur 3 (optimal ; 1,34 pour une masse
+>    ponctuelle, 1,37 pour des baryons comme ceux de la Voie lactée ; 1 pour des traceurs répartis sur toutes les
+>    directions) (BJ-C384). Dans un disque, la poussée vers l'intérieur se paie par une poussée hors du plan
+>    (BJ-C385). Avec `q0 = -0,087` (Petit), la densité négative moyenne ressentie vaut 0,22 fois la densité
+>    critique (BJ-C386, BJ-C387). La Voie lactée demande 6,6 fois sa masse visible, les amas 7 à 10 (BJ-C388).
+>    Voir `research/derivations/2026-12-15_negative_mass_cannot_replace_dark_matter.md` et
+>    `BornJanus/ConfinementBounds.lean`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,

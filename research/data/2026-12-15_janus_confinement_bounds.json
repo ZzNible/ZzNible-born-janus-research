@@ -1,0 +1,114 @@
+{
+ "checks": {
+  "P1 exact solution": true,
+  "F1 flux theorem": true,
+  "K1 Komar = n^r N' x area/4pi": true,
+  "K1 Schwarzschild sanity": true,
+  "K2 Janus static Komar": true,
+  "V1 tidal algebra": true,
+  "V2 point-mass sharp bound": true,
+  "V3 general bound is sharp": true,
+  "V4 Milky-Way-like baryons": true,
+  "V5 orbit test": true,
+  "L1 ball cavity Delta Sigma": true,
+  "O1 data exceed every Janus ceiling": true,
+  "D1 midplane identity": true,
+  "D2 ring identity and budget": true
+ },
+ "Omega_b": 0.049301692328524445,
+ "q0": -0.087,
+ "Omega_eff": -0.174,
+ "Omega_neg_felt": 0.22330169232852443,
+ "Omega_neg_felt_err": 0.03,
+ "rho_c0_Msun_Mpc3": 125928625423.63391,
+ "rho_neg_Msun_Mpc3": 28120075169.702297,
+ "F1_max_abs_error": 1.770767461550804e-07,
+ "V1_max_T_ratio": 0.999997248559335,
+ "V1_max_eps_random": 0.816421269466627,
+ "V2_rho_star": 0.5535737822176664,
+ "V2_f_star": 0.3392786533470007,
+ "V2_bruteforce_max": 0.3392509960204709,
+ "V3_harmonic_core_needle": [
+  1.0,
+  1.8,
+  1.98,
+  1.998
+ ],
+ "V4_hernquist_a2": 0.35258032955784463,
+ "V4_hernquist_a5": 0.3711813793890889,
+ "V5_isotropic_A": {
+  "Mvir_over_M": 0.9907430100084937,
+  "one_plus_Wext_over_Wself": 0.9907130069372317,
+  "virial_residual": -3.859221875157158e-05,
+  "max_rel_energy_drift": 0.017342860548203887,
+  "escaped": 0
+ },
+ "V5_isotropic_B": {
+  "Mvir_over_M": 0.9957194229134773,
+  "one_plus_Wext_over_Wself": 0.9957310063892166,
+  "virial_residual": -4.2768561461988435e-05,
+  "max_rel_energy_drift": 0.0030065815337717043,
+  "escaped": 0
+ },
+ "V5_needle": {
+  "Mvir_over_M": 1.0355711442764688,
+  "one_plus_Wext_over_Wself": 1.0359463116473446,
+  "virial_residual": -0.00016842130679166746,
+  "max_rel_energy_drift": 0.021308675361116185,
+  "escaped": 0
+ },
+ "O1_MW_needed": {
+  "realistic": 6.58307210031348,
+  "generous": 3.9069767441860463,
+  "generous_minus_1sigma": 3.3488372093023258
+ },
+ "O1_MW_mean_density_over_rhoc": 12919.47694835419,
+ "O1_cluster_fb": 0.1454730438430879,
+ "O1_cluster_ratio_xray": 6.874125773285074,
+ "O1_cluster_ratio_wl": 9.991461879774818,
+ "L1_cavity_contrast_over_rhoc_z01": 0.2499815403637054,
+ "L1_cavity_fraction_r500": 0.0004999630807274108,
+ "L1_annulus_bias_mass": 4800000000000000.0,
+ "L1_annulus_bias_sea_radius_Mpc": 34.41216925222478,
+ "ceilings": {
+  "isotropic": 1.0,
+  "point_like": 1.3392786533470007,
+  "milky_way_like": 1.371181379389089,
+  "absolute": 3.0
+ },
+ "D2_needed_dv2": 38784.40865822784,
+ "D2_ring": [
+  {
+   "ring_radius_kpc": 50.0,
+   "felt_negative_mass": 490971778749.84784,
+   "phi_zz": -139.08908977241867,
+   "identity": -139.0890801228322,
+   "sea_radius_Mpc": 1.6093499132736053,
+   "ratio_to_baryon_vertical": 31.239445639728043
+  },
+  {
+   "ring_radius_kpc": 60.0,
+   "felt_negative_mass": 1327446150609.9043,
+   "phi_zz": -91.52754026680955,
+   "identity": -91.52750732534014,
+   "sea_radius_Mpc": 2.242008605870205,
+   "ratio_to_baryon_vertical": 20.55710928428269
+  },
+  {
+   "ring_radius_kpc": 80.0,
+   "felt_negative_mass": 4329730018467.1855,
+   "phi_zz": -67.54054066242753,
+   "identity": -67.54057017269689,
+   "sea_radius_Mpc": 3.32495095319815,
+   "ratio_to_baryon_vertical": 15.169622951405241
+  },
+  {
+   "ring_radius_kpc": 120.0,
+   "felt_negative_mass": 17562159227130.727,
+   "phi_zz": -56.480115648544825,
+   "identity": -56.47986816917484,
+   "sea_radius_Mpc": 5.302625320172941,
+   "ratio_to_baryon_vertical": 12.685448624440928
+  }
+ ]
+}

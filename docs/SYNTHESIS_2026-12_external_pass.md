@@ -43,10 +43,13 @@ Main results, in plain words (Alice and Chloe live on our sheet, Bob on the othe
 6. **The "two sheets" already exist in general relativity for an ideal rotating object.** The second sheet
    is the same solution read at a mirror point. But for an object made of ordinary matter the passage between
    the sheets is always buried inside the matter and does not exist.
+7. **Negative mass cannot stand in for dark matter** (section 14). Whatever Bob's sheet places around a
+   galaxy, the mass that Alice deduces from the motions of stars and gas is at most the visible mass when she
+   averages over directions, and at most three times it in any case. The Milky Way and galaxy clusters need
+   3.3 to 10 times. Petit's own fit of the expansion leaves far too little negative mass to change this.
 
-What these results are not: apart from one test against public lensing data (section 13), they are not
-confronted with observations; they say nothing about cosmology or quantum theory, and have not been read by
-anyone outside.
+What these results are not: apart from two tests against public data (sections 13 and 14), they are not
+confronted with observations; they say nothing about quantum theory, and have not been read by anyone outside.
 
 ---
 
@@ -286,7 +289,8 @@ With respect to the seven points of Luminet's review:
 - Twelve scripts of exact computer algebra (`research/scripts/`), all re-run on 2026-12-14: all finish without
   error. Three lines print `False`; they are expected negative witnesses (the boost non-invariance of NG-114,
   a competing rule discarded for uniqueness, and the gauge check of `mu`).
-- 60 Lean theorems (`BornJanus/StaticReciprocity.lean`, 15; `BornJanus/StressFluxFollowUp.lean`, 45),
+- 80 Lean theorems (`BornJanus/StaticReciprocity.lean`, 15; `BornJanus/StressFluxFollowUp.lean`, 45;
+  `BornJanus/ConfinementBounds.lean`, 20),
   compiled by continuous integration. **They cover only the algebraic kernels.** The differential statements
   (reduction of the Einstein equations, Weyl quadrature, flux integrals) are checked by the scripts, not by
   Lean. The physical arguments (sections 5 and 7) are checked by neither beyond their identities.
@@ -304,7 +308,8 @@ With respect to the seven points of Luminet's review:
 **General limits.**
 
 - No external review.
-- No observable prediction; nothing on cosmology, quantum theory or structure formation.
+- Observations enter only through the two tests of sections 13 and 14; nothing on quantum theory or
+  structure formation.
 - Sections 5, 6 (oscillations) and 8 are second-order or Newtonian-order statements.
 - The source papers were read through automatic extraction; several classical results are quoted from memory.
   Any formula attributed to a paper should be checked in the paper.
@@ -324,11 +329,14 @@ With respect to the seven points of Luminet's review:
 | BJ-C361 to C364 | two sheets in Kerr | `2026-12-14_two_sheet_cover_…` | `kerr_two_sheet_cover.py` |
 | BJ-C365 to C368 | particle through the disk | `2026-12-14_particle_through_…` | `kerr_disk_crossing.py` |
 | BJ-C369 to C371, NG-119 | real rotating bodies | `2026-12-14_kerr_door_and_real_bodies.md` | `kerr_door_and_real_bodies.py` |
+| BJ-C372 to C376 | the Janus void | `2026-12-14_janus_void_…` | `janus_void.py` |
+| BJ-C377 to C380 | void lensing data (SDSS) | `2026-12-15_void_lensing_…` | `void_lensing_compact_bound.py` |
+| BJ-C381 to C388, NG-120 | negative mass and dark matter | `2026-12-15_negative_mass_…` | `janus_confinement_bounds.py` |
 
 Review of the 2025-2026 publications (in French): `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
-Claim deltas: `docs/claim_deltas/2026-12-0*` and `2026-12-14_*`. Current state: `STATUS.md`.
+Claim deltas: `docs/claim_deltas/2026-12-0*`, `2026-12-14_*` and `2026-12-15_*`. Current state: `STATUS.md`.
 
-To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath, numpy); `lake build` for Lean.
+To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath, numpy, scipy); `lake build` for Lean.
 
 ---
 
@@ -365,7 +373,36 @@ To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath,
 - Limits: centring accuracy of the void catalogue not quantified (stated as a function of it); no random-point
   subtraction available; reference levels from another catalogue.
 
-## 14. Open questions, in order
+## 14. Addendum (2026-12-15, second part): can negative mass hold galaxies together?
+
+`PROVED_HERE` unless stated (BJ-C381 to BJ-C388, NG-120; note
+`research/derivations/2026-12-15_negative_mass_cannot_replace_dark_matter.md`, figure
+`research/figures/2026-12-15_janus_confinement_ceilings.png`, Lean `BornJanus/ConfinementBounds.lean`).
+
+The 2018 supernova paper of the programme counts among the model's successes that negative mass surrounding
+galaxies "confines" them and explains their flat rotation curves, in place of dark matter. Tested here:
+
+- `KNOWN_THEOREM` (Gauss): the flux of gravity through any closed surface measures our matter inside minus the
+  other sheet's matter inside. Matter outside does nothing; negative mass can only lower it. Exact version in the
+  static closure: Komar mass = Tolman mass of our sheet minus Tolman mass of the other sheet, and the other sheet
+  sees exactly the opposite Komar mass through every surface.
+- Tracers that are not round: an external tide inflates a virial mass by at most a factor 3 in any configuration
+  (sharp), 1.34 for a point-like mass (sharp), 1.37 for baryons like the Milky Way's, and not at all for tracers
+  spread over all directions.
+- Disks: matter outside can pull gas inward in the plane only by pulling it out of the plane. A ring doing it for
+  the Milky Way needs the negative content of a sphere of 1.6 to 5.3 Mpc and pushes the disk out of its plane 13
+  to 31 times harder than the Galaxy holds it.
+- Petit's expansion fit (`q0 = -0.087`) gives a mean felt negative density of 0.22 times the critical density.
+  An emptied region mimics at most that, against `1.3e4` (Milky Way inside 40 kpc) and 500 (clusters inside
+  `r500`).
+- `NUMERICAL_EVIDENCE`: the Milky Way needs 6.6 times its visible mass (3.3 with every assumption chosen in favour
+  of Janus), massive clusters 7 to 10. All above every ceiling.
+- **NG-120.** Negative mass cannot replace dark matter in bound systems. Within its published equations Janus needs
+  unseen positive matter there, or a force law that departs from its own Newtonian limit. The 2018 paper supports
+  confinement by citing Farnes (2018), whose negative matter follows Bondi's rules (drawn toward ordinary matter),
+  not those of Janus.
+
+## 15. Open questions, in order
 
 1. **Theory with motion.** Causality of the second-order readout (BJ-C344); explicit field stress for two
    bodies, in equilibrium and then in free fall; instability of the three-body equilibrium beyond Newtonian
@@ -379,4 +416,7 @@ To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath,
 5. **Negative masses in the large voids.** A Janus prediction for the size of the negative-mass distribution
    inside a void (N-body, two-sheet Newtonian law), to be compared with the bound of section 13; the same test
    on the larger UNIONS and DES samples.
-6. **Rigorous relativistic version of NG-119**, and a check of the classical results quoted from memory.
+6. **Galaxies and clusters in Janus.** After NG-120: unseen positive matter, or a departure from the Newtonian
+   limit inside bound systems? Any planar mechanism would leave outer gas disks without halo support (BJ-C385),
+   which the vertical structure of those disks can test.
+7. **Rigorous relativistic version of NG-119**, and a check of the classical results quoted from memory.

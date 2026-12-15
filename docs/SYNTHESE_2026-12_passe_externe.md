@@ -44,10 +44,14 @@ Résultats principaux, en langage courant (Alice et Chloé vivent sur notre feui
 6. **Les « deux feuillets » existent déjà dans la relativité générale pour un astre en rotation idéal.** Le
    second feuillet est la même solution lue en un point miroir. Mais pour un astre fait de matière ordinaire,
    le passage entre feuillets est toujours enfoui dans la matière et n'existe pas.
+7. **La masse négative ne peut pas remplacer la matière noire** (section 14). Quoi que le feuillet de Bob place
+   autour d'une galaxie, la masse qu'Alice déduit des mouvements des étoiles et du gaz vaut au plus la masse
+   visible quand elle fait la moyenne sur les directions, et au plus trois fois celle-ci dans tous les cas. La
+   Voie lactée et les amas de galaxies demandent de 3,3 à 10 fois. Le propre ajustement de l'expansion par Petit
+   laisse beaucoup trop peu de masse négative pour y changer quoi que ce soit.
 
-Ce que ces résultats ne sont pas : à part un test sur des données publiques de lentille gravitationnelle
-(section 13), ils ne sont pas confrontés aux observations ; ils ne disent rien de la cosmologie ni du quantique,
-et n'ont été relus par personne d'extérieur.
+Ce que ces résultats ne sont pas : à part deux tests sur des données publiques (sections 13 et 14), ils ne sont
+pas confrontés aux observations ; ils ne disent rien du quantique, et n'ont été relus par personne d'extérieur.
 
 ---
 
@@ -291,7 +295,8 @@ Face aux sept points de la revue de Luminet :
 - Douze scripts de calcul formel exact (`research/scripts/`), tous relancés le 2026-12-14 : tous se terminent
   sans erreur. Trois lignes y affichent `False` ; ce sont des témoins négatifs attendus (non-invariance par
   boost de NG-114, une règle concurrente écartée pour l'unicité, et le contrôle de jauge de `mu`).
-- 60 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45),
+- 80 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45 ;
+  `BornJanus/ConfinementBounds.lean`, 20),
   compilés par l'intégration continue. **Ils ne couvrent que les noyaux algébriques.** Les énoncés
   différentiels (réduction des équations d'Einstein, quadrature de Weyl, intégrales de flux) sont vérifiés par
   les scripts, pas par Lean. Les raisonnements de physique (sections 5 et 7) ne sont vérifiés par aucun des
@@ -310,7 +315,8 @@ Face aux sept points de la revue de Luminet :
 **Limites générales.**
 
 - Aucune relecture extérieure.
-- Aucune prédiction observable ; rien sur la cosmologie, le quantique, la formation des structures.
+- Les observations n'entrent que par les deux tests des sections 13 et 14 ; rien sur le quantique ni sur la
+  formation des structures.
 - Les sections 5, 6 (oscillations) et 8 sont au second ordre ou à l'ordre newtonien.
 - Les articles sources ont été lus par extraction automatique ; plusieurs résultats classiques sont cités de
   mémoire. Toute formule attribuée à un article est à vérifier dans l'article.
@@ -330,11 +336,14 @@ Face aux sept points de la revue de Luminet :
 | BJ-C361 à C364 | deux feuillets dans Kerr | `2026-12-14_two_sheet_cover_…` | `kerr_two_sheet_cover.py` |
 | BJ-C365 à C368 | particule à travers le disque | `2026-12-14_particle_through_…` | `kerr_disk_crossing.py` |
 | BJ-C369 à C371, NG-119 | corps réels en rotation | `2026-12-14_kerr_door_and_real_bodies.md` | `kerr_door_and_real_bodies.py` |
+| BJ-C372 à C376 | le vide de Janus | `2026-12-14_janus_void_…` | `janus_void.py` |
+| BJ-C377 à C380 | données de lentille des vides (SDSS) | `2026-12-15_void_lensing_…` | `void_lensing_compact_bound.py` |
+| BJ-C381 à C388, NG-120 | masse négative et matière noire | `2026-12-15_negative_mass_…` | `janus_confinement_bounds.py` |
 
 Revue des publications de 2025-2026 : `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
-Deltas d'énoncés : `docs/claim_deltas/2026-12-0*` et `2026-12-14_*`. État courant : `STATUS.md`.
+Deltas d'énoncés : `docs/claim_deltas/2026-12-0*`, `2026-12-14_*` et `2026-12-15_*`. État courant : `STATUS.md`.
 
-Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, numpy) ; `lake build` pour Lean.
+Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, numpy, scipy) ; `lake build` pour Lean.
 
 ---
 
@@ -375,7 +384,37 @@ Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, n
 - Limites : précision des centres du catalogue non quantifiée (le résultat est donné en fonction d'elle) ; pas de
   soustraction des points aléatoires possible ; niveaux de référence tirés d'un autre catalogue.
 
-## 14. Questions ouvertes, par ordre
+## 14. Addendum (2026-12-15, seconde partie) : la masse négative peut-elle tenir les galaxies ?
+
+`PROVED_HERE` sauf mention (BJ-C381 à BJ-C388, NG-120 ; note
+`research/derivations/2026-12-15_negative_mass_cannot_replace_dark_matter.md`, figure
+`research/figures/2026-12-15_janus_confinement_ceilings.png`, Lean `BornJanus/ConfinementBounds.lean`).
+
+L'article de 2018 sur les supernovae compte parmi les succès du modèle que la masse négative qui entoure les
+galaxies les « confine » et explique leurs courbes de rotation plates, à la place de la matière noire. Testé ici :
+
+- `KNOWN_THEOREM` (Gauss) : le flux de gravité à travers toute surface fermée mesure notre matière à l'intérieur
+  moins la matière de l'autre feuillet à l'intérieur. La matière à l'extérieur ne fait rien ; la masse négative ne
+  peut que le diminuer. Version exacte dans la fermeture statique : masse de Komar = masse de Tolman de notre
+  feuillet moins celle de l'autre feuillet, et l'autre feuillet voit exactement la masse de Komar opposée à travers
+  chaque surface.
+- Traceurs non ronds : une marée extérieure gonfle une masse viriel au plus d'un facteur 3 dans toute
+  configuration (optimal), 1,34 pour une masse ponctuelle (optimal), 1,37 pour des baryons comme ceux de la Voie
+  lactée, et pas du tout pour des traceurs répartis dans toutes les directions.
+- Disques : de la matière extérieure ne peut tirer le gaz vers l'intérieur dans le plan qu'en le tirant hors du
+  plan. Un anneau qui le ferait pour la Voie lactée demande le contenu négatif d'une sphère de 1,6 à 5,3 Mpc et
+  pousse le disque hors de son plan 13 à 31 fois plus fort que la Galaxie ne l'y retient.
+- L'ajustement de l'expansion par Petit (`q0 = -0,087`) donne une densité négative moyenne ressentie de 0,22 fois
+  la densité critique. Une région vidée en imite au plus autant, contre `1,3e4` (Voie lactée dans 40 kpc) et 500
+  (amas dans `r500`).
+- `NUMERICAL_EVIDENCE` : la Voie lactée demande 6,6 fois sa masse visible (3,3 avec toutes les hypothèses choisies
+  en faveur de Janus), les amas massifs 7 à 10. Tout est au-dessus de chaque plafond.
+- **NG-120.** La masse négative ne peut pas remplacer la matière noire dans les systèmes liés. Dans ses équations
+  publiées, Janus y a besoin de matière positive invisible, ou d'une loi de force qui s'écarte de sa propre limite
+  newtonienne. L'article de 2018 appuie le confinement sur Farnes (2018), dont la matière négative suit les règles
+  de Bondi (attirée par la matière ordinaire), pas celles de Janus.
+
+## 15. Questions ouvertes, par ordre
 
 1. **Théorie avec mouvement.** Causalité de la lecture au second ordre (BJ-C344) ; calcul explicite de la
    contrainte de champ pour deux corps, en équilibre puis en chute libre ; instabilité de l'équilibre à trois
@@ -389,4 +428,7 @@ Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, n
 5. **Masses négatives dans les grands vides.** Une prédiction de Janus pour la taille de la masse négative dans
    un vide (simulations à N corps, loi newtonienne à deux feuillets), à comparer à la limite de la section 13 ;
    le même test sur les échantillons plus grands d'UNIONS et du DES.
-6. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.
+6. **Galaxies et amas dans Janus.** Après NG-120 : matière positive invisible, ou écart à la limite newtonienne
+   dans les systèmes liés ? Tout mécanisme dans le plan laisserait les disques de gaz extérieurs sans soutien de
+   halo (BJ-C385), ce que leur structure verticale permet de tester.
+7. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.

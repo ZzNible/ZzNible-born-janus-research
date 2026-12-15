@@ -13,3 +13,4 @@ import BornJanus.DeckSelectorBifurcation
 import BornJanus.ParentOddInstability
 import BornJanus.StaticReciprocity
 import BornJanus.StressFluxFollowUp
+import BornJanus.ConfinementBounds
