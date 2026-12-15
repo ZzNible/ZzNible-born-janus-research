@@ -17,9 +17,9 @@ Pass of 2026-12-15, second part. Status tags as in `STATUS.md`.
    2026-12-09: Komar mass = Tolman mass of our sheet minus Tolman mass of the other sheet, and the other sheet
    sees exactly the opposite Komar mass through every surface (BJ-C382, BJ-C383).
 3. Tracers that are not spread evenly over directions can be fooled by an external tide, but by a bounded
-   amount: the virial mass is at most 3 times the true mass in any configuration, at most 1.34 to 1.37 times
-   for baryons as concentrated as the Milky Way's, and exactly the true mass for tracers spread over all
-   directions (BJ-C384).
+   amount: for any population that the tide leaves bound, the virial mass is at most 3 times the true mass, at
+   most 1.34 to 1.37 times for baryons as concentrated as the Milky Way's, and exactly the true mass for tracers
+   spread over all directions (BJ-C384).
 4. In a disk, matter outside can pull gas inward in the plane only by pulling it out of the plane. A flat
    rotation curve obtained this way has no vertical support beyond the local visible density. For the Milky Way
    a ring of the other sheet's matter would need `10^12` solar masses or more, the content of a sphere of
@@ -279,7 +279,7 @@ Planck masses by a factor `1/0.688` ([von der Linden et al. 2014](https://doi.or
 brings the ratio to about 10.
 
 **Janus ceilings.** 1 for every estimate averaged over directions (exact); 1.34 to 1.37 for concentrated
-baryons under the worst tide; 3 for any configuration; for full lensing profiles, 1 plus a dilution term below
+baryons under the worst tide; 3 for any bound tracer population; for full lensing profiles, 1 plus a dilution term below
 1 %. Every measured ratio is above every ceiling.
 
 ![Measured ratios against the Janus ceilings](../figures/2026-12-15_janus_confinement_ceilings.png)
@@ -290,8 +290,10 @@ favour of Janus. Blue: ceilings derived here; the shaded band is what any arrang
 
 **NG-120 - Negative mass cannot replace dark matter in bound systems.** In the Newtonian law of Janus, and
 exactly in the static two-sheet closure, the other sheet's matter cannot raise the mass inferred from the motions
-of our matter above the visible mass by more than a factor 3 in any configuration (1 for estimates averaged over
-directions, about 1.4 for the Milky Way's halo tracers), nor the lensing mass of clusters by more than about 1 %.
+of our matter above the visible mass by more than a factor 3 for any tracer population that stays bound (1 for
+estimates averaged over directions, about 1.4 for the Milky Way's halo tracers), nor the lensing mass of clusters
+by more than about 1 %. In a disk the pull in the plane can be raised further only by pushing the disk out of its
+plane (BJ-C385).
 The Milky Way and galaxy clusters need factors of 3.3 to 10. Within its published equations, Janus needs unseen
 positive matter, that is dark matter, in galaxies and clusters, or a force law that departs from its own
 Newtonian limit.

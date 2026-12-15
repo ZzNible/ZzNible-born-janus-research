@@ -87,7 +87,7 @@
 > 11. **2026-12-15 : la masse négative ne remplace pas la matière noire (NG-120).** Le flux de gravité à travers
 >    une surface fermée mesure notre matière intérieure moins celle de l'autre feuillet (Gauss) ; version exacte
 >    statique : masse de Komar = Tolman(+) - Tolman(-), et `M_K[g_-] = -M_K[g_+]` pour toute surface (BJ-C381 à
->    BJ-C383). Une marée extérieure gonfle une masse viriel au plus d'un facteur 3 (optimal ; 1,34 pour une masse
+>    BJ-C383). Une marée extérieure gonfle la masse viriel de traceurs qui restent liés au plus d'un facteur 3 (optimal ; 1,34 pour une masse
 >    ponctuelle, 1,37 pour des baryons comme ceux de la Voie lactée ; 1 pour des traceurs répartis sur toutes les
 >    directions) (BJ-C384). Dans un disque, la poussée vers l'intérieur se paie par une poussée hors du plan
 >    (BJ-C385). Avec `q0 = -0,087` (Petit), la densité négative moyenne ressentie vaut 0,22 fois la densité

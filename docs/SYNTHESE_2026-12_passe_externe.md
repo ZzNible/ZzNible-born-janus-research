@@ -46,7 +46,8 @@ Résultats principaux, en langage courant (Alice et Chloé vivent sur notre feui
    le passage entre feuillets est toujours enfoui dans la matière et n'existe pas.
 7. **La masse négative ne peut pas remplacer la matière noire** (section 14). Quoi que le feuillet de Bob place
    autour d'une galaxie, la masse qu'Alice déduit des mouvements des étoiles et du gaz vaut au plus la masse
-   visible quand elle fait la moyenne sur les directions, et au plus trois fois celle-ci dans tous les cas. La
+   visible quand elle fait la moyenne sur les directions, et au plus trois fois celle-ci pour toute population
+   qui reste liée ; un disque ne peut être tiré plus fort dans son plan qu'en étant poussé hors de celui-ci. La
    Voie lactée et les amas de galaxies demandent de 3,3 à 10 fois. Le propre ajustement de l'expansion par Petit
    laisse beaucoup trop peu de masse négative pour y changer quoi que ce soit.
 
@@ -398,8 +399,8 @@ galaxies les « confine » et explique leurs courbes de rotation plates, à la p
   peut que le diminuer. Version exacte dans la fermeture statique : masse de Komar = masse de Tolman de notre
   feuillet moins celle de l'autre feuillet, et l'autre feuillet voit exactement la masse de Komar opposée à travers
   chaque surface.
-- Traceurs non ronds : une marée extérieure gonfle une masse viriel au plus d'un facteur 3 dans toute
-  configuration (optimal), 1,34 pour une masse ponctuelle (optimal), 1,37 pour des baryons comme ceux de la Voie
+- Traceurs non ronds : une marée extérieure gonfle la masse viriel d'une population qui reste liée au plus d'un
+  facteur 3 (optimal), 1,34 pour une masse ponctuelle (optimal), 1,37 pour des baryons comme ceux de la Voie
   lactée, et pas du tout pour des traceurs répartis dans toutes les directions.
 - Disques : de la matière extérieure ne peut tirer le gaz vers l'intérieur dans le plan qu'en le tirant hors du
   plan. Un anneau qui le ferait pour la Voie lactée demande le contenu négatif d'une sphère de 1,6 à 5,3 Mpc et

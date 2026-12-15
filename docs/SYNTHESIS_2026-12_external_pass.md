@@ -45,8 +45,9 @@ Main results, in plain words (Alice and Chloe live on our sheet, Bob on the othe
    the sheets is always buried inside the matter and does not exist.
 7. **Negative mass cannot stand in for dark matter** (section 14). Whatever Bob's sheet places around a
    galaxy, the mass that Alice deduces from the motions of stars and gas is at most the visible mass when she
-   averages over directions, and at most three times it in any case. The Milky Way and galaxy clusters need
-   3.3 to 10 times. Petit's own fit of the expansion leaves far too little negative mass to change this.
+   averages over directions, and at most three times it for any population that stays bound; a disk can be
+   pulled harder in its plane only by being pushed out of it. The Milky Way and galaxy clusters need 3.3 to 10
+   times. Petit's own fit of the expansion leaves far too little negative mass to change this.
 
 What these results are not: apart from two tests against public data (sections 13 and 14), they are not
 confronted with observations; they say nothing about quantum theory, and have not been read by anyone outside.
@@ -386,8 +387,8 @@ galaxies "confines" them and explains their flat rotation curves, in place of da
   other sheet's matter inside. Matter outside does nothing; negative mass can only lower it. Exact version in the
   static closure: Komar mass = Tolman mass of our sheet minus Tolman mass of the other sheet, and the other sheet
   sees exactly the opposite Komar mass through every surface.
-- Tracers that are not round: an external tide inflates a virial mass by at most a factor 3 in any configuration
-  (sharp), 1.34 for a point-like mass (sharp), 1.37 for baryons like the Milky Way's, and not at all for tracers
+- Tracers that are not round: an external tide inflates the virial mass of a population that stays bound by at
+  most a factor 3 (sharp), 1.34 for a point-like mass (sharp), 1.37 for baryons like the Milky Way's, and not at all for tracers
   spread over all directions.
 - Disks: matter outside can pull gas inward in the plane only by pulling it out of the plane. A ring doing it for
   the Milky Way needs the negative content of a sphere of 1.6 to 5.3 Mpc and pushes the disk out of its plane 13
