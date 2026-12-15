@@ -95,6 +95,16 @@
 >    Voir `research/derivations/2026-12-15_negative_mass_cannot_replace_dark_matter.md` et
 >    `BornJanus/ConfinementBounds.lean`.
 >
+> 12. **2026-12-15 : la loi d'expansion publiée de Janus est exclue (NG-121).** La solution exacte de Petit est le
+>    modèle de poussière sans constante cosmologique, `Omega_eff = 2 q0 < 0`, `k = -1` ; elle accélère à toutes les
+>    époques, plus fort dans le passé (BJ-C389). Les vraisemblances publiques reproduisent les ajustements publiés
+>    et le `q0` de Petit sur JLA (BJ-C390). Janus moins bon que ΛCDM plat de 8 (JLA) à 47 (Pantheon+) en chi-deux
+>    avec les supernovae seules (BJ-C391) ; exclu par les BAO de DESI DR2, 569 contre 10 pour 13 points (BJ-C392,
+>    BJ-C394). Sans modèle, DESI montre un freinage entre `z = 2,33` et `z = 0,93` (9,6 sigma), le contraire de
+>    l'accélération passée annoncée en 2025 (BJ-C393). Voir
+>    `research/derivations/2026-12-15_janus_cosmology_against_modern_data.md` et
+>    `BornJanus/CosmologyKinematics.lean`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,

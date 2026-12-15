@@ -48,8 +48,12 @@ Main results, in plain words (Alice and Chloe live on our sheet, Bob on the othe
    averages over directions, and at most three times it for any population that stays bound; a disk can be
    pulled harder in its plane only by being pushed out of it. The Milky Way and galaxy clusters need 3.3 to 10
    times. Petit's own fit of the expansion leaves far too little negative mass to change this.
+8. **The published Janus expansion law does not fit today's data** (section 15). It makes the expansion
+   accelerate at all times, more strongly in the past. Modern supernova samples prefer the standard model, and
+   the distances measured by DESI exclude the law outright: without any model they show that the expansion was
+   slowing down when the universe was two to three times smaller.
 
-What these results are not: apart from two tests against public data (sections 13 and 14), they are not
+What these results are not: apart from three tests against public data (sections 13 to 15), they are not
 confronted with observations; they say nothing about quantum theory, and have not been read by anyone outside.
 
 ---
@@ -290,8 +294,8 @@ With respect to the seven points of Luminet's review:
 - Twelve scripts of exact computer algebra (`research/scripts/`), all re-run on 2026-12-14: all finish without
   error. Three lines print `False`; they are expected negative witnesses (the boost non-invariance of NG-114,
   a competing rule discarded for uniqueness, and the gauge check of `mu`).
-- 80 Lean theorems (`BornJanus/StaticReciprocity.lean`, 15; `BornJanus/StressFluxFollowUp.lean`, 45;
-  `BornJanus/ConfinementBounds.lean`, 20),
+- 88 Lean theorems (`BornJanus/StaticReciprocity.lean`, 15; `BornJanus/StressFluxFollowUp.lean`, 45;
+  `BornJanus/ConfinementBounds.lean`, 20; `BornJanus/CosmologyKinematics.lean`, 8),
   compiled by continuous integration. **They cover only the algebraic kernels.** The differential statements
   (reduction of the Einstein equations, Weyl quadrature, flux integrals) are checked by the scripts, not by
   Lean. The physical arguments (sections 5 and 7) are checked by neither beyond their identities.
@@ -309,8 +313,8 @@ With respect to the seven points of Luminet's review:
 **General limits.**
 
 - No external review.
-- Observations enter only through the two tests of sections 13 and 14; nothing on quantum theory or
-  structure formation.
+- Observations enter only through the three tests of sections 13 to 15; nothing on quantum theory, structure
+  formation or the CMB.
 - Sections 5, 6 (oscillations) and 8 are second-order or Newtonian-order statements.
 - The source papers were read through automatic extraction; several classical results are quoted from memory.
   Any formula attributed to a paper should be checked in the paper.
@@ -333,6 +337,7 @@ With respect to the seven points of Luminet's review:
 | BJ-C372 to C376 | the Janus void | `2026-12-14_janus_void_…` | `janus_void.py` |
 | BJ-C377 to C380 | void lensing data (SDSS) | `2026-12-15_void_lensing_…` | `void_lensing_compact_bound.py` |
 | BJ-C381 to C388, NG-120 | negative mass and dark matter | `2026-12-15_negative_mass_…` | `janus_confinement_bounds.py` |
+| BJ-C389 to C394, NG-121 | expansion law against SN and BAO data | `2026-12-15_janus_cosmology_…` | `janus_cosmology_modern_data.py` |
 
 Review of the 2025-2026 publications (in French): `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
 Claim deltas: `docs/claim_deltas/2026-12-0*`, `2026-12-14_*` and `2026-12-15_*`. Current state: `STATUS.md`.
@@ -403,7 +408,30 @@ galaxies "confines" them and explains their flat rotation curves, in place of da
   confinement by citing Farnes (2018), whose negative matter follows Bondi's rules (drawn toward ordinary matter),
   not those of Janus.
 
-## 15. Open questions, in order
+## 15. Addendum (2026-12-15, third part): the Janus expansion law against modern data
+
+`NUMERICAL_EVIDENCE` unless stated (BJ-C389 to BJ-C394, NG-121; note
+`research/derivations/2026-12-15_janus_cosmology_against_modern_data.md`, figure
+`research/figures/2026-12-15_janus_cosmology_modern_data.png`, Lean `BornJanus/CosmologyKinematics.lean`).
+
+- `PROVED_HERE`: Petit's exact solution is the dust Friedmann model without cosmological constant, with
+  `Omega_eff = 2 q0 < 0` and negative curvature. Its expansion accelerates at every epoch, more strongly in the
+  past (`q(z) = q0 (1+z)/(1 + 2 q0 z)`), and the comoving expansion speed was smaller in the past.
+- The fits use the public likelihood files of JLA, Pantheon+, DES-SN5YR, DES-Dovekie, Union3 and DESI DR2 BAO;
+  they reproduce every published standard fit, and on JLA they find Petit's `q0` within errors (-0.067 against
+  -0.087).
+- Supernovae alone prefer flat LCDM by a chi-square difference of 8 (JLA) to 47 (Pantheon+), with the same number
+  of parameters; Petit's own `q0` is 51 to 69 above LCDM on the modern samples.
+- DESI BAO with a free ruler: best Janus chi-square 569 for 13 points, against 10 for LCDM; still 130 against 10
+  without the Lyman-alpha point.
+- Without any model, the radial BAO give `adot(2.33)/adot(0.934) = 1.187 +- 0.019`: the expansion was slowing
+  down between the two epochs (9.6 sigma; mostly from the Lyman-alpha point). Every Janus solution predicts a
+  value below 1. The April 2025 manuscript says DESI confirms a stronger acceleration in the past; DESI measures
+  the opposite.
+- **NG-121.** The published Janus expansion law, and the whole family `a^2 a'' = const`, is excluded by geometric
+  data alone, independently of `H0`, of the BAO ruler and of the early universe.
+
+## 16. Open questions, in order
 
 1. **Theory with motion.** Causality of the second-order readout (BJ-C344); explicit field stress for two
    bodies, in equilibrium and then in free fall; instability of the three-body equilibrium beyond Newtonian
@@ -420,4 +448,7 @@ galaxies "confines" them and explains their flat rotation curves, in place of da
 6. **Galaxies and clusters in Janus.** After NG-120: unseen positive matter, or a departure from the Newtonian
    limit inside bound systems? Any planar mechanism would leave outer gas disks without halo support (BJ-C385),
    which the vertical structure of those disks can test.
-7. **Rigorous relativistic version of NG-119**, and a check of the classical results quoted from memory.
+7. **A late-time expansion law for Janus.** After NG-121: what in the two-sheet equations could give a
+   deceleration at `z > 1` and an acceleration today (for instance a time-dependent ratio of the two scale
+   factors)? Any proposal can be tested at once with `janus_cosmology_modern_data.py`.
+8. **Rigorous relativistic version of NG-119**, and a check of the classical results quoted from memory.

@@ -50,8 +50,12 @@ Résultats principaux, en langage courant (Alice et Chloé vivent sur notre feui
    qui reste liée ; un disque ne peut être tiré plus fort dans son plan qu'en étant poussé hors de celui-ci. La
    Voie lactée et les amas de galaxies demandent de 3,3 à 10 fois. Le propre ajustement de l'expansion par Petit
    laisse beaucoup trop peu de masse négative pour y changer quoi que ce soit.
+8. **La loi d'expansion publiée de Janus ne colle pas aux données actuelles** (section 15). Elle fait accélérer
+   l'expansion à toutes les époques, plus fort dans le passé. Les supernovae récentes préfèrent le modèle
+   standard, et les distances mesurées par DESI excluent la loi sans appel : sans aucun modèle, elles montrent que
+   l'expansion freinait quand l'univers était deux à trois fois plus petit.
 
-Ce que ces résultats ne sont pas : à part deux tests sur des données publiques (sections 13 et 14), ils ne sont
+Ce que ces résultats ne sont pas : à part trois tests sur des données publiques (sections 13 à 15), ils ne sont
 pas confrontés aux observations ; ils ne disent rien du quantique, et n'ont été relus par personne d'extérieur.
 
 ---
@@ -296,8 +300,8 @@ Face aux sept points de la revue de Luminet :
 - Douze scripts de calcul formel exact (`research/scripts/`), tous relancés le 2026-12-14 : tous se terminent
   sans erreur. Trois lignes y affichent `False` ; ce sont des témoins négatifs attendus (non-invariance par
   boost de NG-114, une règle concurrente écartée pour l'unicité, et le contrôle de jauge de `mu`).
-- 80 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45 ;
-  `BornJanus/ConfinementBounds.lean`, 20),
+- 88 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45 ;
+  `BornJanus/ConfinementBounds.lean`, 20 ; `BornJanus/CosmologyKinematics.lean`, 8),
   compilés par l'intégration continue. **Ils ne couvrent que les noyaux algébriques.** Les énoncés
   différentiels (réduction des équations d'Einstein, quadrature de Weyl, intégrales de flux) sont vérifiés par
   les scripts, pas par Lean. Les raisonnements de physique (sections 5 et 7) ne sont vérifiés par aucun des
@@ -316,8 +320,8 @@ Face aux sept points de la revue de Luminet :
 **Limites générales.**
 
 - Aucune relecture extérieure.
-- Les observations n'entrent que par les deux tests des sections 13 et 14 ; rien sur le quantique ni sur la
-  formation des structures.
+- Les observations n'entrent que par les trois tests des sections 13 à 15 ; rien sur le quantique, la formation
+  des structures ni le fond diffus cosmologique.
 - Les sections 5, 6 (oscillations) et 8 sont au second ordre ou à l'ordre newtonien.
 - Les articles sources ont été lus par extraction automatique ; plusieurs résultats classiques sont cités de
   mémoire. Toute formule attribuée à un article est à vérifier dans l'article.
@@ -340,6 +344,7 @@ Face aux sept points de la revue de Luminet :
 | BJ-C372 à C376 | le vide de Janus | `2026-12-14_janus_void_…` | `janus_void.py` |
 | BJ-C377 à C380 | données de lentille des vides (SDSS) | `2026-12-15_void_lensing_…` | `void_lensing_compact_bound.py` |
 | BJ-C381 à C388, NG-120 | masse négative et matière noire | `2026-12-15_negative_mass_…` | `janus_confinement_bounds.py` |
+| BJ-C389 à C394, NG-121 | loi d'expansion face aux SN et aux BAO | `2026-12-15_janus_cosmology_…` | `janus_cosmology_modern_data.py` |
 
 Revue des publications de 2025-2026 : `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
 Deltas d'énoncés : `docs/claim_deltas/2026-12-0*`, `2026-12-14_*` et `2026-12-15_*`. État courant : `STATUS.md`.
@@ -415,7 +420,31 @@ galaxies les « confine » et explique leurs courbes de rotation plates, à la p
   newtonienne. L'article de 2018 appuie le confinement sur Farnes (2018), dont la matière négative suit les règles
   de Bondi (attirée par la matière ordinaire), pas celles de Janus.
 
-## 15. Questions ouvertes, par ordre
+## 15. Addendum (2026-12-15, troisième partie) : la loi d'expansion de Janus face aux données récentes
+
+`NUMERICAL_EVIDENCE` sauf mention (BJ-C389 à BJ-C394, NG-121 ; note
+`research/derivations/2026-12-15_janus_cosmology_against_modern_data.md`, figure
+`research/figures/2026-12-15_janus_cosmology_modern_data.png`, Lean `BornJanus/CosmologyKinematics.lean`).
+
+- `PROVED_HERE` : la solution exacte de Petit est le modèle de Friedmann de poussière sans constante
+  cosmologique, avec `Omega_eff = 2 q0 < 0` et une courbure négative. Son expansion accélère à toutes les époques,
+  plus fort dans le passé (`q(z) = q0 (1+z)/(1 + 2 q0 z)`), et la vitesse d'expansion comobile était plus petite
+  dans le passé.
+- Les ajustements utilisent les fichiers publics de JLA, Pantheon+, DES-SN5YR, DES-Dovekie, Union3 et des BAO de
+  DESI DR2 ; ils reproduisent chaque ajustement standard publié, et sur JLA ils retrouvent le `q0` de Petit aux
+  erreurs près (-0,067 contre -0,087).
+- Les supernovae seules préfèrent ΛCDM plat, avec un écart de chi-deux de 8 (JLA) à 47 (Pantheon+), à nombre de
+  paramètres égal ; le `q0` de Petit est de 51 à 69 au-dessus de ΛCDM sur les échantillons récents.
+- BAO de DESI avec une règle libre : meilleur chi-deux de Janus 569 pour 13 points, contre 10 pour ΛCDM ; encore
+  130 contre 10 sans le point Lyman-alpha.
+- Sans aucun modèle, les BAO radiales donnent `adot(2,33)/adot(0,934) = 1,187 +- 0,019` : l'expansion freinait
+  entre ces deux époques (9,6 sigma ; surtout grâce au point Lyman-alpha). Toute solution de Janus prédit une
+  valeur inférieure à 1. Le manuscrit d'avril 2025 dit que DESI confirme une accélération plus forte dans le
+  passé ; DESI mesure le contraire.
+- **NG-121.** La loi d'expansion publiée de Janus, et toute la famille `a^2 a'' = const`, est exclue par les seules
+  données géométriques, indépendamment de `H0`, de la règle des BAO et de l'univers primordial.
+
+## 16. Questions ouvertes, par ordre
 
 1. **Théorie avec mouvement.** Causalité de la lecture au second ordre (BJ-C344) ; calcul explicite de la
    contrainte de champ pour deux corps, en équilibre puis en chute libre ; instabilité de l'équilibre à trois
@@ -432,4 +461,8 @@ galaxies les « confine » et explique leurs courbes de rotation plates, à la p
 6. **Galaxies et amas dans Janus.** Après NG-120 : matière positive invisible, ou écart à la limite newtonienne
    dans les systèmes liés ? Tout mécanisme dans le plan laisserait les disques de gaz extérieurs sans soutien de
    halo (BJ-C385), ce que leur structure verticale permet de tester.
-7. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.
+7. **Une loi d'expansion tardive pour Janus.** Après NG-121 : qu'est-ce qui, dans les équations à deux
+   feuillets, pourrait donner un freinage à `z > 1` et une accélération aujourd'hui (par exemple un rapport des
+   deux facteurs d'échelle variable dans le temps) ? Toute proposition se teste aussitôt avec
+   `janus_cosmology_modern_data.py`.
+8. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.
