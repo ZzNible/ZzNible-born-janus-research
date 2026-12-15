@@ -44,8 +44,9 @@ Main results, in plain words (Alice and Chloe live on our sheet, Bob on the othe
    is the same solution read at a mirror point. But for an object made of ordinary matter the passage between
    the sheets is always buried inside the matter and does not exist.
 
-What these results are not: they contain no observable prediction, say nothing about cosmology or quantum
-theory, and have not been read by anyone outside.
+What these results are not: apart from one test against public lensing data (section 13), they are not
+confronted with observations; they say nothing about cosmology or quantum theory, and have not been read by
+anyone outside.
 
 ---
 
@@ -347,7 +348,24 @@ To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath,
 - `CONJECTURE`, order of magnitude: with baryons only, the walls are 4 to 8 times too light for static
   equilibrium, so Janus voids must expand.
 
-## 13. Open questions, in order
+## 13. Addendum (2026-12-15): first test against public lensing data
+
+`NUMERICAL_EVIDENCE` unless stated (BJ-C377 to BJ-C380; note
+`research/derivations/2026-12-15_void_lensing_bound_on_compact_negative_mass.md`, figure
+`research/figures/2026-12-15_void_lensing_compact_bound.png`).
+
+- Data: the public stacked weak-lensing measurement of 901 SDSS voids
+  ([Melchior et al. 2014](https://doi.org/10.1093/mnras/stu456)). The reading reproduces the published statistics.
+- In the weak-field Janus reading a compact negative-mass conglomerate at a void centre gives a `1/R^2` shear
+  profile. None is seen: a negative mass within a few per cent of the void radius is below 1 % of the mean matter
+  mass of the void volume; the limit grows with the size of the mass or its offset from the catalogued centre.
+- `CONJECTURE`, reading: a conglomerate carrying a void's lensing deficit (about 5.5 % of that mass, from the
+  UNIONS measurement) must fill a ball of radius at least a third of the void radius, or sit at least 0.16 void
+  radii from the catalogued centre. Compact central conglomerates are disfavoured; large diffuse ones are allowed.
+- Limits: centring accuracy of the void catalogue not quantified (stated as a function of it); no random-point
+  subtraction available; reference levels from another catalogue.
+
+## 14. Open questions, in order
 
 1. **Theory with motion.** Causality of the second-order readout (BJ-C344); explicit field stress for two
    bodies, in equilibrium and then in free fall; instability of the three-body equilibrium beyond Newtonian
@@ -358,5 +376,7 @@ To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath,
    for the maintainer, to be recorded in `docs/architecture.md`.
 4. **Reversed time and negative energy.** Place the papers of the programme on PT-symmetric wormholes with
    respect to BJ-C363.
-5. **Negative masses in the large voids.** N-body simulations with the two-sheet Newtonian law.
+5. **Negative masses in the large voids.** A Janus prediction for the size of the negative-mass distribution
+   inside a void (N-body, two-sheet Newtonian law), to be compared with the bound of section 13; the same test
+   on the larger UNIONS and DES samples.
 6. **Rigorous relativistic version of NG-119**, and a check of the classical results quoted from memory.

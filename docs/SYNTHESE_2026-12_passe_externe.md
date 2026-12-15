@@ -45,8 +45,9 @@ Résultats principaux, en langage courant (Alice et Chloé vivent sur notre feui
    second feuillet est la même solution lue en un point miroir. Mais pour un astre fait de matière ordinaire,
    le passage entre feuillets est toujours enfoui dans la matière et n'existe pas.
 
-Ce que ces résultats ne sont pas : ils ne contiennent aucune prédiction observable, ne disent rien de la
-cosmologie ni du quantique, et n'ont été relus par personne d'extérieur.
+Ce que ces résultats ne sont pas : à part un test sur des données publiques de lentille gravitationnelle
+(section 13), ils ne sont pas confrontés aux observations ; ils ne disent rien de la cosmologie ni du quantique,
+et n'ont été relus par personne d'extérieur.
 
 ---
 
@@ -355,7 +356,26 @@ Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, n
 - `CONJECTURE`, ordre de grandeur : avec les seuls baryons, les parois sont 4 à 8 fois trop légères pour
   l'équilibre statique ; les vides de Janus doivent donc s'étendre.
 
-## 13. Questions ouvertes, par ordre
+## 13. Addendum (2026-12-15) : premier test sur des données publiques de lentille
+
+`NUMERICAL_EVIDENCE` sauf mention (BJ-C377 à BJ-C380 ; note
+`research/derivations/2026-12-15_void_lensing_bound_on_compact_negative_mass.md`, figure
+`research/figures/2026-12-15_void_lensing_compact_bound.png`).
+
+- Données : la mesure publique de lentille faible empilée autour de 901 vides du SDSS
+  ([Melchior et al. 2014](https://doi.org/10.1093/mnras/stu456)). La lecture reproduit les statistiques publiées.
+- En lecture Janus de champ faible, un conglomérat compact de masse négative au centre d'un vide donne un profil
+  de cisaillement en `1/R^2`. Aucun n'est vu : une masse négative à quelques pour cent du rayon du vide reste sous
+  1 % de la masse moyenne du volume du vide ; la limite augmente avec la taille de la masse ou son décalage par
+  rapport au centre du catalogue.
+- `CONJECTURE`, lecture : un conglomérat qui porterait le déficit de lentille d'un vide (environ 5,5 % de cette
+  masse, d'après la mesure UNIONS) doit remplir une boule d'au moins un tiers du rayon du vide, ou se trouver à au
+  moins 0,16 rayon du centre du catalogue. Les conglomérats centraux compacts sont défavorisés ; les grands
+  conglomérats diffus restent permis.
+- Limites : précision des centres du catalogue non quantifiée (le résultat est donné en fonction d'elle) ; pas de
+  soustraction des points aléatoires possible ; niveaux de référence tirés d'un autre catalogue.
+
+## 14. Questions ouvertes, par ordre
 
 1. **Théorie avec mouvement.** Causalité de la lecture au second ordre (BJ-C344) ; calcul explicite de la
    contrainte de champ pour deux corps, en équilibre puis en chute libre ; instabilité de l'équilibre à trois
@@ -366,5 +386,7 @@ Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, n
    mainteneur, à inscrire dans `docs/architecture.md`.
 4. **Temps inversé et énergie négative.** Situer les articles du programme sur les trous de ver à symétrie PT
    par rapport à BJ-C363.
-5. **Masses négatives dans les grands vides.** Simulations à N corps avec la loi newtonienne à deux feuillets.
+5. **Masses négatives dans les grands vides.** Une prédiction de Janus pour la taille de la masse négative dans
+   un vide (simulations à N corps, loi newtonienne à deux feuillets), à comparer à la limite de la section 13 ;
+   le même test sur les échantillons plus grands d'UNIONS et du DES.
 6. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.

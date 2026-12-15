@@ -78,6 +78,12 @@
 >    lentille faible ; avec les seuls baryons, les parois sont trop légères et les vides doivent s'étendre
 >    (BJ-C372 à BJ-C376). Voir `research/derivations/2026-12-14_janus_void_exact_equilibrium_and_lensing.md`.
 >
+> 10. **2026-12-15 : premier test sur des données publiques.** Lentille faible empilée de 901 vides du SDSS
+>    (Melchior et al. 2014) : aucun signal en `1/R^2` au centre des vides. Une masse négative à quelques pour
+>    cent du rayon du vide reste sous 1 % de la masse moyenne du volume du vide ; un conglomérat portant tout le
+>    déficit de lentille doit remplir une boule d'au moins un tiers du rayon, ou être décalé d'au moins 0,16 rayon
+>    (BJ-C377 à BJ-C380). Voir `research/derivations/2026-12-15_void_lensing_bound_on_compact_negative_mass.md`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,
