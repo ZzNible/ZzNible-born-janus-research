@@ -15,3 +15,4 @@ import BornJanus.StaticReciprocity
 import BornJanus.StressFluxFollowUp
 import BornJanus.ConfinementBounds
 import BornJanus.CosmologyKinematics
+import BornJanus.ExpansionRequirements
