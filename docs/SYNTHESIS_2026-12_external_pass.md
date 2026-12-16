@@ -52,8 +52,13 @@ Main results, in plain words (Alice and Chloe live on our sheet, Bob on the othe
    accelerate at all times, more strongly in the past. Modern supernova samples prefer the standard model, and
    the distances measured by DESI exclude the law outright: without any model they show that the expansion was
    slowing down when the universe was two to three times smaller.
+9. **No variant with the baryons alone does better** (section 16). In the published equations the sign of the
+   acceleration is locked, whatever Bob's sheet does, and the data show that it changed. Bob's matter can slow
+   Alice's expansion by 4 % at most between the two epochs where DESI measures 19 %, and no mixture of ordinary
+   fluids on his side can first push and then hold back. Fitting the data would take either a negative sector
+   that switches on and off with no equation behind it, or an attractive dark matter several times the baryons.
 
-What these results are not: apart from three tests against public data (sections 13 to 15), they are not
+What these results are not: apart from four tests against public data (sections 13 to 16), they are not
 confronted with observations; they say nothing about quantum theory, and have not been read by anyone outside.
 
 ---
@@ -294,8 +299,9 @@ With respect to the seven points of Luminet's review:
 - Twelve scripts of exact computer algebra (`research/scripts/`), all re-run on 2026-12-14: all finish without
   error. Three lines print `False`; they are expected negative witnesses (the boost non-invariance of NG-114,
   a competing rule discarded for uniqueness, and the gauge check of `mu`).
-- 88 Lean theorems (`BornJanus/StaticReciprocity.lean`, 15; `BornJanus/StressFluxFollowUp.lean`, 45;
-  `BornJanus/ConfinementBounds.lean`, 20; `BornJanus/CosmologyKinematics.lean`, 8),
+- 102 Lean theorems (`BornJanus/StaticReciprocity.lean`, 15; `BornJanus/StressFluxFollowUp.lean`, 45;
+  `BornJanus/ConfinementBounds.lean`, 20; `BornJanus/CosmologyKinematics.lean`, 8;
+  `BornJanus/ExpansionRequirements.lean`, 14),
   compiled by continuous integration. **They cover only the algebraic kernels.** The differential statements
   (reduction of the Einstein equations, Weyl quadrature, flux integrals) are checked by the scripts, not by
   Lean. The physical arguments (sections 5 and 7) are checked by neither beyond their identities.
@@ -313,7 +319,7 @@ With respect to the seven points of Luminet's review:
 **General limits.**
 
 - No external review.
-- Observations enter only through the three tests of sections 13 to 15; nothing on quantum theory, structure
+- Observations enter only through the four tests of sections 13 to 16; nothing on quantum theory, structure
   formation or the CMB.
 - Sections 5, 6 (oscillations) and 8 are second-order or Newtonian-order statements.
 - The source papers were read through automatic extraction; several classical results are quoted from memory.
@@ -338,9 +344,10 @@ With respect to the seven points of Luminet's review:
 | BJ-C377 to C380 | void lensing data (SDSS) | `2026-12-15_void_lensing_…` | `void_lensing_compact_bound.py` |
 | BJ-C381 to C388, NG-120 | negative mass and dark matter | `2026-12-15_negative_mass_…` | `janus_confinement_bounds.py` |
 | BJ-C389 to C394, NG-121 | expansion law against SN and BAO data | `2026-12-15_janus_cosmology_…` | `janus_cosmology_modern_data.py` |
+| BJ-C395 to C400, NG-122 | what a Janus expansion would need | `2026-12-16_what_janus_expansion_…` | `janus_expansion_requirements.py` |
 
 Review of the 2025-2026 publications (in French): `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
-Claim deltas: `docs/claim_deltas/2026-12-0*`, `2026-12-14_*` and `2026-12-15_*`. Current state: `STATUS.md`.
+Claim deltas: `docs/claim_deltas/2026-12-0*`, `2026-12-14_*`, `2026-12-15_*` and `2026-12-16_*`. Current state: `STATUS.md`.
 
 To reproduce: `python3 research/scripts/<name>.py` (Python 3 with sympy, mpmath, numpy, scipy); `lake build` for Lean.
 
@@ -431,7 +438,28 @@ galaxies "confines" them and explains their flat rotation curves, in place of da
 - **NG-121.** The published Janus expansion law, and the whole family `a^2 a'' = const`, is excluded by geometric
   data alone, independently of `H0`, of the BAO ruler and of the early universe.
 
-## 16. Open questions, in order
+## 16. Addendum (2026-12-16): what a Janus expansion would need
+
+BJ-C395 to BJ-C400, NG-122; note `research/derivations/2026-12-16_what_janus_expansion_would_need.md`, figure
+`research/figures/2026-12-16_janus_expansion_requirements.png`, Lean `BornJanus/ExpansionRequirements.lean`.
+
+- `PROVED_HERE`: in the published dust system our expansion sees only the constant `E`; the sign of the
+  acceleration is locked, whatever the ratio of the scale factors, `c-bar`, `G` or `c` do in time.
+- The data show a sign change: deceleration between `z = 2.33` and `0.93` (DESI, 9.6 sigma) and acceleration
+  since `z = 0.93`, found with a free expansion rate and free curvature (forbidding it costs a chi-square of 62).
+  The exit left open by NG-121 is closed for the published system.
+- `PROVED_HERE` (bound): with the baryons as the only attractive matter, any felt component with `w >= -1/3` (the
+  matter of the other sheet, felt as dust whatever its scale factor does, and its radiation) limits
+  `adot(2.33)/adot(0.934)` to 1.043, any curvature; DESI measures `1.187 +- 0.019` (7.4 sigma).
+- `PROVED_HERE` (logic): any mixture of separately conserved negative fluids, whatever their equations of state,
+  gives a log-convex profile, which cannot first rise and then fall as the data require.
+- Fits with baryons only: a negative fluid with constant or time-varying `w` is 349 to 440 worse than flat LCDM; a
+  negative density of free shape does better only by spiking at the redshifts where DESI measures.
+- **NG-122.** No two-sheet expansion with the baryons as the only attractive matter. A fit would need a negative
+  sector that appears and fades around `z = 0.8` with no equation behind it, or an attractive matter of at least
+  0.18 (0.4 to 0.8 in the fits), that is an ordinary dark matter.
+
+## 17. Open questions, in order
 
 1. **Theory with motion.** Causality of the second-order readout (BJ-C344); explicit field stress for two
    bodies, in equilibrium and then in free fall; instability of the three-body equilibrium beyond Newtonian
@@ -448,7 +476,7 @@ galaxies "confines" them and explains their flat rotation curves, in place of da
 6. **Galaxies and clusters in Janus.** After NG-120: unseen positive matter, or a departure from the Newtonian
    limit inside bound systems? Any planar mechanism would leave outer gas disks without halo support (BJ-C385),
    which the vertical structure of those disks can test.
-7. **A late-time expansion law for Janus.** After NG-121: what in the two-sheet equations could give a
-   deceleration at `z > 1` and an acceleration today (for instance a time-dependent ratio of the two scale
-   factors)? Any proposal can be tested at once with `janus_cosmology_modern_data.py`.
+7. **Expansion: what remains after NG-122.** A two-sheet action in which energy flows between the sheets so that
+   the felt negative density appears and fades around `z = 0.8`, or an attractive dark matter. Any proposal can
+   be tested at once with `janus_expansion_requirements.py`.
 8. **Rigorous relativistic version of NG-119**, and a check of the classical results quoted from memory.

@@ -105,6 +105,16 @@
 >    `research/derivations/2026-12-15_janus_cosmology_against_modern_data.md` et
 >    `BornJanus/CosmologyKinematics.lean`.
 >
+> 13. **2026-12-16 : ce qu'il faudrait à une expansion Janus (NG-122).** Dans le système publié, notre expansion ne
+>    voit que la constante `E` : le signe de l'accélération est verrouillé, quoi que fassent le rapport des facteurs
+>    d'échelle, `c-barre`, `G` ou `c` (BJ-C395) ; les données montrent qu'il a changé (freinage avant `z = 0,93`,
+>    accélération depuis, BJ-C396). Avec les seuls baryons, la matière et le rayonnement de l'autre feuillet
+>    plafonnent le freinage à 4 % là où DESI mesure 19 % (7,4 sigma, BJ-C397) ; aucun mélange de fluides négatifs
+>    conservés ne peut monter puis descendre (BJ-C398) ; fluides négatifs de `w` constant ou variable 349 à 440
+>    au-dessus de ΛCDM, formes libres seulement par des pics aux décalages de DESI (BJ-C399). Il faudrait une
+>    matière attractive d'au moins 0,18 (BJ-C400). Voir `research/derivations/2026-12-16_what_janus_expansion_would_need.md` et
+>    `BornJanus/ExpansionRequirements.lean`.
+>
 > Voir `research/derivations/2026-12-09_static_reciprocal_deck_exact_closure_and_covariant_no_go.md`,
 > `docs/claim_deltas/2026-12-09_static_reciprocity_and_covariant_no_go_delta.md` (BJ-C322–C339, NG-112–115),
 > les scripts `research/scripts/*.py` et `BornJanus/StaticReciprocity.lean`. Non couvert : cosmologie,

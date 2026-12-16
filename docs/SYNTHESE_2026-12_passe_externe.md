@@ -54,8 +54,14 @@ Résultats principaux, en langage courant (Alice et Chloé vivent sur notre feui
    l'expansion à toutes les époques, plus fort dans le passé. Les supernovae récentes préfèrent le modèle
    standard, et les distances mesurées par DESI excluent la loi sans appel : sans aucun modèle, elles montrent que
    l'expansion freinait quand l'univers était deux à trois fois plus petit.
+9. **Aucune variante avec les seuls baryons ne fait mieux** (section 16). Dans les équations publiées, le signe de
+   l'accélération est verrouillé, quoi que fasse le feuillet de Bob, et les données montrent qu'il a changé. La
+   matière de Bob peut freiner l'expansion d'Alice de 4 % au plus entre les deux époques où DESI mesure 19 %, et
+   aucun mélange de fluides ordinaires de son côté ne peut d'abord pousser puis retenir. Pour coller aux données,
+   il faudrait soit un secteur négatif qui s'allume et s'éteint sans équation pour le dire, soit une matière noire
+   attractive plusieurs fois plus abondante que les baryons.
 
-Ce que ces résultats ne sont pas : à part trois tests sur des données publiques (sections 13 à 15), ils ne sont
+Ce que ces résultats ne sont pas : à part quatre tests sur des données publiques (sections 13 à 16), ils ne sont
 pas confrontés aux observations ; ils ne disent rien du quantique, et n'ont été relus par personne d'extérieur.
 
 ---
@@ -300,8 +306,9 @@ Face aux sept points de la revue de Luminet :
 - Douze scripts de calcul formel exact (`research/scripts/`), tous relancés le 2026-12-14 : tous se terminent
   sans erreur. Trois lignes y affichent `False` ; ce sont des témoins négatifs attendus (non-invariance par
   boost de NG-114, une règle concurrente écartée pour l'unicité, et le contrôle de jauge de `mu`).
-- 88 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45 ;
-  `BornJanus/ConfinementBounds.lean`, 20 ; `BornJanus/CosmologyKinematics.lean`, 8),
+- 102 théorèmes Lean (`BornJanus/StaticReciprocity.lean`, 15 ; `BornJanus/StressFluxFollowUp.lean`, 45 ;
+  `BornJanus/ConfinementBounds.lean`, 20 ; `BornJanus/CosmologyKinematics.lean`, 8 ;
+  `BornJanus/ExpansionRequirements.lean`, 14),
   compilés par l'intégration continue. **Ils ne couvrent que les noyaux algébriques.** Les énoncés
   différentiels (réduction des équations d'Einstein, quadrature de Weyl, intégrales de flux) sont vérifiés par
   les scripts, pas par Lean. Les raisonnements de physique (sections 5 et 7) ne sont vérifiés par aucun des
@@ -320,7 +327,7 @@ Face aux sept points de la revue de Luminet :
 **Limites générales.**
 
 - Aucune relecture extérieure.
-- Les observations n'entrent que par les trois tests des sections 13 à 15 ; rien sur le quantique, la formation
+- Les observations n'entrent que par les quatre tests des sections 13 à 16 ; rien sur le quantique, la formation
   des structures ni le fond diffus cosmologique.
 - Les sections 5, 6 (oscillations) et 8 sont au second ordre ou à l'ordre newtonien.
 - Les articles sources ont été lus par extraction automatique ; plusieurs résultats classiques sont cités de
@@ -345,9 +352,10 @@ Face aux sept points de la revue de Luminet :
 | BJ-C377 à C380 | données de lentille des vides (SDSS) | `2026-12-15_void_lensing_…` | `void_lensing_compact_bound.py` |
 | BJ-C381 à C388, NG-120 | masse négative et matière noire | `2026-12-15_negative_mass_…` | `janus_confinement_bounds.py` |
 | BJ-C389 à C394, NG-121 | loi d'expansion face aux SN et aux BAO | `2026-12-15_janus_cosmology_…` | `janus_cosmology_modern_data.py` |
+| BJ-C395 à C400, NG-122 | ce qu'il faudrait à une expansion Janus | `2026-12-16_what_janus_expansion_…` | `janus_expansion_requirements.py` |
 
 Revue des publications de 2025-2026 : `docs/sources/2026-12-09_publications_petit_2025_2026_revue.md`.
-Deltas d'énoncés : `docs/claim_deltas/2026-12-0*`, `2026-12-14_*` et `2026-12-15_*`. État courant : `STATUS.md`.
+Deltas d'énoncés : `docs/claim_deltas/2026-12-0*`, `2026-12-14_*`, `2026-12-15_*` et `2026-12-16_*`. État courant : `STATUS.md`.
 
 Reproduire : `python3 research/scripts/<nom>.py` (Python 3 avec sympy, mpmath, numpy, scipy) ; `lake build` pour Lean.
 
@@ -444,7 +452,30 @@ galaxies les « confine » et explique leurs courbes de rotation plates, à la p
 - **NG-121.** La loi d'expansion publiée de Janus, et toute la famille `a^2 a'' = const`, est exclue par les seules
   données géométriques, indépendamment de `H0`, de la règle des BAO et de l'univers primordial.
 
-## 16. Questions ouvertes, par ordre
+## 16. Addendum (2026-12-16) : ce qu'il faudrait à une expansion Janus
+
+BJ-C395 à BJ-C400, NG-122 ; note `research/derivations/2026-12-16_what_janus_expansion_would_need.md`, figure
+`research/figures/2026-12-16_janus_expansion_requirements.png`, Lean `BornJanus/ExpansionRequirements.lean`.
+
+- `PROVED_HERE` : dans le système publié (poussière), notre expansion ne voit que la constante `E` ; le signe de
+  l'accélération est verrouillé, quoi que fassent dans le temps le rapport des facteurs d'échelle, `c-barre`, `G`
+  ou `c`.
+- Les données montrent un changement de signe : freinage entre `z = 2,33` et `0,93` (DESI, 9,6 sigma) et
+  accélération depuis `z = 0,93`, trouvée avec un taux d'expansion libre et une courbure libre (l'interdire coûte
+  un chi-deux de 62). La porte laissée ouverte par NG-121 est fermée pour le système publié.
+- `PROVED_HERE` (borne) : avec les baryons pour seule matière attractive, toute composante ressentie de
+  `w >= -1/3` (la matière de l'autre feuillet, ressentie comme de la poussière quoi que fasse son facteur
+  d'échelle, et son rayonnement) limite `adot(2,33)/adot(0,934)` à 1,043, quelle que soit la courbure ; DESI
+  mesure `1,187 +- 0,019` (7,4 sigma).
+- `PROVED_HERE` (logique) : tout mélange de fluides négatifs conservés séparément, quelles que soient leurs
+  équations d'état, donne un profil log-convexe, qui ne peut pas monter puis descendre comme l'exigent les données.
+- Ajustements avec les seuls baryons : un fluide négatif de `w` constant ou variable est de 349 à 440 moins bon que
+  ΛCDM plat ; une densité négative de forme libre ne fait mieux qu'en plaçant des pics aux décalages où DESI mesure.
+- **NG-122.** Pas d'expansion à deux feuillets avec les baryons pour seule matière attractive. Il faudrait un
+  secteur négatif qui apparaît et disparaît vers `z = 0,8` sans équation pour le dire, ou une matière attractive
+  d'au moins 0,18 (0,4 à 0,8 dans les ajustements), c'est-à-dire une matière noire ordinaire.
+
+## 17. Questions ouvertes, par ordre
 
 1. **Théorie avec mouvement.** Causalité de la lecture au second ordre (BJ-C344) ; calcul explicite de la
    contrainte de champ pour deux corps, en équilibre puis en chute libre ; instabilité de l'équilibre à trois
@@ -461,8 +492,7 @@ galaxies les « confine » et explique leurs courbes de rotation plates, à la p
 6. **Galaxies et amas dans Janus.** Après NG-120 : matière positive invisible, ou écart à la limite newtonienne
    dans les systèmes liés ? Tout mécanisme dans le plan laisserait les disques de gaz extérieurs sans soutien de
    halo (BJ-C385), ce que leur structure verticale permet de tester.
-7. **Une loi d'expansion tardive pour Janus.** Après NG-121 : qu'est-ce qui, dans les équations à deux
-   feuillets, pourrait donner un freinage à `z > 1` et une accélération aujourd'hui (par exemple un rapport des
-   deux facteurs d'échelle variable dans le temps) ? Toute proposition se teste aussitôt avec
-   `janus_cosmology_modern_data.py`.
+7. **Expansion : ce qui reste après NG-122.** Une action à deux feuillets où l'énergie passe d'un feuillet à
+   l'autre de sorte que la densité négative ressentie apparaisse puis disparaisse vers `z = 0,8`, ou une matière
+   noire attractive. Toute proposition se teste aussitôt avec `janus_expansion_requirements.py`.
 8. **Version relativiste rigoureuse de NG-119** et vérification des résultats classiques cités de mémoire.
